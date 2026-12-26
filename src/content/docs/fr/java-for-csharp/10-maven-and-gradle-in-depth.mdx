@@ -328,6 +328,8 @@ Project 'App' has the following package references
 Microsoft.Extensions.DependencyInjection.Abstractions loaded: 9.0.0.0
 ```
 
+L'exemple cible .NET 10 exprès. .NET 11 contient `Microsoft.Extensions.DependencyInjection.Abstractions` dans son framework partagé : NuGet retirerait le package du graphe, et il ne resterait aucun conflit à montrer.
+
 Les numéros de version NuGet sont des minimums (`>= 8.0.0`) : la règle des dépendances cousines prend donc la version la plus basse qui satisfait toutes les exigences, c'est-à-dire ici le plus élevé des minimums, 9.0.0. Là où Maven prendrait la plus proche, NuGet arrive au même résultat que Gradle.
 
 « La dépendance directe l'emporte » peut tout de même produire le résultat de Maven : ajoutez dans `App` une référence directe au paquet en 8.0.0 (`dotnet restore -p:Downgrade=true` dans l'exemple). La différence, c'est que NuGet refuse de le faire en silence. NU1605 est un avertissement que le SDK .NET traite comme une erreur :

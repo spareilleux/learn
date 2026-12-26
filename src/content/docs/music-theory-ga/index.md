@@ -7,7 +7,7 @@ sidebar:
 ---
 
 :::note[How this course is tested]
-Every table of output in the lessons comes from [`code/music-theory-ga`](https://github.com/spareilleux/learn/tree/main/code/music-theory-ga), a .NET 10 program that computes each concept from the textbook definitions and asks [Guitar Alchemist](https://github.com/GuitarAlchemist/ga) for the same answer. It builds against GA's `GA.Domain.Core` project, cloned at commit [`a826864`](https://github.com/GuitarAlchemist/ga/tree/a826864f3a012cad88e415954bf57eca0ce12aa6). Lessons 9 to 15 also compile files of `GA.Domain.Services`, lessons 14 and 15 files of `GA.Business.Core`, lesson 10 a service of GA's web API, lesson 16 files of `GA.Business.ML` and lesson 17 a service of `GA.Business.AI`, as they are; lesson 15 reads a file of GA's MCP server as text, and lesson 17 a React component. [`.github/workflows/music-ga-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/music-ga-examples.yml) runs it on Linux, Windows and macOS and compares the output, `DIFF` lines included, with the expected files. The same program draws the diagrams, bracelets, chord grids, fretboards, circles of fifths and a Tonnetz, as SVG files, and CI checks that the committed images are up to date. The outputs were captured in September and October 2026.
+Every table of output in the lessons comes from [`code/music-theory-ga`](https://github.com/spareilleux/learn/tree/main/code/music-theory-ga), a .NET 11 program that computes each concept from the textbook definitions and asks [Guitar Alchemist](https://github.com/GuitarAlchemist/ga) for the same answer. It builds against GA's `GA.Domain.Core` project, cloned at commit [`a826864`](https://github.com/GuitarAlchemist/ga/tree/a826864f3a012cad88e415954bf57eca0ce12aa6). Lessons 9 to 15 also compile files of `GA.Domain.Services`, lessons 14 and 15 files of `GA.Business.Core`, lesson 10 a service of GA's web API, lesson 16 files of `GA.Business.ML` and lesson 17 a service of `GA.Business.AI`, as they are; lesson 15 reads a file of GA's MCP server as text, and lesson 17 a React component. [`.github/workflows/music-ga-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/music-ga-examples.yml) runs it on Linux, Windows and macOS and compares the output, `DIFF` lines included, with the expected files. The same program draws the diagrams, bracelets, chord grids, fretboards, circles of fifths and a Tonnetz, as SVG files, and CI checks that the committed images are up to date. The outputs were captured in September and October 2026.
 :::
 
 :::tip[See it in 3D]
@@ -70,7 +70,7 @@ The course follows the concepts that GA's code, configuration files and MCP tool
 
 ## Prerequisites
 
-- The [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and [Git](https://git-scm.com/downloads). On Windows, run the course scripts from Git Bash.
+- The [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) and [Git](https://git-scm.com/downloads). On Windows, run the course scripts from Git Bash.
 - About 45 MB of disk for GA's partial clone and the build output: the script fetches only the files of the three projects the program builds against, and a few files of eight others.
 - A guitar helps: every example can be played.
 

@@ -31,18 +31,18 @@ Three things differ from C#:
 
 ## Check the SDK
 
-F# comes with the .NET SDK: there is nothing else to install. If `dotnet --version` doesn't answer, install the .NET 10 SDK as [lesson 1 of C# for beginners](../../csharp-beginner/01-first-program/#install-the-net-sdk) explains for each OS.
+F# comes with the .NET SDK: there is nothing else to install. If `dotnet --version` doesn't answer, install the .NET 11 SDK as [lesson 1 of C# for beginners](../../csharp-beginner/01-first-program/#install-the-net-sdk) explains for each OS.
 
 ```text
 > dotnet --version
-10.0.112
+11.0.101
 > dotnet fsi --help
-Microsoft (R) F# Interactive version 14.0.112.0 for F# 10.0
+Microsoft (R) F# Interactive version 15.2.102.0 for F# 11.0
 Copyright (c) Microsoft Corporation. All Rights Reserved.
 …
 ```
 
-F# Interactive 14.0.112 is the version of the tool; **F# 10.0** is the version of the language, the one [What's new in F# 10](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-10) describes. The course folder contains a [`global.json`](https://github.com/spareilleux/learn/blob/14eebfd073566c52654d9f5671d893d392308871/code/fsharp/global.json) that selects a version 10 SDK, since my machine also has a .NET 11 preview.
+F# Interactive 15.2.102 is the version of the tool; **F# 11.0** is the version of the language, the one [What's new in F# 11](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-11) describes. The course folder contains a [`global.json`](https://github.com/spareilleux/learn/blob/main/code/fsharp/global.json) that selects a version 11 SDK, even on a machine that also has a newer one.
 
 ## F# Interactive
 
@@ -222,7 +222,7 @@ The template writes two files:
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
@@ -279,17 +279,17 @@ Standard tuning: E2 A2 D3 G3 B3 E4
 <Tabs syncKey="os">
 <TabItem label="Windows">
 
-`dotnet build` writes the program to `bin\Debug\net10.0\`: `Hello.dll`, `Hello.exe`, and `FSharp.Core.dll`, with folders such as `cs`, `de`, `es` and `fr` that hold the translated resources of FSharp.Core.
+`dotnet build` writes the program to `bin\Debug\net11.0\`: `Hello.dll`, `Hello.exe`, and `FSharp.Core.dll`, with folders such as `cs`, `de`, `es` and `fr` that hold the translated resources of FSharp.Core.
 
 </TabItem>
 <TabItem label="Linux / WSL">
 
-`dotnet build` writes the program to `bin/Debug/net10.0/`: `Hello.dll`, an executable `Hello`, and `FSharp.Core.dll`, with folders such as `cs`, `de`, `es` and `fr` for the translated messages of FSharp.Core (*to verify*: I built the project on Windows, and on Linux only in CI).
+`dotnet build` writes the program to `bin/Debug/net11.0/`: `Hello.dll`, an executable `Hello`, and `FSharp.Core.dll`, with folders such as `cs`, `de`, `es` and `fr` for the translated messages of FSharp.Core (*to verify*: I built the project on Windows, and on Linux only in CI).
 
 </TabItem>
 <TabItem label="macOS">
 
-`dotnet build` writes the program to `bin/Debug/net10.0/`: `Hello.dll`, an executable `Hello`, and `FSharp.Core.dll`, with folders such as `cs`, `de`, `es` and `fr` for the translated messages of FSharp.Core (*to verify*: I built the project on Windows, and on macOS only in CI).
+`dotnet build` writes the program to `bin/Debug/net11.0/`: `Hello.dll`, an executable `Hello`, and `FSharp.Core.dll`, with folders such as `cs`, `de`, `es` and `fr` for the translated messages of FSharp.Core (*to verify*: I built the project on Windows, and on macOS only in CI).
 
 </TabItem>
 </Tabs>
@@ -382,7 +382,7 @@ All three can send the selected lines of a script to F# Interactive, with <kbd>A
 
 ## Key takeaways
 
-- F# compiles to the same IL as C# and uses FSharp.Core; F# 10 ships with the .NET 10 SDK.
+- F# compiles to the same IL as C# and uses FSharp.Core; F# 11 ships with the .NET 11 SDK.
 - `dotnet fsi` is a REPL (end each input with `;;`) and runs `.fsx` scripts; a script is checked completely before any of it runs, and can reference NuGet packages with `#r "nuget: …"`.
 - `printfn` format strings are type-checked; a block's result is its last expression, and indentation delimits blocks.
 - An F# project lists its files in the `.fsproj` and compiles them in that order; a file sees only the files above it, and unlisted files aren't compiled.
@@ -478,7 +478,7 @@ Every file of a project except the last one must say which module or namespace i
 ## Sources
 
 - [Get started with F#](https://learn.microsoft.com/dotnet/fsharp/get-started/), [F# Interactive](https://learn.microsoft.com/dotnet/fsharp/tools/fsharp-interactive/)
-- [What's new in F# 10](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-10)
+- [What's new in F# 11](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-11)
 - [Plain text formatting](https://learn.microsoft.com/dotnet/fsharp/language-reference/plaintext-formatting), [interpolated strings](https://learn.microsoft.com/dotnet/fsharp/language-reference/interpolated-strings)
 - [Code formatting guidelines: indentation](https://learn.microsoft.com/dotnet/fsharp/language-reference/code-formatting-guidelines), [F# formatting guidelines](https://learn.microsoft.com/dotnet/fsharp/style-guide/formatting)
 - [Modules](https://learn.microsoft.com/dotnet/fsharp/language-reference/modules), [console applications and the entry point](https://learn.microsoft.com/dotnet/fsharp/language-reference/functions/entry-point)

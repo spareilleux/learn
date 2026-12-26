@@ -1,6 +1,6 @@
 ---
 title: 1. Instalar .NET y ejecutar tu primer programa
-description: Instala el SDK de .NET 10 en Windows, Linux/WSL o macOS, ejecuta un archivo C# con dotnet run, crea un proyecto y lee los errores del compilador.
+description: Instala el SDK de .NET 11 en Windows, Linux/WSL o macOS, ejecuta un archivo C# con dotnet run, crea un proyecto y lee los errores del compilador.
 sidebar:
   order: 1
 ---
@@ -26,7 +26,7 @@ flowchart LR
 
 Instalas ambos a la vez con el **SDK de .NET** (Software Development Kit, kit de desarrollo de software). También contiene el comando `dotnet`, que usarás para todo: crear, compilar, ejecutar y probar programas. La [introducción a .NET](https://learn.microsoft.com/dotnet/core/introduction) describe las piezas con más detalle.
 
-Este curso usa [.NET 10](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-10/overview), una versión con soporte a largo plazo, y [C# 14](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14), la versión del lenguaje que la acompaña.
+Este curso usa [.NET 11](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-11/overview), una versión con soporte estándar, y [C# 15](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-15), la versión del lenguaje que la acompaña.
 
 ## Abrir una terminal
 
@@ -58,18 +58,18 @@ Pulsa <kbd>Cmd</kbd>+<kbd>Space</kbd>, escribe `Terminal` y abre **Terminal**.
 Windows incluye el gestor de paquetes [WinGet](https://learn.microsoft.com/windows/package-manager/winget/). En la terminal:
 
 ```powershell
-winget install Microsoft.DotNet.SDK.10
+winget install Microsoft.DotNet.SDK.11
 ```
 
-Cierra la terminal y abre una nueva, para que encuentre el comando `dotnet`. También puedes descargar el instalador desde la [página de descarga de .NET](https://dotnet.microsoft.com/download/dotnet/10.0). La [guía de instalación para Windows](https://learn.microsoft.com/dotnet/core/install/windows) enumera las demás formas.
+Cierra la terminal y abre una nueva, para que encuentre el comando `dotnet`. También puedes descargar el instalador desde la [página de descarga de .NET](https://dotnet.microsoft.com/download/dotnet/11.0). La [guía de instalación para Windows](https://learn.microsoft.com/dotnet/core/install/windows) enumera las demás formas.
 
 </TabItem>
 <TabItem label="Linux / WSL">
 
-En Ubuntu 24.04 y posteriores, .NET 10 está en los paquetes propios de Ubuntu:
+En Ubuntu 26.10, .NET 11 está en los paquetes propios de Ubuntu. En 22.04, 24.04 y 26.04, añade antes el [repositorio de backports](https://learn.microsoft.com/dotnet/core/install/linux-ubuntu-install) de Canonical, que lo contiene, con `sudo add-apt-repository ppa:dotnet/backports`. Después:
 
 ```bash
-sudo apt-get update && sudo apt-get install -y dotnet-sdk-10.0
+sudo apt-get update && sudo apt-get install -y dotnet-sdk-11.0
 ```
 
 `sudo` te pide la contraseña. Las demás distribuciones tienen su propia página en la [guía de instalación para Linux](https://learn.microsoft.com/dotnet/core/install/linux) (*por verificar*: ejecuté este curso en Windows, y en Ubuntu solo en la CI).
@@ -79,7 +79,7 @@ sudo apt-get update && sudo apt-get install -y dotnet-sdk-10.0
 </TabItem>
 <TabItem label="macOS">
 
-Descarga el **Installer** para macOS desde la [página de descarga de .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0): **Arm64** para un procesador Apple (M1 y posteriores), **x64** para un procesador Intel. Abre el archivo `.pkg`, sigue los pasos y luego abre una terminal nueva. La [guía de instalación para macOS](https://learn.microsoft.com/dotnet/core/install/macos) tiene los detalles (*por verificar*: ejecuté este curso en macOS solo en la CI).
+Descarga el **Installer** para macOS desde la [página de descarga de .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0): **Arm64** para un procesador Apple (M1 y posteriores), **x64** para un procesador Intel. Abre el archivo `.pkg`, sigue los pasos y luego abre una terminal nueva. La [guía de instalación para macOS](https://learn.microsoft.com/dotnet/core/install/macos) tiene los detalles (*por verificar*: ejecuté este curso en macOS solo en la CI).
 
 </TabItem>
 </Tabs>
@@ -88,13 +88,13 @@ Después comprueba que el SDK responde:
 
 ```text
 > dotnet --version
-10.0.112
+11.0.101
 ```
 
-Cualquier versión que empiece por `10.0` sirve. Si la terminal dice que `dotnet` no se reconoce, o `command not found`, abre una terminal nueva; si sigue fallando, vuelve a seguir la guía de instalación de tu sistema operativo.
+Cualquier versión que empiece por `11.0` sirve. Si la terminal dice que `dotnet` no se reconoce, o `command not found`, abre una terminal nueva; si sigue fallando, vuelve a seguir la guía de instalación de tu sistema operativo.
 
 :::note[Varios SDK en un mismo ordenador]
-`dotnet --list-sdks` muestra todos los SDK instalados. Mi ordenador tiene dos:
+`dotnet --list-sdks` muestra todos los SDK instalados. Cuando escribí esta lección, mi ordenador tenía dos:
 
 ```text
 > dotnet --list-sdks
@@ -102,7 +102,7 @@ Cualquier versión que empiece por `10.0` sirve. Si la terminal dice que `dotnet
 11.0.100-preview.3.26207.106 [C:\Program Files\dotnet\sdk]
 ```
 
-Por defecto, `dotnet` usa el más reciente. La carpeta del curso contiene un archivo [`global.json`](https://learn.microsoft.com/dotnet/core/tools/global-json) que pide un SDK de la versión 10, así que en esa carpeta `dotnet --version` dice `10.0.112`, y en mi carpeta personal dice `11.0.100-preview.3.26207.106`.
+Por defecto, `dotnet` usa el más reciente. La carpeta del curso contiene un archivo [`global.json`](https://learn.microsoft.com/dotnet/core/tools/global-json) que pide un SDK de la versión 11, así que en esa carpeta `dotnet` se queda en la versión 11, incluso en un ordenador que también tiene una más reciente.
 :::
 
 ## Tu primer programa
@@ -288,7 +288,7 @@ HelloApp/
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
@@ -297,7 +297,7 @@ HelloApp/
 ```
 
 - `OutputType` `Exe`: el proyecto genera un programa que puedes ejecutar, no una biblioteca para otros programas.
-- `TargetFramework` `net10.0`: el programa se ejecuta en .NET 10.
+- `TargetFramework` `net11.0`: el programa se ejecuta en .NET 11.
 - `ImplicitUsings` y `Nullable` activan dos comodidades a las que vuelve la [lección 4](../04-methods-arrays-lists/#null-ningún-valor). Las aplicaciones basadas en archivos también las activan.
 
 `Program.cs` contiene el mismo tipo de código que `hello.cs`:
@@ -315,7 +315,7 @@ Dentro de la carpeta del proyecto, `dotnet run` no necesita nombre de archivo: e
 Hello, World!
 ```
 
-[`dotnet build`](https://learn.microsoft.com/dotnet/core/tools/dotnet-build) solo compila, y escribe el programa en `bin/Debug/net10.0/`: `HelloApp.dll`, y en Windows un `HelloApp.exe` que lo arranca.
+[`dotnet build`](https://learn.microsoft.com/dotnet/core/tools/dotnet-build) solo compila, y escribe el programa en `bin/Debug/net11.0/`: `HelloApp.dll`, y en Windows un `HelloApp.exe` que lo arranca.
 
 Cuando una aplicación basada en archivos crece, [`dotnet project convert hello.cs`](https://learn.microsoft.com/dotnet/core/sdk/file-based-apps#convert-to-project) la convierte en proyecto: crea una carpeta con un archivo `.csproj` y una copia del código.
 
@@ -416,7 +416,7 @@ That makes 6 strings
 <details>
 <summary>Solución</summary>
 
-`dotnet run` imprime las mismas cuatro líneas que `dotnet run l01_statements.cs`. `dotnet build` escribe `bin/Debug/net10.0/Tuning.dll`: el programa lleva el nombre del proyecto, no el de `Program.cs`. `dotnet bin/Debug/net10.0/Tuning.dll` lo ejecuta sin volver a compilar.
+`dotnet run` imprime las mismas cuatro líneas que `dotnet run l01_statements.cs`. `dotnet build` escribe `bin/Debug/net11.0/Tuning.dll`: el programa lleva el nombre del proyecto, no el de `Program.cs`. `dotnet bin/Debug/net11.0/Tuning.dll` lo ejecuta sin volver a compilar.
 
 </details>
 
@@ -426,4 +426,4 @@ That makes 6 strings
 - [Aplicaciones basadas en archivos](https://learn.microsoft.com/dotnet/core/sdk/file-based-apps), [`dotnet run`](https://learn.microsoft.com/dotnet/core/tools/dotnet-run), [`dotnet new`](https://learn.microsoft.com/dotnet/core/tools/dotnet-new)
 - [Instrucciones de nivel superior](https://learn.microsoft.com/dotnet/csharp/fundamentals/program-structure/top-level-statements), [Estructura general de un programa de C#](https://learn.microsoft.com/dotnet/csharp/fundamentals/program-structure/)
 - [Mensajes del compilador de C#](https://learn.microsoft.com/dotnet/csharp/language-reference/compiler-messages/)
-- [Novedades de C# 14](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14)
+- [Novedades de C# 15](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-15)

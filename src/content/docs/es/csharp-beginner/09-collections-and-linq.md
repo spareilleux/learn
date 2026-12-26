@@ -132,7 +132,7 @@ C: 2
 
 ### No cuentes con el orden de un diccionario
 
-Las notas salieron en el orden de su primera aparición: E, F, G, D, C. La documentación de `Dictionary` no lo promete; dice que el orden de los elementos no está definido: «The order in which the items are returned is undefined.» Esto es lo que hace .NET 10 cuando se quita una clave y después se añade otra:
+Las notas salieron en el orden de su primera aparición: E, F, G, D, C. La documentación de `Dictionary` no lo promete; dice que el orden de los elementos no está definido: «The order in which the items are returned is undefined.» Esto es lo que hace .NET 11 cuando se quita una clave y después se añade otra:
 
 ```csharp
 // El orden de un foreach sobre un diccionario: quitar una clave, añadir otra

@@ -7,7 +7,7 @@ sidebar:
 ---
 
 :::note[Version studied]
-[Node.js](https://nodejs.org/) **24.21.0**, the current long-term support release ("Krypton", LTS since October 2025), with its [V8](https://v8.dev/) engine 13.6 and [npm](https://docs.npmjs.com/) 11.19. The language itself is [ECMAScript](https://tc39.es/ecma262/), the standard that browsers and Node.js implement. Every example of this course is in [`code/javascript-for-csharp-java`](https://github.com/spareilleux/learn/tree/main/code/javascript-for-csharp-java), next to its expected output. [`.github/workflows/javascript-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/javascript-examples.yml) installs Node.js 24.21.0, .NET 10 and Java 25 on Linux, Windows and macOS, runs every example, error snippet and solution, and compares the outputs with the ones pasted in the lessons.
+[Node.js](https://nodejs.org/) **24.21.0**, the current long-term support release ("Krypton", LTS since October 2025), with its [V8](https://v8.dev/) engine 13.6 and [npm](https://docs.npmjs.com/) 11.19. The language itself is [ECMAScript](https://tc39.es/ecma262/), the standard that browsers and Node.js implement. Every example of this course is in [`code/javascript-for-csharp-java`](https://github.com/spareilleux/learn/tree/main/code/javascript-for-csharp-java), next to its expected output. [`.github/workflows/javascript-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/javascript-examples.yml) installs Node.js 24.21.0, .NET 11 and Java 25 on Linux, Windows and macOS, runs every example, error snippet and solution, and compares the outputs with the ones pasted in the lessons.
 :::
 
 ## Why I'm learning this

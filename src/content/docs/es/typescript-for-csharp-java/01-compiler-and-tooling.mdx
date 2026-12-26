@@ -369,7 +369,7 @@ error TS5112: tsconfig.json is present but will not be loaded if files are speci
 Desde TypeScript 6.0, un nombre de archivo en la línea de comandos en una carpeta que tiene un `tsconfig.json` es un error, porque el archivo se habría verificado con las opciones por defecto en lugar de las del proyecto. `npx tsc` verifica el proyecto; `npx tsc --ignoreConfig file.ts` verifica un archivo con los valores por defecto. El `check.sh` del curso verifica cada fragmento de error por separado dándole un `tsconfig.json` de dos líneas que extiende el del curso, que es el `-p out/tsconfig.l01_order.json` de arriba.
 
 :::note[Salidas en este curso]
-Las salidas son las de Node.js 24.21.0, TypeScript 7.0.2, .NET 10 y Java 25. Las rutas se muestran relativas a la carpeta del curso, se eliminan los marcos de pila y los colores, y un identificador de proceso se muestra como `PID`; [`normalize.mjs`](https://github.com/spareilleux/learn/blob/a504f1c0571aa8ed15a8d9ca81616b5f050bf8cc/code/typescript-for-csharp-java/normalize.mjs) hace los mismos cambios antes de que la CI compare las salidas en Windows, Linux y macOS, donde son idénticas.
+Las salidas son las de Node.js 24.21.0, TypeScript 7.0.2, .NET 11 y Java 25. Las rutas se muestran relativas a la carpeta del curso, se eliminan los marcos de pila y los colores, y un identificador de proceso se muestra como `PID`; [`normalize.mjs`](https://github.com/spareilleux/learn/blob/a504f1c0571aa8ed15a8d9ca81616b5f050bf8cc/code/typescript-for-csharp-java/normalize.mjs) hace los mismos cambios antes de que la CI compare las salidas en Windows, Linux y macOS, donde son idénticas.
 :::
 
 ## Ejecutar TypeScript con Node.js

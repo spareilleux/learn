@@ -7,7 +7,7 @@ sidebar:
 ---
 
 :::note[Comment ce cours est testé]
-Chaque tableau de sortie des leçons vient de [`code/music-theory-ga`](https://github.com/spareilleux/learn/tree/main/code/music-theory-ga), un programme .NET 10 qui calcule chaque notion à partir des définitions des manuels et demande la même réponse à [Guitar Alchemist](https://github.com/GuitarAlchemist/ga). Il est compilé contre le projet `GA.Domain.Core` de GA, cloné au commit [`a826864`](https://github.com/GuitarAlchemist/ga/tree/a826864f3a012cad88e415954bf57eca0ce12aa6). Les leçons 9 à 15 compilent en plus des fichiers de `GA.Domain.Services`, les leçons 14 et 15 des fichiers de `GA.Business.Core`, la leçon 10 un service de l'API web de GA, la leçon 16 des fichiers de `GA.Business.ML` et la leçon 17 un service de `GA.Business.AI`, tels quels ; la leçon 15 lit comme du texte un fichier du serveur MCP de GA, et la leçon 17 un composant React. [`.github/workflows/music-ga-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/music-ga-examples.yml) l'exécute sous Linux, Windows et macOS et compare la sortie, lignes `DIFF` comprises, avec les fichiers attendus. Le même programme dessine les diagrammes, bracelets, grilles d'accords, manches, cercles des quintes et un Tonnetz, sous forme de fichiers SVG, et la CI vérifie que les images enregistrées dans le dépôt sont à jour. Les sorties ont été capturées en septembre et octobre 2026.
+Chaque tableau de sortie des leçons vient de [`code/music-theory-ga`](https://github.com/spareilleux/learn/tree/main/code/music-theory-ga), un programme .NET 11 qui calcule chaque notion à partir des définitions des manuels et demande la même réponse à [Guitar Alchemist](https://github.com/GuitarAlchemist/ga). Il est compilé contre le projet `GA.Domain.Core` de GA, cloné au commit [`a826864`](https://github.com/GuitarAlchemist/ga/tree/a826864f3a012cad88e415954bf57eca0ce12aa6). Les leçons 9 à 15 compilent en plus des fichiers de `GA.Domain.Services`, les leçons 14 et 15 des fichiers de `GA.Business.Core`, la leçon 10 un service de l'API web de GA, la leçon 16 des fichiers de `GA.Business.ML` et la leçon 17 un service de `GA.Business.AI`, tels quels ; la leçon 15 lit comme du texte un fichier du serveur MCP de GA, et la leçon 17 un composant React. [`.github/workflows/music-ga-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/music-ga-examples.yml) l'exécute sous Linux, Windows et macOS et compare la sortie, lignes `DIFF` comprises, avec les fichiers attendus. Le même programme dessine les diagrammes, bracelets, grilles d'accords, manches, cercles des quintes et un Tonnetz, sous forme de fichiers SVG, et la CI vérifie que les images enregistrées dans le dépôt sont à jour. Les sorties ont été capturées en septembre et octobre 2026.
 :::
 
 :::tip[En 3D]
@@ -70,7 +70,7 @@ Le cours suit les notions qu'utilisent le code, les fichiers de configuration et
 
 ## Prérequis
 
-- Le [SDK .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) et [Git](https://git-scm.com/downloads). Sous Windows, lance les scripts du cours depuis Git Bash.
+- Le [SDK .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0) et [Git](https://git-scm.com/downloads). Sous Windows, lance les scripts du cours depuis Git Bash.
 - Environ 45 Mo de disque pour le clone partiel de GA et la sortie de compilation : le script ne récupère que les fichiers des trois projets contre lesquels le programme est compilé, et quelques fichiers de huit autres.
 - Une guitare aide : chaque exemple peut être joué.
 

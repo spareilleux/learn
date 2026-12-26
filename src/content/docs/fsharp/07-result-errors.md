@@ -44,7 +44,7 @@ let parseFret text =
 
 `Result.bind` calls the next function only for `Ok`; an `Error` passes through unchanged. This is railway-oriented programming without a special framework.
 
-The `string` annotation is significant on .NET 10: `Int32.TryParse` has string, character-span and UTF-8 byte-span overloads. Without the annotation, F# reports FS0041 because it cannot choose an overload before seeing a caller.
+The `string` annotation is significant on .NET 11: `Int32.TryParse` has string, character-span and UTF-8 byte-span overloads. Without the annotation, F# reports FS0041 because it cannot choose an overload before seeing a caller.
 
 Measured cases:
 

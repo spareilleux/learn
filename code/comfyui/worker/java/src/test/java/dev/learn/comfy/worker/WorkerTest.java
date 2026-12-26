@@ -313,7 +313,7 @@ class WorkerTest {
     static {
         // Make sure a failed assertion shows the fake's path when the property is missing.
         if (System.getProperty("fake.comfy") == null) {
-            System.setProperty("fake.comfy", Path.of("../csharp/FakeComfy/bin/Release/net10.0/fake-comfy.dll").toAbsolutePath().toString());
+            System.setProperty("fake.comfy", Path.of("../csharp/FakeComfy/bin/Release/net11.0/fake-comfy.dll").toAbsolutePath().toString());
         }
     }
 }

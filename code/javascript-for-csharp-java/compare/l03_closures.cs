@@ -1,4 +1,4 @@
-// Lesson 3, the C# side: dotnet run l03_closures.cs (.NET 10)
+// Lesson 3, the C# side: dotnet run l03_closures.cs (.NET 11)
 var withFor = new List<Func<int>>();
 for (int i = 0; i < 3; i++)
 {

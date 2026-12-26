@@ -46,7 +46,7 @@ Fretboard.Tests
 `dotnet test`, dans le même dossier, exécute les tests du seul projet de test :
 
 ```text
-Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6 - Fretboard.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6 - Fretboard.Tests.dll (net11.0)
 ```
 
 `dotnet test` ne compile que ce dont les tests ont besoin : le projet de test et la bibliothèque. Après `dotnet clean` et `dotnet test`, `check.sh` ne trouve aucun `Fretboard.App` compilé. Avec une erreur de compilation ajoutée au `Program.cs` de l'application, `dotnet test` a quand même réussi et s'est terminé avec 0, alors que `dotnet build` a échoué. Des tests qui passent ne prouvent pas que toute la solution compile : exécute aussi `dotnet build`.
@@ -153,7 +153,7 @@ Console.WriteLine($"CsvHelper: {fields.Length} fields: {string.Join(" | ", field
 CsvHelper: 3 fields: Crosby, Stills & Nash | Suite: Judy Blue Eyes | 1969
 ```
 
-Le premier `dotnet run` télécharge le package dans un dossier que partagent tous tes projets, le [dossier global des packages](https://learn.microsoft.com/nuget/consume-packages/managing-the-global-packages-and-cache-folders), `.nuget/packages` dans ton dossier personnel. La version est obligatoire : sans `@33.1.0`, la restauration s'arrête avec [NU1015](https://learn.microsoft.com/nuget/reference/errors-and-warnings/nu1015). Le `.csproj` du message est le projet que le SDK compile en coulisse pour une application basée sur un fichier. Le SDK 10.0.112 l'appelle `l12_package_no_version.csproj`, et le SDK 10.0.401, celui de la CI, `l12_package_no_version.cs.csproj` ; `check.sh` écrit le premier nom :
+Le premier `dotnet run` télécharge le package dans un dossier que partagent tous tes projets, le [dossier global des packages](https://learn.microsoft.com/nuget/consume-packages/managing-the-global-packages-and-cache-folders), `.nuget/packages` dans ton dossier personnel. La version est obligatoire : sans `@33.1.0`, la restauration s'arrête avec [NU1015](https://learn.microsoft.com/nuget/reference/errors-and-warnings/nu1015). Le `.csproj` du message est le projet que le SDK compile en coulisse pour une application basée sur un fichier. Le SDK 10.0.112 l'appelait `l12_package_no_version.csproj` ; les SDK 10.0.401 et 11.0.101 l'appellent `l12_package_no_version.cs.csproj` ; `check.sh` écrit le premier nom :
 
 ```text
 l12_package_no_version.csproj : error NU1015: The following PackageReference item(s) do not have a version specified: CsvHelper
@@ -255,7 +255,7 @@ Successfully created package 'Fretboard.1.0.0.nupkg'.
 - Sans option, `dotnet pack` compile en Release, pas en Debug.
 - La version est 1.0.0 parce que le projet n'en fixe aucune. `<Version>` dans le fichier de projet la change, et le package prend le nom du projet, sauf si `<PackageId>` en donne un autre ([propriétés des packages](https://learn.microsoft.com/dotnet/core/project-sdk/msbuild-props#package-properties)).
 - Le message sur le readme est un conseil, pas une erreur : nuget.org affiche le readme d'un package sur sa page.
-- Un `.nupkg` est un fichier zip. Il contient `lib/net10.0/Fretboard.dll` et `Fretboard.nuspec`, qui décrit le package et liste CsvHelper comme dépendance : un projet qui installe Fretboard reçoit aussi CsvHelper. L'exercice 4 regarde à l'intérieur.
+- Un `.nupkg` est un fichier zip. Il contient `lib/net11.0/Fretboard.dll` et `Fretboard.nuspec`, qui décrit le package et liste CsvHelper comme dépendance : un projet qui installe Fretboard reçoit aussi CsvHelper. L'exercice 4 regarde à l'intérieur.
 
 [`dotnet nuget push`](https://learn.microsoft.com/dotnet/core/tools/dotnet-nuget-push) publie un package sur nuget.org, avec un compte et une clé d'API. Ce cours ne le publie pas.
 
@@ -501,7 +501,7 @@ foreach (string line in nuspec.ReadToEnd().Split('\n').Where(line => line.Contai
 ```text
 _rels/.rels
 Fretboard.nuspec
-lib/net10.0/Fretboard.dll
+lib/net11.0/Fretboard.dll
 [Content_Types].xml
 package/services/metadata/core-properties/(random).psmdcp
 <dependency id="CsvHelper" version="33.1.0" exclude="Build,Analyzers" />

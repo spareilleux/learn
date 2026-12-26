@@ -41,7 +41,7 @@ step() {
   compare "$name"
 }
 
-cs() { dotnet csharp/bin/Release/net10.0/rabbit.dll "$@"; }
+cs() { dotnet csharp/bin/Release/net11.0/rabbit.dll "$@"; }
 java_client() { java -jar java/client/target/rabbitmq-client.jar "$@"; }
 spring() { java -jar java/spring/target/orders-spring.jar "$@"; }
 # Runs a CLI tool inside the broker's container, like docker exec rabbitmq rabbitmqctl ...

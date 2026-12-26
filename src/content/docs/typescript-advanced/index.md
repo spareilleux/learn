@@ -71,7 +71,7 @@ Lessons 5 to 12 are planned and not written yet.
 ## Prerequisites
 
 - [Node.js 24](https://nodejs.org/) and [Git](https://git-scm.com/downloads). On Windows, run the course script from Git Bash: `npm ci`, then `bash check.sh` in `code/typescript-advanced`.
-- The [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and a [JDK 25](https://openjdk.org/projects/jdk/25/), only for the comparisons; `check.sh` skips them when `dotnet` or `java` is missing.
+- The [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) and a [JDK 25](https://openjdk.org/projects/jdk/25/), only for the comparisons; `check.sh` skips them when `dotnet` or `java` is missing.
 
 ## Related courses on this site
 

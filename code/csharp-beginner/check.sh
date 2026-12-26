@@ -95,7 +95,7 @@ compare l10_where_root
 test_summary() {
   sed -E -e 's#^.*[\/]([A-Za-z0-9_.]+\.cs\([0-9]+,[0-9]+\))#\1#' -e 's# \[[^]]*\.csproj\]$##' \
          -e 's/ \[(< )?[0-9]+ m?s\]$//' -e 's/, Duration: [0-9]+ m?s//' |
-    grep -vE '^ *(Determining projects|Restored |All projects|[0-9]+ of [0-9]+ projects|[A-Za-z.]+ -> |Test run for |VSTest version|Starting test execution|A total of |at |Stack Trace:|----- Inner Stack Trace|\[xUnit\.net)' |
+    grep -vE '^ *(Determining projects|Restored |All projects|[0-9]+ of [0-9]+ projects|[A-Za-z.]+ -> |Test run for |VSTest version|VSTEST_ARTIFACTS_DIRECTORY |Starting test execution|A total of |at |Stack Trace:|----- Inner Stack Trace|\[xUnit\.net)' |
     grep -vE '^[[:space:]]*$' |
     LC_ALL=C awk '
       /^  Failed / { if (block != "") print "2" block; block = $0; next }
@@ -125,7 +125,7 @@ code=$?
 {
   test_summary < out/l12_solution.raw.txt
   echo "exit $code"
-  if [ -f l12-project/Fretboard.App/bin/Debug/net10.0/Fretboard.App.dll ]; then
+  if [ -f l12-project/Fretboard.App/bin/Debug/net11.0/Fretboard.App.dll ]; then
     echo "Fretboard.App built by dotnet test: yes"
   else
     echo "Fretboard.App built by dotnet test: no"

@@ -132,8 +132,8 @@ This is the part of an MCP server you can test like any other code, and it's whe
 `claude mcp add` writes the configuration; `--scope project` puts it in `.mcp.json`, committed with the repository ([Claude Code MCP](https://code.claude.com/docs/en/mcp)). On 2026-09-14 at 22:56 UTC, in an empty Git repository:
 
 ```text
-> claude mcp add --scope project learn -- dotnet code/agentic-coding/mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll --docs src/content/docs
-Added stdio MCP server learn with command: dotnet code/agentic-coding/mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll --docs src/content/docs to project config
+> claude mcp add --scope project learn -- dotnet code/agentic-coding/mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll --docs src/content/docs
+Added stdio MCP server learn with command: dotnet code/agentic-coding/mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll --docs src/content/docs to project config
 File modified: C:\…\mcpadd\.mcp.json
 > claude mcp get learn
 learn:
@@ -141,7 +141,7 @@ learn:
   Status: ⏸ Pending approval (run `claude` to approve)
   Type: stdio
   Command: dotnet
-  Args: code/agentic-coding/mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll --docs src/content/docs
+  Args: code/agentic-coding/mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll --docs src/content/docs
   Environment:
 
 To remove this server, run: claude mcp remove learn -s project
@@ -189,11 +189,11 @@ The example [`.mcp.json`](https://github.com/spareilleux/learn/blob/13143d3a4d1d
 Codex keeps MCP servers in `config.toml`, `~/.codex/config.toml` by default or `.codex/config.toml` in a trusted project ([Codex MCP](https://learn.chatgpt.com/docs/extend/mcp)). With `CODEX_HOME` pointing to an empty folder, on 2026-09-14 at 22:57 UTC, Codex CLI 0.154.0, from the root of this repository (a warning about PATH aliases in a temporary folder removed):
 
 ```text
-> codex mcp add learn -- dotnet code/agentic-coding/mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll --docs src/content/docs
+> codex mcp add learn -- dotnet code/agentic-coding/mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll --docs src/content/docs
 Added global MCP server 'learn'.
 > codex mcp list
 Name   Command  Args                                                                                       Env  Cwd  Status   Auth
-learn  dotnet   code/agentic-coding/mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll --docs src/content/docs  -    -    enabled  Unsupported
+learn  dotnet   code/agentic-coding/mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll --docs src/content/docs  -    -    enabled  Unsupported
 ```
 
 and the file it wrote:
@@ -201,7 +201,7 @@ and the file it wrote:
 ```toml
 [mcp_servers.learn]
 command = "dotnet"
-args = ["code/agentic-coding/mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll", "--docs", "src/content/docs"]
+args = ["code/agentic-coding/mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll", "--docs", "src/content/docs"]
 ```
 
 `codex mcp list` doesn't start the server: "enabled" means configured, not connected. [The example `config.toml`](https://github.com/spareilleux/learn/blob/13143d3a4d1d7d7b97fd087d4ad89c00e42fe788/code/agentic-coding/config/codex/config.toml) adds two keys: `startup_timeout_sec = 30`, because the default is 10 seconds and a first `dotnet` start can be slower; and `default_tools_approval_mode = "approve"`, one of `auto`, `prompt`, `writes` and `approve`, where "the `writes` mode prompts for tools that aren't marked read-only". Codex also has `cwd`, `enabled_tools` and `disabled_tools` per server. A session that actually calls the tools is *to verify*, after the usage limit of lesson 1; so is the working directory the relative paths resolve against when `cwd` isn't set.

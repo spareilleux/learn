@@ -46,7 +46,7 @@ Fretboard.Tests
 `dotnet test` in the same folder runs the tests of the one test project:
 
 ```text
-Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6 - Fretboard.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6 - Fretboard.Tests.dll (net11.0)
 ```
 
 `dotnet test` builds only what the tests need: the test project and the library. After `dotnet clean` and `dotnet test`, `check.sh` finds no compiled `Fretboard.App`. With a compile error added to the app's `Program.cs`, `dotnet test` still passed and exited with 0, while `dotnet build` failed. Passing tests don't prove that the whole solution compiles: run `dotnet build` too.
@@ -153,7 +153,7 @@ Console.WriteLine($"CsvHelper: {fields.Length} fields: {string.Join(" | ", field
 CsvHelper: 3 fields: Crosby, Stills & Nash | Suite: Judy Blue Eyes | 1969
 ```
 
-The first `dotnet run` downloads the package into a folder that all your projects share, the [global packages folder](https://learn.microsoft.com/nuget/consume-packages/managing-the-global-packages-and-cache-folders), `.nuget/packages` in your home folder. The version is required: without `@33.1.0`, the restore stops with [NU1015](https://learn.microsoft.com/nuget/reference/errors-and-warnings/nu1015). The `.csproj` in the message is the project that the SDK builds behind a file-based app. SDK 10.0.112 names it `l12_package_no_version.csproj`, and SDK 10.0.401, the one CI runs, `l12_package_no_version.cs.csproj`; `check.sh` writes the first name:
+The first `dotnet run` downloads the package into a folder that all your projects share, the [global packages folder](https://learn.microsoft.com/nuget/consume-packages/managing-the-global-packages-and-cache-folders), `.nuget/packages` in your home folder. The version is required: without `@33.1.0`, the restore stops with [NU1015](https://learn.microsoft.com/nuget/reference/errors-and-warnings/nu1015). The `.csproj` in the message is the project that the SDK builds behind a file-based app. SDK 10.0.112 named it `l12_package_no_version.csproj`; SDK 10.0.401 and 11.0.101 name it `l12_package_no_version.cs.csproj`; `check.sh` writes the first name:
 
 ```text
 l12_package_no_version.csproj : error NU1015: The following PackageReference item(s) do not have a version specified: CsvHelper
@@ -255,7 +255,7 @@ Successfully created package 'Fretboard.1.0.0.nupkg'.
 - With no option, `dotnet pack` builds in Release, not Debug.
 - The version is 1.0.0 because the project sets none. `<Version>` in the project file changes it, and the package takes the project's name unless `<PackageId>` gives another ([package properties](https://learn.microsoft.com/dotnet/core/project-sdk/msbuild-props#package-properties)).
 - The message about the readme is advice, not an error: nuget.org shows a package's readme on its page.
-- A `.nupkg` is a zip file. It holds `lib/net10.0/Fretboard.dll` and `Fretboard.nuspec`, which describes the package and lists CsvHelper as a dependency: a project that installs Fretboard gets CsvHelper too. Exercise 4 looks inside.
+- A `.nupkg` is a zip file. It holds `lib/net11.0/Fretboard.dll` and `Fretboard.nuspec`, which describes the package and lists CsvHelper as a dependency: a project that installs Fretboard gets CsvHelper too. Exercise 4 looks inside.
 
 [`dotnet nuget push`](https://learn.microsoft.com/dotnet/core/tools/dotnet-nuget-push) publishes a package to nuget.org, with an account and an API key. This course doesn't publish it.
 
@@ -501,7 +501,7 @@ foreach (string line in nuspec.ReadToEnd().Split('\n').Where(line => line.Contai
 ```text
 _rels/.rels
 Fretboard.nuspec
-lib/net10.0/Fretboard.dll
+lib/net11.0/Fretboard.dll
 [Content_Types].xml
 package/services/metadata/core-properties/(random).psmdcp
 <dependency id="CsvHelper" version="33.1.0" exclude="Build,Analyzers" />

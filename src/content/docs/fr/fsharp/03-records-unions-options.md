@@ -102,7 +102,7 @@ low.Note <- "D"
 ```
 
 ```text
-l03_record_immutable.fsx(4,1): error FS0005: This field is not mutable
+l03_record_immutable.fsx(4,5): error FS0005: This field is not mutable
 ```
 
 `FSI_0001` est le module dans lequel F# Interactive enveloppe le script. Un record C# à paramètres positionnels se comporte de la même façon, mais un record C# peut aussi avoir des propriétés `set`, et un `new` C# peut laisser une propriété à sa valeur par défaut. Un record F# a toujours toutes ses valeurs, dès le départ.
