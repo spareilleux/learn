@@ -1,0 +1,23 @@
+name: Duet and dots course examples
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['astro.config.mjs', 'src/content/docs/index.mdx', 'src/content/docs/fr/index.mdx', 'src/content/docs/es/index.mdx', 'code/duet-dots/**', 'src/content/docs/duet-dots/**', 'src/content/docs/fr/duet-dots/**', 'src/content/docs/es/duet-dots/**', '.github/workflows/duet-dots-examples.yml']
+  pull_request:
+    paths: ['astro.config.mjs', 'src/content/docs/index.mdx', 'src/content/docs/fr/index.mdx', 'src/content/docs/es/index.mdx', 'code/duet-dots/**', 'src/content/docs/duet-dots/**', 'src/content/docs/fr/duet-dots/**', 'src/content/docs/es/duet-dots/**', '.github/workflows/duet-dots-examples.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: node --test code/duet-dots/lab.test.mjs code/duet-dots/navigation.test.mjs
