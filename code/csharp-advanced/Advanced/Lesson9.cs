@@ -387,6 +387,8 @@ public static class Lesson9
             sent++;
         }
 
+        // The block refuses items a moment before its Completion task ends
+        await Completes(block.Completion, 1);
         Line($"{"ActionBlock, BoundedCapacity 2",-34} block {block.Completion.Status}; SendAsync returned false before the end {sent < 1000}");
         Machine($"ActionBlock accepted {sent} items");
 
