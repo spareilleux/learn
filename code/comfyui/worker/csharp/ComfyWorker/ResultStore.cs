@@ -31,8 +31,9 @@ public sealed class ResultStore(string root)
                 JsonSerializer.Serialize(file, new JsonObject { ["owner"] = owner, ["expires"] = DateTimeOffset.UtcNow.Add(lease) });
                 return true;
             }
-            catch (IOException) when (File.Exists(path))
+            catch (IOException) when (tries == 0 || File.Exists(path))
             {
+                if (!File.Exists(path)) continue; // its owner has just released it: try once more
                 var claim = ReadClaim(path);
                 if (claim is null || claim.Value.Expires > DateTimeOffset.UtcNow) return false;
                 File.Delete(path); // expired: try once more

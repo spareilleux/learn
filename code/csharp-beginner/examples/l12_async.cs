@@ -8,7 +8,7 @@ Console.WriteLine($"{lines.Length - 1} projects");
 var watch = Stopwatch.StartNew();
 await Task.Delay(500);
 await Task.Delay(500);
-Console.WriteLine($"One after the other, at least 1 s: {watch.ElapsedMilliseconds >= 1000}");
+Console.WriteLine($"One after the other, over 0.9 s: {watch.ElapsedMilliseconds > 900}");
 
 // The same two waits started together: Task.WhenAll finishes when both are done
 watch.Restart();

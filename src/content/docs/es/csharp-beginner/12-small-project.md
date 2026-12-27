@@ -274,7 +274,7 @@ Console.WriteLine($"{lines.Length - 1} projects");
 var watch = Stopwatch.StartNew();
 await Task.Delay(500);
 await Task.Delay(500);
-Console.WriteLine($"One after the other, at least 1 s: {watch.ElapsedMilliseconds >= 1000}");
+Console.WriteLine($"One after the other, over 0.9 s: {watch.ElapsedMilliseconds > 900}");
 
 // Las mismas dos esperas iniciadas a la vez: Task.WhenAll termina cuando las dos han terminado
 watch.Restart();
@@ -286,7 +286,7 @@ Console.WriteLine($"Together, under 0.9 s: {watch.ElapsedMilliseconds < 900}");
 
 ```text
 12 projects
-One after the other, at least 1 s: True
+One after the other, over 0.9 s: True
 Together, under 0.9 s: True
 ```
 

@@ -49,7 +49,7 @@ jobs:
           curl -fsSL -o "$RUNNER_TEMP/$ASSET" "https://github.com/LadybugDB/ladybug/releases/download/v$LBUG_VERSION/$ASSET"
           mkdir -p "$RUNNER_TEMP/lbug"
           case "$ASSET" in
-            *.zip) unzip -q "$RUNNER_TEMP/$ASSET" -d "$RUNNER_TEMP/lbug" ;;
+            *.zip) 7z x -y "$RUNNER_TEMP/$ASSET" -o"$RUNNER_TEMP/lbug" ;; # Git Bash on the Windows runners no longer has unzip
             *) tar -xzf "$RUNNER_TEMP/$ASSET" -C "$RUNNER_TEMP/lbug" ;;
           esac
           ls -R "$RUNNER_TEMP/lbug"
@@ -61,7 +61,7 @@ jobs:
           curl -fsSL -o "$RUNNER_TEMP/19-$ASSET" "https://github.com/LadybugDB/ladybug/releases/download/v$LBUG19_VERSION/$ASSET"
           mkdir -p "$RUNNER_TEMP/lbug19"
           case "$ASSET" in
-            *.zip) unzip -q "$RUNNER_TEMP/19-$ASSET" -d "$RUNNER_TEMP/lbug19" && mv "$RUNNER_TEMP/lbug19/lbug.exe" "$RUNNER_TEMP/lbug19/lbug19.exe" ;;
+            *.zip) 7z x -y "$RUNNER_TEMP/19-$ASSET" -o"$RUNNER_TEMP/lbug19" && mv "$RUNNER_TEMP/lbug19/lbug.exe" "$RUNNER_TEMP/lbug19/lbug19.exe" ;;
             *) tar -xzf "$RUNNER_TEMP/19-$ASSET" -C "$RUNNER_TEMP/lbug19" && mv "$RUNNER_TEMP/lbug19/lbug" "$RUNNER_TEMP/lbug19/lbug19" ;;
           esac
           ls -R "$RUNNER_TEMP/lbug19"
@@ -72,7 +72,7 @@ jobs:
         run: |
           curl -fsSL -o "$RUNNER_TEMP/$ASSET" "https://github.com/duckdb/duckdb/releases/download/v$DUCKDB_VERSION/$ASSET"
           mkdir -p "$RUNNER_TEMP/duckdb"
-          unzip -q "$RUNNER_TEMP/$ASSET" -d "$RUNNER_TEMP/duckdb"
+          if [ "$RUNNER_OS" = Windows ]; then 7z x -y "$RUNNER_TEMP/$ASSET" -o"$RUNNER_TEMP/duckdb"; else unzip -q "$RUNNER_TEMP/$ASSET" -d "$RUNNER_TEMP/duckdb"; fi
           echo "$RUNNER_TEMP/duckdb" >> "$GITHUB_PATH"
       - run: bash code/ladybugdb/check.sh
 
@@ -104,7 +104,7 @@ jobs:
           curl -fsSL -o "$RUNNER_TEMP/$ASSET" "https://github.com/LadybugDB/ladybug/releases/download/v$LBUG_VERSION/$ASSET"
           mkdir -p "$RUNNER_TEMP/lbug"
           case "$ASSET" in
-            *.zip) unzip -q "$RUNNER_TEMP/$ASSET" -d "$RUNNER_TEMP/lbug" ;;
+            *.zip) 7z x -y "$RUNNER_TEMP/$ASSET" -o"$RUNNER_TEMP/lbug" ;; # Git Bash on the Windows runners no longer has unzip
             *) tar -xzf "$RUNNER_TEMP/$ASSET" -C "$RUNNER_TEMP/lbug" ;;
           esac
           echo "$RUNNER_TEMP/lbug" >> "$GITHUB_PATH"
@@ -141,7 +141,7 @@ jobs:
           curl -fsSL -o "$RUNNER_TEMP/$ASSET" "https://github.com/LadybugDB/ladybug/releases/download/v$LBUG_VERSION/$ASSET"
           mkdir -p "$RUNNER_TEMP/lbug"
           case "$ASSET" in
-            *.zip) unzip -q "$RUNNER_TEMP/$ASSET" -d "$RUNNER_TEMP/lbug" ;;
+            *.zip) 7z x -y "$RUNNER_TEMP/$ASSET" -o"$RUNNER_TEMP/lbug" ;; # Git Bash on the Windows runners no longer has unzip
             *) tar -xzf "$RUNNER_TEMP/$ASSET" -C "$RUNNER_TEMP/lbug" ;;
           esac
           echo "$RUNNER_TEMP/lbug" >> "$GITHUB_PATH"
