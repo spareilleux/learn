@@ -24,7 +24,7 @@ sh_step ${L}_liveness_events "kubectl get events -n $L --field-selector involved
 
 # Readiness probe on a missing path: Running, never Ready, never restarted
 step ${L}_apply_readiness kubectl apply -n $L -f l02/readiness-fail.yaml
-wait_for 120 "kubectl get events -n $L --field-selector involvedObject.name=readiness-fail,reason=Unhealthy -o name | grep -q ."
+wait_for 120 "kubectl get events -n $L --field-selector involvedObject.name=readiness-fail,reason=Unhealthy -o custom-columns=MESSAGE:.message --no-headers | grep -qv 'connection refused'"
 step ${L}_readiness_get kubectl get pod -n $L readiness-fail
 step ${L}_readiness_conditions kubectl get pod -n $L readiness-fail -o jsonpath='{range .status.conditions[*]}{.type}={.status}{"\n"}{end}'
 sh_step ${L}_readiness_events "kubectl get events -n $L --field-selector involvedObject.name=readiness-fail,type=Warning -o custom-columns=TYPE:.type,REASON:.reason,MESSAGE:.message --no-headers | grep -v 'connection refused' | sort -u"

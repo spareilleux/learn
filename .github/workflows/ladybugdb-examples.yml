@@ -123,6 +123,9 @@ jobs:
           - os: macos-latest
             asset: lbug_cli-osx-arm64.tar.gz
     runs-on: ${{ matrix.os }}
+    env:
+      # The Maven on the macOS runner doesn't set this itself, and Java 25 then prints warnings in the outputs
+      MAVEN_OPTS: --enable-native-access=ALL-UNNAMED
     defaults:
       run:
         shell: bash
