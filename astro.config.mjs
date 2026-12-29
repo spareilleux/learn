@@ -227,6 +227,12 @@ export default defineConfig({
 									items: [{ autogenerate: { directory: 'agentic-coding' } }],
 								},
 								{
+									label: 'Claude Duet and ChatGPT dots',
+									translations: { fr: 'Claude Duet et ChatGPT Dots', es: 'Claude Duet y ChatGPT dots' },
+									collapsed: true,
+									items: [{ autogenerate: { directory: 'duet-dots' } }],
+								},
+								{
 									label: 'SlashForge, workflow commands for Claude Code',
 									translations: { fr: 'SlashForge, des commandes de workflow pour Claude Code', es: 'SlashForge, comandos de flujo de trabajo para Claude Code' },
 									collapsed: true,
