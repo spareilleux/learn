@@ -233,6 +233,12 @@ export default defineConfig({
 									items: [{ autogenerate: { directory: 'duet-dots' } }],
 								},
 								{
+									label: 'Engineering with AI: eight-session roadmap',
+									translations: { fr: "Ingénierie avec l'IA : parcours en huit séances", es: 'Ingeniería con IA: itinerario de ocho sesiones' },
+									collapsed: true,
+									items: [{ autogenerate: { directory: 'engineering-ai-roadmap' } }],
+								},
+								{
 									label: 'SlashForge, workflow commands for Claude Code',
 									translations: { fr: 'SlashForge, des commandes de workflow pour Claude Code', es: 'SlashForge, comandos de flujo de trabajo para Claude Code' },
 									collapsed: true,
