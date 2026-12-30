@@ -11,7 +11,7 @@ Learn to operate a [ChatGPT dot](https://help.openai.com/en/articles/20001530-ge
 
 ## Prerequisites
 
-An account and one existing authorised responsibility. An isolated repository is optional; no additional subscription or API key is needed for these exercises.
+An account and one existing authorised responsibility. An isolated repository is optional. The written exercises need no additional subscription or API key. Actual use of Claude Duet requires an eligible paid account; dot availability depends on your account.
 
 ## Plan
 

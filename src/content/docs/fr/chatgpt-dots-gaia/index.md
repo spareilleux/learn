@@ -11,7 +11,7 @@ Apprendre à employer un [dot ChatGPT](https://help.openai.com/en/articles/20001
 
 ## Prérequis
 
-Un compte et une responsabilité déjà autorisée. Dépôt isolé facultatif ; aucun abonnement supplémentaire ou nouvelle clé API nécessaire pour les exercices.
+Un compte et une responsabilité déjà autorisée. Dépôt isolé facultatif. Les exercices écrits ne nécessitent aucun abonnement supplémentaire ni nouvelle clé API. L'usage réel de Claude Duet exige un compte payant admissible ; la disponibilité des dots dépend de votre compte.
 
 ## Plan
 

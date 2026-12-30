@@ -11,7 +11,7 @@ Aprender a utilizar un [dot de ChatGPT](https://help.openai.com/en/articles/2000
 
 ## Requisitos previos
 
-Una cuenta y una responsabilidad previamente autorizada. Repositorio aislado opcional; no se necesita una suscripción adicional ni una nueva clave API para practicar.
+Una cuenta y una responsabilidad previamente autorizada. Repositorio aislado opcional. Los ejercicios escritos no requieren una suscripción adicional ni una nueva clave API. El uso real de Claude Duet requiere una cuenta de pago elegible; la disponibilidad de los dots depende de su cuenta.
 
 ## Plan
 
