@@ -233,6 +233,12 @@ export default defineConfig({
 									items: [{ autogenerate: { directory: 'duet-dots' } }],
 								},
 								{
+									label: 'ChatGPT dots and Gaia',
+									translations: { fr: 'ChatGPT Dots et Gaia', es: 'ChatGPT dots y Gaia' },
+									collapsed: true,
+									items: [{ autogenerate: { directory: 'chatgpt-dots-gaia' } }],
+								},
+								{
 									label: 'SlashForge, workflow commands for Claude Code',
 									translations: { fr: 'SlashForge, des commandes de workflow pour Claude Code', es: 'SlashForge, comandos de flujo de trabajo para Claude Code' },
 									collapsed: true,
