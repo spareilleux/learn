@@ -20,7 +20,7 @@ Classer chaque affirmation et rédiger un verdict de revue borné.
 <details>
 <summary>Solution</summary>
 
-Qualification CPU seulement ; rendu natif inconnu. Garder le brouillon, demander une capture A/B/A comparable et une décision distincte de promotion. Une nouvelle révision invalide le reçu précédent.
+Qualification CPU seulement ; rendu natif inconnu. Garder le brouillon, demander une capture A/B/A comparable et une décision distincte de promotion. Le reçu précédent reste une preuve historique de sa révision exacte ; il ne qualifie pas la nouvelle révision.
 
 </details>
 

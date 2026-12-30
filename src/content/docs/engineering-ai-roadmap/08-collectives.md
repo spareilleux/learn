@@ -7,20 +7,20 @@ sidebar:
 
 ## Concept
 
-Separate planner, executor, independent judge and decision owner. Use explicit constraints, resource budgets, priorities and degraded modes; no single agent certifies its own work.
+Treat planning, execution, independent review and decision ownership as temporary responsibilities, not a fixed hierarchy or a single collective mind. Like participants in an ecosystem, humans and agents negotiate who can contribute, rotate roles when useful, and make explicit resource commitments to avoid conflicting work. The human retains authority for consequential decisions; an independent judge must remain separate from the author of each decision or deliverable.
 
 ## Example
 
-A simulated habitat pump fails while a second pump is available and budget is limited. The scheduler proposes alternatives to a decision owner. This is a conceptual exercise, not life-support design.
+A simulated habitat pump fails while a second pump is available and budget is limited. Peers negotiate availability and propose alternatives within a shared resource budget. This is a conceptual exercise, not life-support design.
 
 ## Exercise
 
-Draw roles, three priorities and the stop rule; identify a conflicting objective.
+Negotiate temporary roles among peers, three priorities, resource commitments and a stop rule; identify a conflicting objective and who can independently assess the decision.
 
 <details>
 <summary>Solution</summary>
 
-The planner proposes, executor simulates, independent judge tests assumptions and the owner decides. Prioritise the stated safety constraint, resource budget and service continuity; choose a degraded state if no feasible option. Never treat a simulated outcome as a real safety guarantee.
+Peers agree who will propose options and who will simulate them, with an independent reviewer who did not author the proposal. Reserve a resource budget and record commitments before executing; rotate responsibilities for the next problem without losing independent review. The human decides any consequential change. Prioritise the stated safety constraint, resource budget and service continuity; choose a degraded state if no feasible option. Never treat a simulated outcome as a real safety guarantee.
 
 </details>
 

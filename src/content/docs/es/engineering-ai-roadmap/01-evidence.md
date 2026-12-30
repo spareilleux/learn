@@ -20,7 +20,7 @@ Clasifique cada afirmación y redacte un veredicto acotado.
 <details>
 <summary>Solución</summary>
 
-Solo cualificación CPU; renderizado nativo desconocido. Mantenga el borrador, solicite captura A/B/A comparable y decisión de promoción distinta. Otra revisión invalida el recibo previo.
+Solo cualificación CPU; renderizado nativo desconocido. Mantenga el borrador, solicite captura A/B/A comparable y decisión de promoción distinta. El recibo previo sigue siendo evidencia histórica de su revisión exacta; no califica una revisión posterior.
 
 </details>
 

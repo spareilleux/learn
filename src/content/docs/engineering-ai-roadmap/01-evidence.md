@@ -20,7 +20,7 @@ Classify each claim and write a narrow reviewer verdict.
 <details>
 <summary>Solution</summary>
 
-CPU qualification only; native rendering unknown. Keep the draft, request a matching A/B/A capture and separate promotion decision. A later revision invalidates the earlier receipt.
+CPU qualification only; native rendering unknown. Keep the draft, request a matching A/B/A capture and separate promotion decision. The earlier receipt remains historical evidence for its exact revision; it cannot qualify the later revision.
 
 </details>
 
