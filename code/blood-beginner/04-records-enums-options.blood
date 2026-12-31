@@ -1,0 +1,22 @@
+namespace blood_beginner
+
+pub struct Count { accepted: u64, refused: u64 }
+
+pub enum Status { Empty, Observed { count: u64 } }
+
+pub fn observed(c: Count) -> Status {
+    let n = c.accepted + c.refused
+    if n == 0 { .Empty } else { .Observed(n) }
+}
+
+pub fn status_count(s: Status) -> Option<u64> {
+    match s {
+        .Empty => .None,
+        .Observed(n) => .Some(n),
+    }
+}
+
+test "absence differs from a measured count" {
+    assert status_count(observed(Count { accepted: 2, refused: 1 })) == .Some(3)
+    assert status_count(observed(Count { accepted: 0, refused: 0 })) == .None
+}

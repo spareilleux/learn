@@ -1,0 +1,16 @@
+namespace blood_beginner
+
+pub fn sum_samples(xs: Vec<i64>) -> i64 {
+    let total: i64 = 0
+    for x in xs {
+        total += x
+    }
+    total
+}
+
+test "sum and empty vector" {
+    let xs: Vec<i64> = [12, -4, 7]
+    let empty: Vec<i64> = []
+    assert sum_samples(xs) == 15
+    assert sum_samples(empty) == 0
+}

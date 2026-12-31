@@ -1,0 +1,9 @@
+# Unverified teaching lab / laboratoire / laboratorio
+
+**NOT_RUN.** The snippets are original; rule and default tactic follow the pinned upstream syntax. See the [external crate example](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/tests/outside/MODULE.bazel) to set up an existing trusted Bazel workspace. Copy this `lab` directory into that workspace with package path `lab`; expected full verification target `bazel build //lab:credits` (not run here). The incremental `bazel run //lab:credits.dev` is diagnostic only. Never use `--unproved` or `proved=False` as proof evidence. Record the real compiler revision, exit, proof output and axioms. Use private trusted caches. If it fails, report the first actual obligation or error, not a fake green.
+
+Mutate only an isolated copy: change `balance - amount` to `balance`. Expected: exact unchanged postcondition refuses this mutant (counterexample 30,12). Restore exact source and re-run full build. Independently replay the 0..50 finite model at the host boundary. No deployment.
+
+The separate logic-example.antt illustrates reflexivity. It belongs in an independently configured AnTT project using the pinned [primer](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/docs/primer.md). Complete check with no holes, not the developer allow-holes mode. NOT_RUN.
+
+The optional finite_oracle.rs exercise is deliberately independent of the Rattle toolchain. On an authorised computer with Rust already installed, compile it with rustc finite_oracle.rs, run the produced executable and again with --mutant. Expected by analytic derivation: baseline 2601 pairs, 1326 admitted, 1275 refused, 0 differences, 6 out-of-domain integer refusals, exit 0; mutant 1275 differences and exit 2. NOT_RUN, no parser or host integration claim.

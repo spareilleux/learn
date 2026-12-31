@@ -1,0 +1,3 @@
+# Upstream attribution
+
+Rattle and AnTT: Anthropic PBC, original public release commit 3237c1496bb7566637d2bacf51c67d8c984d4e56. The small Bazel rule skeleton and default tactic import follow the examples in the pinned [Rattle guide](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md). These instructional adaptations retain the pinned [Apache-2.0 license](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE), copied verbatim as UPSTREAM-LICENSE.txt. The course's original ledger examples and original prose are separate educational material; this upstream notice does not assert that any proof was executed. Upstream LICENSE Git blob SHA 16fe87b06e802f094b3fbb0894b137bca2b16ef1.
