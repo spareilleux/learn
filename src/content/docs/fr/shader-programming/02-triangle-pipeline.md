@@ -8,13 +8,13 @@ sidebar:
 
 ## Des trois sommets aux fragments
 
-![Trois points colorés forment un triangle ; la grille montre les fragments et couleurs interpolées.](/learn/shader-lab/fr/step-1.svg)
+![Trois points colorés forment un triangle ; la grille montre les fragments et couleurs interpolées.](../../../shader-lab/fr/step-1.svg)
 
 Positions et couleurs des sommets sont les entrées. À l'intérieur du triangle, les couleurs se mélangent ; à l'extérieur, aucun fragment.
 
 *Démonstration illustrative CPU/navigateur. Ni image Vulkan native, ni mesure NASA, ni benchmark.*
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../../shader-lab/fr/)
 
 Imagine un triangle : trois invocations vertex produisent positions et couleurs ; le rasterizer crÃ©e des fragments ; chaque invocation fragment lit les valeurs interpolÃ©es.
 

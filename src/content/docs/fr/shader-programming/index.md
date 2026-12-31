@@ -9,9 +9,9 @@ sidebar:
 
 ## Ouvre le laboratoire visuel avant d'écrire le code
 
-![La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance.](/learn/shader-lab/fr/step-3.svg)
+![La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance.](../../shader-lab/fr/step-3.svg)
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../shader-lab/fr/)
 
 À essayer : compare la forme brute, les normales et la lumière diffuse ; tourne la lumière ; puis varie la rugosité de 0,1 à 0,9. Le contour doit rester identique. La texture modifie seulement la couleur.
 

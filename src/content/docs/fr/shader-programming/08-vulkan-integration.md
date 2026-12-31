@@ -8,13 +8,13 @@ sidebar:
 
 ## Ce que font l'hôte et le GPU
 
-![Les données hôte traversent le shader vertex, le rasterizer et le shader fragment avant l'image.](/learn/shader-lab/fr/step-5.svg)
+![Les données hôte traversent le shader vertex, le rasterizer et le shader fragment avant l'image.](../../../shader-lab/fr/step-5.svg)
 
 Un fichier compilé n'est pas une image. Les liaisons de l'hôte et les étapes GPU sont deux responsabilités distinctes.
 
 *Démonstration illustrative CPU/navigateur. Ni image Vulkan native, ni mesure NASA, ni benchmark.*
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../../shader-lab/fr/)
 
 Un module compilé n’est qu’un ingrédient. L’application hôte possède device, descripteurs, layouts, pipeline, attachments, buffers de commandes et synchronisation.
 

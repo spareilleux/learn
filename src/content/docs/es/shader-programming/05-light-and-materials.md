@@ -8,13 +8,13 @@ sidebar:
 
 ## Una forma, cuatro aspectos
 
-![La misma esfera con color plano, normales, luz difusa y brillo.](/learn/shader-lab/es/step-3.svg)
+![La misma esfera con color plano, normales, luz difusa y brillo.](../../../shader-lab/es/step-3.svg)
 
 La malla no cambia: el color y la iluminación revelan el volumen y el brillo.
 
 *Demostración ilustrativa CPU/navegador. No es una imagen Vulkan nativa, una medición NASA ni un benchmark.*
 
-[Laboratorio interactivo (sin instalación)](/learn/shader-lab/es/)
+[Laboratorio interactivo (sin instalación)](../../../shader-lab/es/)
 
 La misma piedra cambia entre amanecer y mediodía. La geometría describe la superficie, el albedo la reflectancia difusa y la iluminación lo que llega a la cámara.
 

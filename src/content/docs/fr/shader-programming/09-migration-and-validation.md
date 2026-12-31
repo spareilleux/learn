@@ -8,13 +8,13 @@ sidebar:
 
 ## Comparer la même image
 
-![Deux images synthétiques équivalentes et une vue amplifiée des différences.](/learn/shader-lab/fr/step-6.svg)
+![Deux images synthétiques équivalentes et une vue amplifiée des différences.](../../../shader-lab/fr/step-6.svg)
 
 A et B utilisent les mêmes entrées. Le gris signifie ici une différence nulle par construction ; aucune comparaison native n'a été mesurée.
 
 *Démonstration illustrative CPU/navigateur. Ni image Vulkan native, ni mesure NASA, ni benchmark.*
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../../shader-lab/fr/)
 
 Conserve une référence GLSL lisible, puis porte un matériau ou une famille de shaders à la fois. Slang facilite types réutilisables, modules et réflexion, mais ne garantit pas automatiquement la même image.
 

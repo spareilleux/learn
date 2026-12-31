@@ -8,13 +8,13 @@ sidebar:
 
 ## From three vertices to fragments
 
-![Three colored points form a triangle; an interpolation grid shows what rasterization makes.](/learn/shader-lab/en/step-1.svg)
+![Three colored points form a triangle; an interpolation grid shows what rasterization makes.](../../shader-lab/en/step-1.svg)
 
 Only the vertex positions and colors are inputs. Inside the triangle, colors blend; outside there is no fragment.
 
 *Illustrative CPU/browser demonstration. Not a native Vulkan frame, NASA measurement, or benchmark.*
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../../shader-lab/en/)
 
 Draw one triangle conceptually: three vertex invocations produce positions and colors; the rasterizer creates fragments; a fragment invocation consumes interpolated values.
 

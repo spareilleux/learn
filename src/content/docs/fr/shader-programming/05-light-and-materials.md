@@ -8,13 +8,13 @@ sidebar:
 
 ## Une forme, quatre aspects
 
-![La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance.](/learn/shader-lab/fr/step-3.svg)
+![La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance.](../../../shader-lab/fr/step-3.svg)
 
 Le maillage ne change pas : seules couleur et lumière révèlent le volume et la brillance.
 
 *Démonstration illustrative CPU/navigateur. Ni image Vulkan native, ni mesure NASA, ni benchmark.*
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../../shader-lab/fr/)
 
 La même pierre change entre l’aube et midi. La géométrie décrit la surface, l’albédo la réflectance diffuse et l’éclairage ce qui atteint la caméra.
 

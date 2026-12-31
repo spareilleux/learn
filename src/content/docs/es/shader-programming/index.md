@@ -9,9 +9,9 @@ sidebar:
 
 ## Abre el laboratorio visual antes de escribir código
 
-![La misma esfera con color plano, normales, luz difusa y brillo.](/learn/shader-lab/es/step-3.svg)
+![La misma esfera con color plano, normales, luz difusa y brillo.](../../shader-lab/es/step-3.svg)
 
-[Laboratorio interactivo (sin instalación)](/learn/shader-lab/es/)
+[Laboratorio interactivo (sin instalación)](../../shader-lab/es/)
 
 Prueba: compara la forma básica, las normales y la luz difusa; gira la luz; varía la rugosidad entre 0,1 y 0,9. El contorno debe ser idéntico. La textura solo modifica el color.
 

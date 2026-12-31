@@ -8,13 +8,13 @@ sidebar:
 
 ## Géométrie et matériau sont distincts
 
-![Contour et sommets identiques avec couleur uniforme ou grains procéduraux ; seuls les pixels changent.](/learn/shader-lab/fr/step-4.svg)
+![Contour et sommets identiques avec couleur uniforme ou grains procéduraux ; seuls les pixels changent.](../../../shader-lab/fr/step-4.svg)
 
 Un détail de couleur ne devient pas une bosse physique, un obstacle ou une mesure du terrain.
 
 *Démonstration illustrative CPU/navigateur. Ni image Vulkan native, ni mesure NASA, ni benchmark.*
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../../shader-lab/fr/)
 
 Un terrain peut paraître riche sans gigaoctets de textures. Détail matériel et relief géométrique sont distincts : une bande de couleur ne devient ni obstacle ni roche mesurée.
 

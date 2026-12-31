@@ -50,4 +50,4 @@ Une migration distincte de rendu de terrain inspirée de paysages comme le cirqu
 
 Ajout de six étapes illustrées et d'un laboratoire navigateur hors ligne. Les illustrations proviennent de formes numériques simples, pas de captures Vulkan ni de mesures de terrain.
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../../shader-lab/fr/)

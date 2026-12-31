@@ -8,13 +8,13 @@ sidebar:
 
 ## De tres vértices a fragmentos
 
-![Tres puntos de colores forman un triángulo; una cuadrícula muestra los fragmentos y los colores interpolados.](/learn/shader-lab/es/step-1.svg)
+![Tres puntos de colores forman un triángulo; una cuadrícula muestra los fragmentos y los colores interpolados.](../../../shader-lab/es/step-1.svg)
 
 Las posiciones y colores de los vértices son entradas. Dentro, los colores se mezclan; fuera no hay fragmentos.
 
 *Demostración ilustrativa CPU/navegador. No es una imagen Vulkan nativa, una medición NASA ni un benchmark.*
 
-[Laboratorio interactivo (sin instalación)](/learn/shader-lab/es/)
+[Laboratorio interactivo (sin instalación)](../../../shader-lab/es/)
 
 Imagina un triÃ¡ngulo: tres invocaciones vertex producen posiciones y colores; el rasterizador crea fragmentos; cada invocaciÃ³n fragment lee valores interpolados.
 

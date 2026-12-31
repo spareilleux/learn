@@ -50,4 +50,4 @@ A separate terrain-rendering migration inspired by landscapes such as the Cirque
 
 Added six illustrated steps and an offline browser lab. The illustrations are generated from simple numerical shapes, not from Vulkan captures or measured terrain.
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../../shader-lab/en/)

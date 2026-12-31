@@ -8,13 +8,13 @@ sidebar:
 
 ## Les normales sont des directions
 
-![Des normales pointent hors de la surface ; la lumière est une direction indépendante.](/learn/shader-lab/fr/step-2.svg)
+![Des normales pointent hors de la surface ; la lumière est une direction indépendante.](../../../shader-lab/fr/step-2.svg)
 
 Une normale est une flèche, pas un déplacement. La direction de la lumière détermine le produit scalaire.
 
 *Démonstration illustrative CPU/navigateur. Ni image Vulkan native, ni mesure NASA, ni benchmark.*
 
-[Laboratoire interactif (sans installation)](/learn/shader-lab/fr/)
+[Laboratoire interactif (sans installation)](../../../shader-lab/fr/)
 
 Un maillage commence dans le repère objet. L’hôte fournit la transformation modèle/vue/projection et le shader transmet les coordonnées clip au rasterizer.
 

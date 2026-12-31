@@ -8,13 +8,13 @@ sidebar:
 
 ## El trabajo del host y la GPU
 
-![Los datos atraviesan el shader vertex, el rasterizador y el shader fragment hasta la imagen.](/learn/shader-lab/es/step-5.svg)
+![Los datos atraviesan el shader vertex, el rasterizador y el shader fragment hasta la imagen.](../../../shader-lab/es/step-5.svg)
 
 Un archivo compilado no es una imagen. Los enlaces del host y las etapas GPU tienen responsabilidades distintas.
 
 *Demostración ilustrativa CPU/navegador. No es una imagen Vulkan nativa, una medición NASA ni un benchmark.*
 
-[Laboratorio interactivo (sin instalación)](/learn/shader-lab/es/)
+[Laboratorio interactivo (sin instalación)](../../../shader-lab/es/)
 
 Un módulo compilado es solo un ingrediente. La aplicación anfitriona posee device, descriptores, layouts, pipeline, attachments, buffers de comandos y sincronización.
 

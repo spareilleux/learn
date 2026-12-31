@@ -8,13 +8,13 @@ sidebar:
 
 ## Normals are directions
 
-![Normals point locally away from the surface; the light direction stays independent.](/learn/shader-lab/en/step-2.svg)
+![Normals point locally away from the surface; the light direction stays independent.](../../shader-lab/en/step-2.svg)
 
 A normal is an arrow, not a displacement. The light direction determines the dot product.
 
 *Illustrative CPU/browser demonstration. Not a native Vulkan frame, NASA measurement, or benchmark.*
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../../shader-lab/en/)
 
 A mesh starts in object space. The host supplies a model/view/projection transform and the shader sends clip coordinates to the rasterizer.
 

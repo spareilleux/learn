@@ -8,13 +8,13 @@ sidebar:
 
 ## Compare the same frame
 
-![Two equivalent synthetic frames and an amplified difference view.](/learn/shader-lab/en/step-6.svg)
+![Two equivalent synthetic frames and an amplified difference view.](../../shader-lab/en/step-6.svg)
 
 A and B must use the same inputs. The gray difference here is zero by construction; it is not a measured renderer comparison.
 
 *Illustrative CPU/browser demonstration. Not a native Vulkan frame, NASA measurement, or benchmark.*
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../../shader-lab/en/)
 
 Keep a readable GLSL reference, then port a small material or shader family at a time. Slang is useful for reusable types, modules and reflection, not an automatic guarantee of identical output.
 

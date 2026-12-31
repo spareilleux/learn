@@ -8,13 +8,13 @@ sidebar:
 
 ## What the host and GPU do
 
-![Host data flows through vertex shading, rasterization and fragments to a frame.](/learn/shader-lab/en/step-5.svg)
+![Host data flows through vertex shading, rasterization and fragments to a frame.](../../shader-lab/en/step-5.svg)
 
 A compiled file is not a frame. Host bindings and pipeline stages are separate responsibilities.
 
 *Illustrative CPU/browser demonstration. Not a native Vulkan frame, NASA measurement, or benchmark.*
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../../shader-lab/en/)
 
 A compiled module is only one ingredient. A host application owns the device, descriptors, layouts, graphics pipeline, attachments, command buffers and synchronization.
 

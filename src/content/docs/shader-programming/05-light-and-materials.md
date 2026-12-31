@@ -8,13 +8,13 @@ sidebar:
 
 ## One shape, four appearances
 
-![The same sphere is rendered flat, in normal colors, with diffuse light and a gloss lobe.](/learn/shader-lab/en/step-3.svg)
+![The same sphere is rendered flat, in normal colors, with diffuse light and a gloss lobe.](../../shader-lab/en/step-3.svg)
 
 No mesh change: color and shading alone make depth and gloss visible.
 
 *Illustrative CPU/browser demonstration. Not a native Vulkan frame, NASA measurement, or benchmark.*
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../../shader-lab/en/)
 
 The same stone looks different at dawn and noon. Geometry describes the surface, albedo describes diffuse reflectance, and illumination decides what arrives at the camera.
 

@@ -8,13 +8,13 @@ sidebar:
 
 ## Geometry is not a material
 
-![Identical silhouette and vertices with plain color or procedural dots; dots change color only.](/learn/shader-lab/en/step-4.svg)
+![Identical silhouette and vertices with plain color or procedural dots; dots change color only.](../../shader-lab/en/step-4.svg)
 
 A color detail must not be treated as a physical bump, obstacle or terrain measurement.
 
 *Illustrative CPU/browser demonstration. Not a native Vulkan frame, NASA measurement, or benchmark.*
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../../shader-lab/en/)
 
 A terrain model can look rich without gigabytes of texture data. Material detail and geometric relief are distinct: a color stripe must not become an obstacle or a measured rock.
 

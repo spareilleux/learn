@@ -8,13 +8,13 @@ sidebar:
 
 ## Las normales son direcciones
 
-![Las normales apuntan hacia fuera de la superficie; la dirección de la luz es independiente.](/learn/shader-lab/es/step-2.svg)
+![Las normales apuntan hacia fuera de la superficie; la dirección de la luz es independiente.](../../../shader-lab/es/step-2.svg)
 
 La normal es una flecha, no un desplazamiento. La dirección de luz determina el producto escalar.
 
 *Demostración ilustrativa CPU/navegador. No es una imagen Vulkan nativa, una medición NASA ni un benchmark.*
 
-[Laboratorio interactivo (sin instalación)](/learn/shader-lab/es/)
+[Laboratorio interactivo (sin instalación)](../../../shader-lab/es/)
 
 Una malla empieza en espacio objeto. El anfitrión suministra la transformación modelo/vista/proyección y el shader envía coordenadas clip al rasterizador.
 

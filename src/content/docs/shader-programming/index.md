@@ -9,9 +9,9 @@ sidebar:
 
 ## Open the picture lab before writing code
 
-![The same sphere is rendered flat, in normal colors, with diffuse light and a gloss lobe.](/learn/shader-lab/en/step-3.svg)
+![The same sphere is rendered flat, in normal colors, with diffuse light and a gloss lobe.](../shader-lab/en/step-3.svg)
 
-[Interactive visual lab (no install)](/learn/shader-lab/en/)
+[Interactive visual lab (no install)](../shader-lab/en/)
 
 Try it: compare the constant shape, normals and diffuse light; rotate light; then move roughness between 0.1 and 0.9. The same outline must remain. Texture changes only color.
 

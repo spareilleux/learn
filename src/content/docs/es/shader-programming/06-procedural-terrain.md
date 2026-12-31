@@ -8,13 +8,13 @@ sidebar:
 
 ## Geometría y material son distintos
 
-![Contorno y vértices idénticos con color plano o granos procedurales; cambia solo el color.](/learn/shader-lab/es/step-4.svg)
+![Contorno y vértices idénticos con color plano o granos procedurales; cambia solo el color.](../../../shader-lab/es/step-4.svg)
 
 Un detalle de color no se convierte en relieve físico, obstáculo ni medición de terreno.
 
 *Demostración ilustrativa CPU/navegador. No es una imagen Vulkan nativa, una medición NASA ni un benchmark.*
 
-[Laboratorio interactivo (sin instalación)](/learn/shader-lab/es/)
+[Laboratorio interactivo (sin instalación)](../../../shader-lab/es/)
 
 Un terreno puede parecer rico sin gigabytes de texturas. El detalle material y el relieve geométrico son distintos: una franja de color no se convierte en obstáculo ni roca medida.
 

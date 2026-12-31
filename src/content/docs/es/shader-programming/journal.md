@@ -50,4 +50,4 @@ Una migración distinta de terreno inspirada en paisajes como el circo de Gavarn
 
 Se añadieron seis pasos ilustrados y un laboratorio de navegador sin conexión. Las ilustraciones se generan con formas numéricas sencillas, no con Vulkan ni datos medidos.
 
-[Laboratorio interactivo (sin instalación)](/learn/shader-lab/es/)
+[Laboratorio interactivo (sin instalación)](../../../shader-lab/es/)
