@@ -35,6 +35,11 @@ Dos prototipos del [Laboratorio Guitar Alchemist](../ga-lab/):
 
 ### Planetary Expeditions
 
+[Diario del proyecto](../planetary-expeditions/journal/)
+
+
+**[Producto y visión](../planetary-expeditions/)** · **[Cómo se realiza](../planetary-expeditions/how-its-made/)**
+
 <figure>
 <video controls playsinline preload="none" poster="../../demos/planetary/planetary-historical-rtx-candor-poster.jpg" aria-label="Planetary Expeditions — Estudio histórico de renderizado RTX: dos terrenos marcianos, película silenciosa de cámara sola de 18 segundos." width="1920" height="1080" style="width: 100%; height: auto;"><source src="../../demos/planetary/planetary-historical-rtx-pangboche-candor-18s.mp4" type="video/mp4" /></video>
 <figcaption>Vídeo: 18 s, 1920 × 1080, sin pista de audio. Dos planos:</figcaption>
@@ -48,6 +53,15 @@ Estudio histórico de renderizado RTX de 18 segundos, únicamente cámara. Las i
 NASA/JPL-Caltech/University of Arizona (HiRISE); USGS Astrogeology; NASA/GSFC y USGS (MOLA); NASA/JPL-Caltech/MSSS (referencia de tono supuesta). Realizado con BRUTAL, Copyright (c) 2024 Ahwoo Limited, BRUTAL License v1.0. Véanse abajo créditos y alcance completos.
 
 **[Créditos completos del terreno, imágenes y motor (inglés)](../../demos/planetary/CREDITS.md)** · **[Repositorio público del código fuente](https://github.com/GuitarAlchemist/planetary-expeditions)**.
+
+### Earth Expeditions — Gavarnie
+
+<figure>
+<img src="../../demos/earth-expeditions/gavarnie-nine-views.jpg" alt="Nueve vistas del relieve del circo de Gavarnie en un estudio histórico de renderizado por software." width="2900" height="1741" loading="lazy" style="width: 100%; height: auto;">
+<figcaption>Estudio histórico de renderizado por software con datos terrestres de elevación y cobertura del suelo, no capturas nativas de BRUTAL/RTX ni juego interactivo. Nueve vistas estáticas; no es una película.</figcaption>
+</figure>
+
+[Créditos de la imagen y atribución de datos](../../demos/earth-expeditions/credits.md) · [Repositorio público de código fuente](https://github.com/GuitarAlchemist/earth-expeditions)
 
 ### BRUTAL: el Coloso
 

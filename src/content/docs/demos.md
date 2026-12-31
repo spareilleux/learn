@@ -35,6 +35,11 @@ Two prototypes from [Guitar Alchemist Lab](../ga-lab/):
 
 ### Planetary Expeditions
 
+[Project journal](../planetary-expeditions/journal/)
+
+
+**[Product and vision](../planetary-expeditions/)** · **[How it is made](../planetary-expeditions/how-its-made/)**
+
 <figure>
 <video controls playsinline preload="none" poster="../demos/planetary/planetary-historical-rtx-candor-poster.jpg" aria-label="Planetary Expeditions — Historical RTX rendering study: two Martian terrains, an 18-second silent camera-only film." width="1920" height="1080" style="width: 100%; height: auto;"><source src="../demos/planetary/planetary-historical-rtx-pangboche-candor-18s.mp4" type="video/mp4" /></video>
 <figcaption>Video: 18 s, 1920 × 1080, no audio. The two shots show:</figcaption>
@@ -48,6 +53,15 @@ An 18-second historical RTX camera-only rendering study. The imagery is an illus
 NASA/JPL-Caltech/University of Arizona (HiRISE); USGS Astrogeology; NASA/GSFC and USGS (MOLA); NASA/JPL-Caltech/MSSS (assumed hue reference). Built with BRUTAL, Copyright (c) 2024 Ahwoo Limited, BRUTAL License v1.0. See the complete credits and scope below.
 
 **[Full terrain, imagery and engine credits](../demos/planetary/CREDITS.md)** · **[Public source repository](https://github.com/GuitarAlchemist/planetary-expeditions)**.
+
+### Earth Expeditions — Gavarnie
+
+<figure>
+<img src="../demos/earth-expeditions/gavarnie-nine-views.jpg" alt="Nine terrain views of the Cirque de Gavarnie, a historical software-rendering study." width="2900" height="1741" loading="lazy" style="width: 100%; height: auto;">
+<figcaption>Historical software-rendered study using terrestrial elevation and land-cover data, not native BRUTAL/RTX captures or live gameplay. Nine static views; not a film.</figcaption>
+</figure>
+
+[Image credits and source-data attribution](../demos/earth-expeditions/credits.md) · [Public source repository](https://github.com/GuitarAlchemist/earth-expeditions)
 
 ### BRUTAL: the Colossus
 
