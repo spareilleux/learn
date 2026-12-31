@@ -9,7 +9,7 @@ sidebar:
 
 Choisir le détail selon l'empreinte projetée, pas seulement la distance. Le zoom modifie la focale effective ; utiliser hystérésis, budget, graines déterministes et cache borné. Une recette compacte peut régénérer l'apparence ; compter dépendances, cache, démarrage à froid et décodeur. Préserver le relief mesuré séparément.
 
-![3. Profondeur du maillage et budget de détail](../../../gaussian-splatting-lab/fr-09.svg)
+<img src="../../../gaussian-splatting-lab/fr-09.svg" alt="3. Profondeur du maillage et budget de détail" loading="lazy">
 
 *Schéma illustratif uniquement, aucune preuve GPU native.* [Ouvrir le laboratoire visuel interactif](../../../gaussian-splatting-lab/fr.html)
 

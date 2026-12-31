@@ -8,7 +8,7 @@ sidebar:
 
 ## El trabajo del host y la GPU
 
-![Los datos atraviesan el shader vertex, el rasterizador y el shader fragment hasta la imagen.](../../../shader-lab/es/step-5.svg)
+<img src="../../../shader-lab/es/step-5.svg" alt="Los datos atraviesan el shader vertex, el rasterizador y el shader fragment hasta la imagen." loading="lazy">
 
 Un archivo compilado no es una imagen. Los enlaces del host y las etapas GPU tienen responsabilidades distintas.
 

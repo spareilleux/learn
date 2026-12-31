@@ -9,7 +9,7 @@ sidebar:
 
 ## Abre el laboratorio visual antes de escribir código
 
-![La misma esfera con color plano, normales, luz difusa y brillo.](../../shader-lab/es/step-3.svg)
+<img src="../../shader-lab/es/step-3.svg" alt="La misma esfera con color plano, normales, luz difusa y brillo." loading="lazy">
 
 [Laboratorio interactivo (sin instalación)](../../shader-lab/es/)
 

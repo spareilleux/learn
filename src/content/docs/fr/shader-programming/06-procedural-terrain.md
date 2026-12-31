@@ -8,7 +8,7 @@ sidebar:
 
 ## Géométrie et matériau sont distincts
 
-![Contour et sommets identiques avec couleur uniforme ou grains procéduraux ; seuls les pixels changent.](../../../shader-lab/fr/step-4.svg)
+<img src="../../../shader-lab/fr/step-4.svg" alt="Contour et sommets identiques avec couleur uniforme ou grains procéduraux ; seuls les pixels changent." loading="lazy">
 
 Un détail de couleur ne devient pas une bosse physique, un obstacle ou une mesure du terrain.
 

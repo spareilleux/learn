@@ -8,7 +8,7 @@ sidebar:
 
 ## Les normales sont des directions
 
-![Des normales pointent hors de la surface ; la lumière est une direction indépendante.](../../../shader-lab/fr/step-2.svg)
+<img src="../../../shader-lab/fr/step-2.svg" alt="Des normales pointent hors de la surface ; la lumière est une direction indépendante." loading="lazy">
 
 Une normale est une flèche, pas un déplacement. La direction de la lumière détermine le produit scalaire.
 

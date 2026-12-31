@@ -9,7 +9,7 @@ sidebar:
 
 For a rotated ellipsoid, Σ = R diag(sx²,sy²,sz²)Rᵀ. For a pinhole camera in a small neighborhood, project with the Jacobian J: Σ₂ = JΣJᵀ. At the optical axis, focal length f and depth z give screen scale f/z. This is local linearization, not an exact projection everywhere.
 
-![1. A 3D particle becomes a soft ellipse](../../gaussian-splatting-lab/en-02.svg)
+<img src="../../gaussian-splatting-lab/en-02.svg" alt="1. A 3D particle becomes a soft ellipse" loading="lazy">
 
 *Illustrative diagram only, not native GPU evidence.* [Open the interactive visual lab](../../gaussian-splatting-lab/en.html)
 

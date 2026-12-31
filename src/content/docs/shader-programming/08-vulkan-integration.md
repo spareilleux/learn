@@ -8,7 +8,7 @@ sidebar:
 
 ## What the host and GPU do
 
-![Host data flows through vertex shading, rasterization and fragments to a frame.](../../shader-lab/en/step-5.svg)
+<img src="../../shader-lab/en/step-5.svg" alt="Host data flows through vertex shading, rasterization and fragments to a frame." loading="lazy">
 
 A compiled file is not a frame. Host bindings and pipeline stages are separate responsibilities.
 

@@ -8,7 +8,7 @@ sidebar:
 
 ## Normals are directions
 
-![Normals point locally away from the surface; the light direction stays independent.](../../shader-lab/en/step-2.svg)
+<img src="../../shader-lab/en/step-2.svg" alt="Normals point locally away from the surface; the light direction stays independent." loading="lazy">
 
 A normal is an arrow, not a displacement. The light direction determines the dot product.
 

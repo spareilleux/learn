@@ -9,7 +9,7 @@ sidebar:
 
 Pour un ellipsoïde orienté, Σ = R diag(sx²,sy²,sz²)Rᵀ. Autour d'un point, le jacobien J de la caméra donne Σ₂ = JΣJᵀ. Sur l'axe optique, la focale f et la profondeur z donnent l'échelle f/z. Cette linéarisation locale n'est pas une projection exacte partout.
 
-![1. Une particule 3D devient une ellipse douce](../../../gaussian-splatting-lab/fr-02.svg)
+<img src="../../../gaussian-splatting-lab/fr-02.svg" alt="1. Une particule 3D devient une ellipse douce" loading="lazy">
 
 *Schéma illustratif uniquement, aucune preuve GPU native.* [Ouvrir le laboratoire visuel interactif](../../../gaussian-splatting-lab/fr.html)
 

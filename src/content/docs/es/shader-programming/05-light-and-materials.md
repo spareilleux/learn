@@ -8,7 +8,7 @@ sidebar:
 
 ## Una forma, cuatro aspectos
 
-![La misma esfera con color plano, normales, luz difusa y brillo.](../../../shader-lab/es/step-3.svg)
+<img src="../../../shader-lab/es/step-3.svg" alt="La misma esfera con color plano, normales, luz difusa y brillo." loading="lazy">
 
 La malla no cambia: el color y la iluminación revelan el volumen y el brillo.
 

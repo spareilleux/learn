@@ -8,7 +8,7 @@ sidebar:
 
 ## Las normales son direcciones
 
-![Las normales apuntan hacia fuera de la superficie; la dirección de la luz es independiente.](../../../shader-lab/es/step-2.svg)
+<img src="../../../shader-lab/es/step-2.svg" alt="Las normales apuntan hacia fuera de la superficie; la dirección de la luz es independiente." loading="lazy">
 
 La normal es una flecha, no un desplazamiento. La dirección de luz determina el producto escalar.
 

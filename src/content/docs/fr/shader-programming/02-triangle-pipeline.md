@@ -8,7 +8,7 @@ sidebar:
 
 ## Des trois sommets aux fragments
 
-![Trois points colorés forment un triangle ; la grille montre les fragments et couleurs interpolées.](../../../shader-lab/fr/step-1.svg)
+<img src="../../../shader-lab/fr/step-1.svg" alt="Trois points colorés forment un triangle ; la grille montre les fragments et couleurs interpolées." loading="lazy">
 
 Positions et couleurs des sommets sont les entrées. À l'intérieur du triangle, les couleurs se mélangent ; à l'extérieur, aucun fragment.
 

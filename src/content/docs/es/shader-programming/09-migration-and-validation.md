@@ -8,7 +8,7 @@ sidebar:
 
 ## Comparar la misma imagen
 
-![Dos imágenes sintéticas equivalentes y una vista amplificada de diferencias.](../../../shader-lab/es/step-6.svg)
+<img src="../../../shader-lab/es/step-6.svg" alt="Dos imágenes sintéticas equivalentes y una vista amplificada de diferencias." loading="lazy">
 
 A y B usan las mismas entradas. El gris es diferencia cero por construcción; no es una comparación nativa medida.
 

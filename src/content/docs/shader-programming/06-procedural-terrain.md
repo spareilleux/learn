@@ -8,7 +8,7 @@ sidebar:
 
 ## Geometry is not a material
 
-![Identical silhouette and vertices with plain color or procedural dots; dots change color only.](../../shader-lab/en/step-4.svg)
+<img src="../../shader-lab/en/step-4.svg" alt="Identical silhouette and vertices with plain color or procedural dots; dots change color only." loading="lazy">
 
 A color detail must not be treated as a physical bump, obstacle or terrain measurement.
 

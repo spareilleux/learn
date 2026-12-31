@@ -9,7 +9,7 @@ sidebar:
 
 A Gaussian footprint has alpha = a exp(-q/2) where q is squared Mahalanobis distance. Front-to-back composition uses C += T α c and T *= (1-α). Order matters; premultiplied color is already αc. Opaque depth must occlude contributions behind it.
 
-![2. Layer translucent colors in depth order](../../gaussian-splatting-lab/en-03.svg)
+<img src="../../gaussian-splatting-lab/en-03.svg" alt="2. Layer translucent colors in depth order" loading="lazy">
 
 *Illustrative diagram only, not native GPU evidence.* [Open the interactive visual lab](../../gaussian-splatting-lab/en.html)
 

@@ -8,7 +8,7 @@ sidebar:
 
 ## One shape, four appearances
 
-![The same sphere is rendered flat, in normal colors, with diffuse light and a gloss lobe.](../../shader-lab/en/step-3.svg)
+<img src="../../shader-lab/en/step-3.svg" alt="The same sphere is rendered flat, in normal colors, with diffuse light and a gloss lobe." loading="lazy">
 
 No mesh change: color and shading alone make depth and gloss visible.
 

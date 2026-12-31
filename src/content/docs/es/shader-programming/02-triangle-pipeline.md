@@ -8,7 +8,7 @@ sidebar:
 
 ## De tres vértices a fragmentos
 
-![Tres puntos de colores forman un triángulo; una cuadrícula muestra los fragmentos y los colores interpolados.](../../../shader-lab/es/step-1.svg)
+<img src="../../../shader-lab/es/step-1.svg" alt="Tres puntos de colores forman un triángulo; una cuadrícula muestra los fragmentos y los colores interpolados." loading="lazy">
 
 Las posiciones y colores de los vértices son entradas. Dentro, los colores se mezclan; fuera no hay fragmentos.
 

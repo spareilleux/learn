@@ -9,7 +9,7 @@ sidebar:
 
 Elegir detalle por huella proyectada, no solo distancia. Zoom cambia focal efectiva; usar histéresis, presupuesto, semillas deterministas y caché acotada. Una receta compacta puede regenerar apariencia; contar dependencias, caché, carga fría y decodificador. Preservar terreno medido aparte.
 
-![3. Profundidad de malla y presupuesto de detalle](../../../gaussian-splatting-lab/es-09.svg)
+<img src="../../../gaussian-splatting-lab/es-09.svg" alt="3. Profundidad de malla y presupuesto de detalle" loading="lazy">
 
 *Diagrama ilustrativo, sin prueba GPU nativa.* [Abrir laboratorio visual interactivo](../../../gaussian-splatting-lab/es.html)
 

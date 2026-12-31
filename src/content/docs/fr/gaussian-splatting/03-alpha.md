@@ -9,7 +9,7 @@ sidebar:
 
 L'empreinte gaussienne a une opacité a exp(-q/2), q étant la distance de Mahalanobis au carré. On compose de l'avant vers l'arrière : C += T α c et T *= (1-α). L'ordre compte ; une couleur prémultipliée vaut déjà αc. La profondeur opaque masque les contributions derrière elle.
 
-![2. Superposer des couleurs translucides dans l’ordre](../../../gaussian-splatting-lab/fr-03.svg)
+<img src="../../../gaussian-splatting-lab/fr-03.svg" alt="2. Superposer des couleurs translucides dans l’ordre" loading="lazy">
 
 *Schéma illustratif uniquement, aucune preuve GPU native.* [Ouvrir le laboratoire visuel interactif](../../../gaussian-splatting-lab/fr.html)
 

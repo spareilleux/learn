@@ -9,7 +9,7 @@ sidebar:
 
 Para un elipsoide orientado, Σ = R diag(sx²,sy²,sz²)Rᵀ. El jacobiano J de la cámara da Σ₂ = JΣJᵀ cerca del punto. En el eje óptico, focal f y profundidad z dan escala f/z. Es una linealización local, no una proyección exacta.
 
-![1. Una partícula 3D se vuelve una elipse suave](../../../gaussian-splatting-lab/es-02.svg)
+<img src="../../../gaussian-splatting-lab/es-02.svg" alt="1. Una partícula 3D se vuelve una elipse suave" loading="lazy">
 
 *Diagrama ilustrativo, sin prueba GPU nativa.* [Abrir laboratorio visual interactivo](../../../gaussian-splatting-lab/es.html)
 

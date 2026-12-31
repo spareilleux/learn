@@ -8,7 +8,7 @@ sidebar:
 
 ## Compare the same frame
 
-![Two equivalent synthetic frames and an amplified difference view.](../../shader-lab/en/step-6.svg)
+<img src="../../shader-lab/en/step-6.svg" alt="Two equivalent synthetic frames and an amplified difference view." loading="lazy">
 
 A and B must use the same inputs. The gray difference here is zero by construction; it is not a measured renderer comparison.
 

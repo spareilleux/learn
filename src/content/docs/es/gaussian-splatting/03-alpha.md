@@ -9,7 +9,7 @@ sidebar:
 
 La huella tiene opacidad a exp(-q/2), q es la distancia de Mahalanobis cuadrada. Componemos de delante hacia atrás: C += T α c y T *= (1-α). El orden importa; el color premultiplicado ya vale αc. La profundidad opaca oculta contribuciones posteriores.
 
-![2. Superponer colores translúcidos en profundidad](../../../gaussian-splatting-lab/es-03.svg)
+<img src="../../../gaussian-splatting-lab/es-03.svg" alt="2. Superponer colores translúcidos en profundidad" loading="lazy">
 
 *Diagrama ilustrativo, sin prueba GPU nativa.* [Abrir laboratorio visual interactivo](../../../gaussian-splatting-lab/es.html)
 

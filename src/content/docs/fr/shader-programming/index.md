@@ -9,7 +9,7 @@ sidebar:
 
 ## Ouvre le laboratoire visuel avant d'écrire le code
 
-![La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance.](../../shader-lab/fr/step-3.svg)
+<img src="../../shader-lab/fr/step-3.svg" alt="La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance." loading="lazy">
 
 [Laboratoire interactif (sans installation)](../../shader-lab/fr/)
 

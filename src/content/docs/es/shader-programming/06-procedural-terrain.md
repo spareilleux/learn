@@ -8,7 +8,7 @@ sidebar:
 
 ## Geometría y material son distintos
 
-![Contorno y vértices idénticos con color plano o granos procedurales; cambia solo el color.](../../../shader-lab/es/step-4.svg)
+<img src="../../../shader-lab/es/step-4.svg" alt="Contorno y vértices idénticos con color plano o granos procedurales; cambia solo el color." loading="lazy">
 
 Un detalle de color no se convierte en relieve físico, obstáculo ni medición de terreno.
 

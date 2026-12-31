@@ -9,7 +9,7 @@ sidebar:
 
 Choose detail using projected footprint, not only world distance. Zoom changes effective focal length; use hysteresis, budget, deterministic seeds and a bounded tile cache. A compact recipe may regenerate appearance locally; its size comparison must count dependencies, cache, cold load and decoder. Preserve measured terrain separately.
 
-![3. Mesh depth and detail budget](../../gaussian-splatting-lab/en-09.svg)
+<img src="../../gaussian-splatting-lab/en-09.svg" alt="3. Mesh depth and detail budget" loading="lazy">
 
 *Illustrative diagram only, not native GPU evidence.* [Open the interactive visual lab](../../gaussian-splatting-lab/en.html)
 

@@ -8,7 +8,7 @@ sidebar:
 
 ## Une forme, quatre aspects
 
-![La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance.](../../../shader-lab/fr/step-3.svg)
+<img src="../../../shader-lab/fr/step-3.svg" alt="La même sphère en aplat, couleurs de normales, lumière diffuse puis brillance." loading="lazy">
 
 Le maillage ne change pas : seules couleur et lumière révèlent le volume et la brillance.
 

@@ -8,7 +8,7 @@ sidebar:
 
 ## From three vertices to fragments
 
-![Three colored points form a triangle; an interpolation grid shows what rasterization makes.](../../shader-lab/en/step-1.svg)
+<img src="../../shader-lab/en/step-1.svg" alt="Three colored points form a triangle; an interpolation grid shows what rasterization makes." loading="lazy">
 
 Only the vertex positions and colors are inputs. Inside the triangle, colors blend; outside there is no fragment.
 
