@@ -26,7 +26,7 @@ For this beginner exercise, use an exact type match; advanced feature-dependent 
 
 ## Worked example
 
-At the triangleâ€™s barycenter the three weights are each 1/3. All clip W values are 1, so perspective interpolation here gives (1/3,1/3,1/3). At a vertex, the varying matches its assigned color. This is a CPU mathematical expectation, not a rendered screenshot. Compile vertexMain and fragmentMain separately; GLSL equivalents use triangle.vert and triangle.frag.
+At the triangle’s barycenter the three weights are each 1/3. All clip W values are 1, so perspective interpolation here gives (1/3,1/3,1/3). At a vertex, the varying matches its assigned color. This is a CPU mathematical expectation, not a rendered screenshot. Compile vertexMain and fragmentMain separately; GLSL equivalents use triangle.vert and triangle.frag.
 
 ### `triangle.slang`
 
@@ -112,4 +112,4 @@ Do not assume interface compatibility. Match type and location explicitly; run p
 - [Shader modules](https://docs.vulkan.org/tutorial/latest/03_Drawing_a_triangle/02_Graphics_pipeline_basics/01_Shader_modules.html)
 - [Vulkan shader interfaces](https://docs.vulkan.org/spec/latest/chapters/interfaces.html)
 
-[Previous lesson](../01-first-shader/) Â· [Next lesson](../03-spaces-and-transforms/)
+[Previous lesson](../01-first-shader/) · [Next lesson](../03-spaces-and-transforms/)

@@ -1,6 +1,6 @@
 ---
-title: "VÃ©rtices, fragmentos e interpolaciÃ³n"
-description: "Imagina un triÃ¡ngulo: tres invocaciones vertex producen posiciones y colores; el rasterizador crea fragmentos; cada invocaciÃ³n fragment lee valores interpolados."
+title: "Vértices, fragmentos e interpolación"
+description: "Imagina un triángulo: tres invocaciones vertex producen posiciones y colores; el rasterizador crea fragmentos; cada invocación fragment lee valores interpolados."
 sidebar:
   order: 2
 ---
@@ -16,17 +16,17 @@ Las posiciones y colores de los vértices son entradas. Dentro, los colores se m
 
 [Laboratorio interactivo (sin instalación)](../../../shader-lab/es/)
 
-Imagina un triÃ¡ngulo: tres invocaciones vertex producen posiciones y colores; el rasterizador crea fragmentos; cada invocaciÃ³n fragment lee valores interpolados.
+Imagina un triángulo: tres invocaciones vertex producen posiciones y colores; el rasterizador crea fragmentos; cada invocación fragment lee valores interpolados.
 
 ## La idea
 
-La posiciÃ³n del vÃ©rtice estÃ¡ en clip space homogÃ©neo. La ubicaciÃ³n 0 de salida y la de entrada del fragmento deben coincidir en tipo e interpolaciÃ³n. Vulkan configura tambiÃ©n culling, viewport, scissor y profundidad. Usa vkCmdDraw con 3 vÃ©rtices, 1 instancia, firstVertex 0 y firstInstance 0. Los arrays usan VertexID; con mÃ¡s de tres vÃ©rtices se accede fuera de lÃ­mites.
+La posición del vértice está en clip space homogéneo. La ubicación 0 de salida y la de entrada del fragmento deben coincidir en tipo e interpolación. Vulkan configura también culling, viewport, scissor y profundidad. Usa vkCmdDraw con 3 vértices, 1 instancia, firstVertex 0 y firstInstance 0. Los arrays usan VertexID; con más de tres vértices se accede fuera de límites.
 
 Para este ejercicio inicial, usa tipos exactamente iguales; la especificación Vulkan describe compatibilidades avanzadas dependientes de las funciones activadas.
 
 ## Ejemplo explicado
 
-En el baricentro los tres pesos son 1/3. Todos los W de clip valen 1: la interpolaciÃ³n en perspectiva da aquÃ­ (1/3,1/3,1/3). En un vÃ©rtice, el color coincide con el asignado. Es una expectativa matemÃ¡tica CPU, no una captura. Compila vertexMain y fragmentMain por separado; los equivalentes GLSL son triangle.vert y triangle.frag.
+En el baricentro los tres pesos son 1/3. Todos los W de clip valen 1: la interpolación en perspectiva da aquí (1/3,1/3,1/3). En un vértice, el color coincide con el asignado. Es una expectativa matemática CPU, no una captura. Compila vertexMain y fragmentMain por separado; los equivalentes GLSL son triangle.vert y triangle.frag.
 
 ### `triangle.slang`
 
@@ -72,11 +72,11 @@ layout(location=0) out vec4 color;
 void main() { color = vec4(tint,1); }
 ```
 
-## VerificaciÃ³n
+## Verificación
 
-Alcance: compilaciÃ³n offline y controles ABI estructurales, ninguna ejecuciÃ³n GPU nativa. Los comandos parten de code/shader-programming.
+Alcance: compilación offline y controles ABI estructurales, ninguna ejecución GPU nativa. Los comandos parten de code/shader-programming.
 
-Los ejecutables estÃ¡n en PATH. El comando glslangValidator autÃ³nomo estÃ¡ por verificar. Usa el comprobador para reproducir la ruta frontend Slang/GLSL probada.
+Los ejecutables están en PATH. El comando glslangValidator autónomo está por verificar. Usa el comprobador para reproducir la ruta frontend Slang/GLSL probada.
 
 ```sh
 slangc examples/triangle.slang -entry vertexMain -stage vertex -target spirv -o triangle-vert.spv
@@ -91,18 +91,18 @@ python check.py --slangc slangc
 **1.** Para pesos 0,5, 0,25, 0,25, calcula el color lineal.
 
 <details>
-<summary>SoluciÃ³n</summary>
+<summary>Solución</summary>
 
 (0.5,0.25,0.25). Alfa sigue siendo 1.
 
 </details>
 
-**2.** Â¿Puede la ubicaciÃ³n 0 ser float2 en fragmento y float3 en vÃ©rtice?
+**2.** ¿Puede la ubicación 0 ser float2 en fragmento y float3 en vértice?
 
 <details>
-<summary>SoluciÃ³n</summary>
+<summary>Solución</summary>
 
-No supongas compatibilidad. Haz coincidir tipo y ubicaciÃ³n y valida el pipeline. Una interfaz UV es distinta de una de color.
+No supongas compatibilidad. Haz coincidir tipo y ubicación y valida el pipeline. Una interfaz UV es distinta de una de color.
 
 </details>
 
@@ -112,4 +112,4 @@ No supongas compatibilidad. Haz coincidir tipo y ubicaciÃ³n y valida el pipeli
 - [Shader modules](https://docs.vulkan.org/tutorial/latest/03_Drawing_a_triangle/02_Graphics_pipeline_basics/01_Shader_modules.html)
 - [Vulkan shader interfaces](https://docs.vulkan.org/spec/latest/chapters/interfaces.html)
 
-[LecciÃ³n anterior](../01-first-shader/) Â· [LecciÃ³n siguiente](../03-spaces-and-transforms/)
+[Lección anterior](../01-first-shader/) · [Lección siguiente](../03-spaces-and-transforms/)

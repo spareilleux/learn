@@ -1,6 +1,6 @@
 ---
 title: "Sommets, fragments et interpolation"
-description: "Imagine un triangle : trois invocations vertex produisent positions et couleurs ; le rasterizer crÃ©e des fragments ; chaque invocation fragment lit les valeurs interpolÃ©es."
+description: "Imagine un triangle : trois invocations vertex produisent positions et couleurs ; le rasterizer crée des fragments ; chaque invocation fragment lit les valeurs interpolées."
 sidebar:
   order: 2
 ---
@@ -16,15 +16,15 @@ Positions et couleurs des sommets sont les entrées. À l'intérieur du triangle
 
 [Laboratoire interactif (sans installation)](../../../shader-lab/fr/)
 
-Imagine un triangle : trois invocations vertex produisent positions et couleurs ; le rasterizer crÃ©e des fragments ; chaque invocation fragment lit les valeurs interpolÃ©es.
+Imagine un triangle : trois invocations vertex produisent positions et couleurs ; le rasterizer crée des fragments ; chaque invocation fragment lit les valeurs interpolées.
 
-## Lâ€™idÃ©e
+## L’idée
 
-La position du sommet est dans lâ€™espace clip homogÃ¨ne. La location 0 en sortie du vertex et en entrÃ©e du fragment doit avoir le mÃªme type et la mÃªme interpolation. Vulkan configure aussi le culling, le viewport, le scissor et la profondeur. Utilise vkCmdDraw avec 3 sommets, 1 instance, firstVertex 0 et firstInstance 0. Les tableaux sont indexÃ©s par VertexID ; au-delÃ  de trois sommets, on sort des limites.
+La position du sommet est dans l’espace clip homogène. La location 0 en sortie du vertex et en entrée du fragment doit avoir le même type et la même interpolation. Vulkan configure aussi le culling, le viewport, le scissor et la profondeur. Utilise vkCmdDraw avec 3 sommets, 1 instance, firstVertex 0 et firstInstance 0. Les tableaux sont indexés par VertexID ; au-delà de trois sommets, on sort des limites.
 
-## Exemple expliquÃ©
+## Exemple expliqué
 
-Au barycentre, les trois poids valent 1/3. Tous les W clip valent 1 : lâ€™interpolation perspective donne ici (1/3,1/3,1/3). Sur un sommet, la couleur correspond Ã  celle attribuÃ©e. Câ€™est une attente mathÃ©matique CPU, pas une capture. Compile vertexMain et fragmentMain sÃ©parÃ©ment ; les Ã©quivalents GLSL se trouvent dans triangle.vert et triangle.frag.
+Au barycentre, les trois poids valent 1/3. Tous les W clip valent 1 : l’interpolation perspective donne ici (1/3,1/3,1/3). Sur un sommet, la couleur correspond à celle attribuée. C’est une attente mathématique CPU, pas une capture. Compile vertexMain et fragmentMain séparément ; les équivalents GLSL se trouvent dans triangle.vert et triangle.frag.
 
 ### `triangle.slang`
 
@@ -70,11 +70,11 @@ layout(location=0) out vec4 color;
 void main() { color = vec4(tint,1); }
 ```
 
-## VÃ©rification
+## Vérification
 
-PortÃ©e : compilation hors ligne et contrÃ´les ABI structurels, aucune exÃ©cution GPU native. Les commandes ci-dessous partent du dossier code/shader-programming.
+Portée : compilation hors ligne et contrôles ABI structurels, aucune exécution GPU native. Les commandes ci-dessous partent du dossier code/shader-programming.
 
-Les exÃ©cutables sont sur PATH. La commande glslangValidator autonome est Ã  vÃ©rifier localement. Utilise le contrÃ´leur pour reproduire notre voie frontale Slang/GLSL testÃ©e.
+Les exécutables sont sur PATH. La commande glslangValidator autonome est à vérifier localement. Utilise le contrôleur pour reproduire notre voie frontale Slang/GLSL testée.
 
 ```sh
 slangc examples/triangle.slang -entry vertexMain -stage vertex -target spirv -o triangle-vert.spv
@@ -86,7 +86,7 @@ python check.py --slangc slangc
 
 ## Exercices
 
-**1.** Pour des poids 0,5, 0,25, 0,25, calcule la couleur linÃ©aire.
+**1.** Pour des poids 0,5, 0,25, 0,25, calcule la couleur linéaire.
 
 <details>
 <summary>Solution</summary>
@@ -95,12 +95,12 @@ python check.py --slangc slangc
 
 </details>
 
-**2.** La location 0 peut-elle Ãªtre float2 au fragment et float3 au vertex ?
+**2.** La location 0 peut-elle être float2 au fragment et float3 au vertex ?
 
 <details>
 <summary>Solution</summary>
 
-Ne suppose pas une compatibilitÃ©. Fais correspondre explicitement type et location et valide le pipeline. Une interface UV nâ€™est pas une interface couleur.
+Ne suppose pas une compatibilité. Fais correspondre explicitement type et location et valide le pipeline. Une interface UV n’est pas une interface couleur.
 
 </details>
 
@@ -110,4 +110,4 @@ Ne suppose pas une compatibilitÃ©. Fais correspondre explicitement type et loc
 - [Shader modules](https://docs.vulkan.org/tutorial/latest/03_Drawing_a_triangle/02_Graphics_pipeline_basics/01_Shader_modules.html)
 - [Vulkan shader interfaces](https://docs.vulkan.org/spec/latest/chapters/interfaces.html)
 
-[LeÃ§on prÃ©cÃ©dente](../01-first-shader/) Â· [LeÃ§on suivante](../03-spaces-and-transforms/)
+[Leçon précédente](../01-first-shader/) · [Leçon suivante](../03-spaces-and-transforms/)
