@@ -2,3 +2,5 @@
 *.webp binary
 *.png binary
 *.svg text eol=lf
+# Preserve the approved attribution file byte-for-byte.
+public/demos/planetary/CREDITS.md -text !eol whitespace=cr-at-eol

@@ -33,6 +33,22 @@ Dos prototipos del [Laboratorio Guitar Alchemist](../ga-lab/):
 
 ## Vídeos y capturas
 
+### Planetary Expeditions
+
+<figure>
+<video controls playsinline preload="none" poster="../../demos/planetary/planetary-historical-rtx-candor-poster.jpg" aria-label="Planetary Expeditions — Estudio histórico de renderizado RTX: dos terrenos marcianos, película silenciosa de cámara sola de 18 segundos." width="1920" height="1080" style="width: 100%; height: auto;"><source src="../../demos/planetary/planetary-historical-rtx-pangboche-candor-18s.mp4" type="video/mp4" /></video>
+<figcaption>Vídeo: 18 s, 1920 × 1080, sin pista de audio. Dos planos:</figcaption>
+</figure>
+
+Estudio histórico de renderizado RTX de 18 segundos, únicamente cámara. Las imágenes son reconstrucciones ilustrativas derivadas del relieve orbital y material de imágenes, no fotografías, juego en directo, una prueba de rendimiento en tiempo real ni resultado de simulación física. Piedras pequeñas procedurales, grano, color, iluminación y cielo son ilustrativos.
+
+- 0–9 s — Olympus Mons, Pangboche: llanura rocosa con piedras altas cercanas y sombras largas.
+- 9–18 s — Valles Marineris, Candor: superficie clara agrietada ante una montaña estratificada.
+
+NASA/JPL-Caltech/University of Arizona (HiRISE); USGS Astrogeology; NASA/GSFC y USGS (MOLA); NASA/JPL-Caltech/MSSS (referencia de tono supuesta). Realizado con BRUTAL, Copyright (c) 2024 Ahwoo Limited, BRUTAL License v1.0. Véanse abajo créditos y alcance completos.
+
+**[Créditos completos del terreno, imágenes y motor (inglés)](../../demos/planetary/CREDITS.md)** · **[Repositorio público del código fuente](https://github.com/GuitarAlchemist/planetary-expeditions)**.
+
 ### BRUTAL: el Coloso
 
 <figure>
