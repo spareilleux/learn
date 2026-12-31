@@ -31,3 +31,5 @@ Une assistance de type Claude 3D Build peut esquisser ou faire évoluer modèles
 Étudier [développement agentique](../../agentic-coding/) et [journal](../../agentic-coding/journal/), [Claude Duet et ChatGPT Dots](../../duet-dots/) et [journal](../../duet-dots/journal/), [Autoharness](../../autoharness/) et [journal](../../autoharness/journal/), et [sciences cognitives de Streeling](../../streeling/cognitive-science/), [recherche IX](../../streeling/ix-research/) et [cybernétique](../../streeling/cybernetics/).
 
 Étudier les expérimentations de langages : [Blood](../../blood-beginner/) et [journal](../../blood-beginner/journal/) ; [Rattle](../../rattle-beginner/) et [journal](../../rattle-beginner/journal/). Les cours ont été relus au niveau source ; l’exécution effective des outils reste non vérifiée.
+
+**Note de terrain Malinois.** Dans le cas Malinois, une critique visuelle indépendante a rejeté la silhouette trop générique du quadrupède industriel avant l’évaluation de la marche et des matériaux. La [note de terrain datée](../journal/) explique cet échange de conception documenté et l’exercice d’export.
