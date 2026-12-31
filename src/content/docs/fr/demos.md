@@ -54,6 +54,17 @@ NASA/JPL-Caltech/University of Arizona (HiRISE) ; USGS Astrogeology ; NASA/GSFC 
 
 **[Crédits complets du relief, de l'imagerie et du moteur (anglais)](../../demos/planetary/CREDITS.md)** · **[Dépôt public du code source](https://github.com/GuitarAlchemist/planetary-expeditions)**.
 
+#### Pathfinder — Ares Vallis
+
+<figure>
+<video controls playsinline preload="none" aria-label="Étude historique RTX de neuf secondes en caméra seule, sans son, à Pathfinder vers les Twin Peaks." width="1920" height="1080" style="width: 100%; height: auto;"><source src="../../demos/planetary/pathfinder/planetary-historical-rtx-pathfinder-9s.mp4" type="video/mp4" /></video>
+<figcaption>9 s, 1920 × 1080, sans son. Ares Vallis, pierres et surfaces illustratives, en direction des Twin Peaks.</figcaption>
+</figure>
+
+Cette reconstruction historique utilise du relief orbital mesuré à sa résolution source ; petites pierres, couleurs, grain, lumière et ciel sont illustratifs. Ni images filmées sur Mars, ni jeu interactif, ni benchmark temps réel, ni validation physique, ni preuve de la version actuelle.
+
+**[Crédits complets du relief, de l’imagerie et du moteur](../../demos/planetary/pathfinder/CREDITS.md)** · **[Dépôt public du code source](https://github.com/GuitarAlchemist/planetary-expeditions)**.
+
 ### Earth Expeditions — Gavarnie
 
 <figure>
