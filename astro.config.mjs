@@ -312,6 +312,18 @@ export default defineConfig({
 							slug: 'observatory',
 						},
 						{
+							label: 'Shader programming: Slang, GLSL and Vulkan',
+							translations: { fr: 'Shaders : Slang, GLSL et Vulkan', es: 'Shaders: Slang, GLSL y Vulkan' },
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'shader-programming' } }],
+						},
+						{
+							label: 'Gaussian splatting with C#',
+							translations: { fr: 'Gaussian splatting avec C#', es: 'Gaussian splatting con C#' },
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'gaussian-splatting' } }],
+						},
+						{
 							label: 'Blender for developers',
 							translations: { fr: 'Blender pour les développeurs', es: 'Blender para desarrolladores' },
 							collapsed: true,

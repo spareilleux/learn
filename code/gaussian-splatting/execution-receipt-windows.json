@@ -1,0 +1,172 @@
+{
+  "scope": "exact lesson source compile/run on Windows using locally installed SDK, no restore, no package/dependency downloads, no GPU",
+  "sdk": "10.0.116",
+  "runtime": "10.0.16",
+  "culture": "invariant",
+  "rows": [
+    {
+      "file": "01-world-to-splats.cs",
+      "source_sha256": "1287a17797090045cbd992722471929b3c92db33a9b115fd7cbb715c554f78ab",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "0.5",
+      "expected": "0.5",
+      "status": "PASS"
+    },
+    {
+      "file": "02-covariance.cs",
+      "source_sha256": "ec6ab27ff9c3cf308cd04678823a3ce85f6fd9d66124f0de5ccbf745608713ac",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "4, 8",
+      "expected": "4, 8",
+      "status": "PASS"
+    },
+    {
+      "file": "03-alpha.cs",
+      "source_sha256": "74c94f6319c50ff3864bf7b31f992027fbf67c6a3da752d3037c19d7a5374f64",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "0.5, 0.25, 0.25",
+      "expected": "0.5, 0.25, 0.25",
+      "status": "PASS"
+    },
+    {
+      "file": "04-raster.cs",
+      "source_sha256": "3bc6d4b2d8d679d7fb339ac23097ec65950362f8afccb32fcf0dc7e8c484da2f",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "3, 12, 20",
+      "expected": "3, 12, 20",
+      "status": "PASS"
+    },
+    {
+      "file": "05-ray.cs",
+      "source_sha256": "73c60a945037d152bbef9dcb7438abdc305a053a769dd0dd00e60d10bb612796",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "True, False",
+      "expected": "True, False",
+      "status": "PASS"
+    },
+    {
+      "file": "06-unscented.cs",
+      "source_sha256": "1703d41475e1afb213c135ec2ab520f4156b6babf8ebdcf14b0b1ca133046a2d",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "5",
+      "expected": "5",
+      "status": "PASS"
+    },
+    {
+      "file": "07-hybrid.cs",
+      "source_sha256": "0c9185173e5a37347dc9864972dc1b228623f996c6d547abdb7cb850fe11b0ac",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "billboard",
+      "expected": "billboard",
+      "status": "PASS"
+    },
+    {
+      "file": "08-stochastic-lighting.cs",
+      "source_sha256": "1870e09838c848442850fdafef5664b01ae474dd82dae3b04b8691b9dfa60c31",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "25, 4.33",
+      "expected": "25, 4.33",
+      "status": "PASS"
+    },
+    {
+      "file": "09-lod-recipes.cs",
+      "source_sha256": "aca6af0049fe71e8fc8f0ce50b260658157b87dc731c4dc5fecd552c8a085b4b",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "16, True",
+      "expected": "16, True",
+      "status": "PASS"
+    },
+    {
+      "file": "10-harness.cs",
+      "source_sha256": "6de0df30d5179c5de515cf72a50cfaaf13cca81eeb9c23069ba4763f897bf733",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "False",
+      "expected": "False",
+      "status": "PASS"
+    },
+    {
+      "file": "02-covariance-exercise-10.cs",
+      "source_sha256": "b3414d97ae23096b742ff97ff8b1c60783c0dc7793122a955f5cb7de73cbaaf5",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "2, 4",
+      "expected": "2, 4",
+      "status": "PASS"
+    },
+    {
+      "file": "06-unscented-exercise-11.cs",
+      "source_sha256": "c617b795bec4673f4a90fc9efc66d10acf617ee2b3ed9735d3faa9a831fc3d24",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "8",
+      "expected": "8",
+      "status": "PASS"
+    },
+    {
+      "file": "07-hybrid-exercise-12.cs",
+      "source_sha256": "b7836ae1618ec1598b4dfa485e68e6d19d4889c241aa9d152ca22bcd5f7ec5a4",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "ellipsoid",
+      "expected": "ellipsoid",
+      "status": "PASS"
+    },
+    {
+      "file": "08-stochastic-lighting-exercise-13.cs",
+      "source_sha256": "ef50712c740faca6d77dcd6dc63f3e7f4128c3370bf036ec0fe009e0e4e9503e",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "100, 8.66",
+      "expected": "100, 8.66",
+      "status": "PASS"
+    },
+    {
+      "file": "09-lod-recipes-exercise-14.cs",
+      "source_sha256": "ce2e326c7dac3e22c800dde1ce17acd5a6d5aeb789a8b2734e3ff687235e85b9",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "4, False",
+      "expected": "4, False",
+      "status": "PASS"
+    },
+    {
+      "file": "10-harness-exercise-15.cs",
+      "source_sha256": "0b53a84751ccd2f8e0808985b284d2076112ef47206ca9b16d570e6d3ea9a589",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "True",
+      "expected": "True",
+      "status": "PASS"
+    },
+    {
+      "file": "10-harness-exercise-16.cs",
+      "source_sha256": "5ff9b949b7564d8e8eb6fe0ad2b75754c12d17fa99479be221796fab477b8a07",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "False",
+      "expected": "False",
+      "status": "PASS"
+    },
+    {
+      "file": "reject-undefined.cs",
+      "source_sha256": "d5fe07eeca7e849fa34475ddad037e34f7802bb4799d26e175ce3bbc1b6ee1fe",
+      "compile_exit": 1,
+      "diagnostic": "CS0103",
+      "status": "EXPECTED_REJECTION"
+    }
+  ],
+  "lesson_count": 10,
+  "exercise_variants": 7,
+  "negative_compile": 1,
+  "status": "PASS"
+}
