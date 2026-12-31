@@ -1,0 +1,9 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std140) uniform Params { uint count; } params;
+layout(set=0,binding=1,std430) readonly buffer Source {float values[];} source;
+layout(set=0,binding=2,std430) writeonly buffer Destination {float values[];} destination;
+void main() {
+    uint id=gl_GlobalInvocationID.x;
+    if(id<params.count) destination.values[id]=source.values[id]*2.0;
+}

@@ -1,0 +1,22 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #111b2a; color: #edf3f8 }
+* { box-sizing: border-box }
+body { margin: 0 }
+main { max-width: 54rem; margin: 0 auto; padding: 1.25rem; line-height: 1.6 }
+a { color: #89d7ff }
+h1 { line-height: 1.15; font-size: clamp(1.75rem, 5vw, 2.5rem); margin-bottom: .75rem }
+aside { border-left: .3rem solid #f2c77b; background: #2b2a27; color: #fff0d4; padding: .75rem; border-radius: .3rem }
+figure { margin: 1.2rem 0; text-align: center; background: #18283a; border: 1px solid #354962; border-radius: .75rem; overflow: hidden }
+canvas { display: block; width: min(100%, 680px); height: auto; margin: 0 auto; image-rendering: auto }
+figcaption { text-align: left; padding: .8rem 1rem; min-height: 4.5rem; background: #1d3147 }
+#steps { display: flex; flex-wrap: wrap; gap: .45rem }
+button { cursor: pointer; border: 1px solid #50738f; background: #1e354b; border-radius: .35rem; padding: .65rem .8rem; color: inherit; font: inherit }
+button[aria-pressed="true"] { background: #addfff; color: #132435; font-weight: 650 }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #ffd88b; outline-offset: 4px }
+.controls { display: grid; gap: .45rem; margin: 1rem 0; padding: .85rem; background: #192b3d; border-radius: .5rem }
+label { display: grid; grid-template-columns: minmax(7rem, 1fr) minmax(5rem, 2fr) 4rem; align-items: center; gap: .5rem }
+input[type=range] { min-width: 0; width: 100%; accent-color: #86d7ff }
+output, .sample { font-variant-numeric: tabular-nums }
+.controls button { justify-self: start }
+.sample { color: #bad7e9 }
+details img, noscript img { max-width: 100%; height: auto }
+@media(max-width:28rem) { main {padding:.85rem} label { grid-template-columns: 1fr 4.5rem; } label input { grid-column: 1; grid-row: 2 } label output { grid-column: 2; grid-row: 2 } }

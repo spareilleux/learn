@@ -1,0 +1,29 @@
+{
+  "kind": "CPU numerical + DOM event mock; not actual browser or GPU",
+  "pass": 16,
+  "checks": [
+    "normal outside sphere rejected",
+    "exact center normal",
+    "normals unit length",
+    "invalid non-finite controls refused",
+    "invalid stages refused",
+    "oversize image refused",
+    "all five deterministic images distinct",
+    "same analytic geometry/support in all stages",
+    "finite bounded RGB for controls and stages",
+    "rotating light changes side of illumination",
+    "roughness changes gloss only after stage 2",
+    "zero texture equals stage 3 exactly",
+    "texture only changes RGB not normal/light",
+    "en actual event handlers with DOM mock: five steps, sliders, reset, labels",
+    "fr actual event handlers with DOM mock: five steps, sliders, reset, labels",
+    "es actual event handlers with DOM mock: five steps, sliders, reset, labels"
+  ],
+  "frame_sha256": [
+    "5e0d4ef7045ecc3a8d7e8abb16da1868e68f0ae6a012f0a79e65b702222ec759",
+    "b143b830333bddeead7e871f400c91202f608cf9e41b7a5b0d4378319bd66ef3",
+    "9c994d76dbf186b377c2edba7906c64b61a9b48d9f9c6141b0737ecf0a169bc9",
+    "23d7ed4e0e55b2483aed886a1436981d677de1e9154972d211afde00b1631d8e",
+    "34abbec987cce1ef8319a707164dfe4350f1dae54db0c4f5acb33b16b182a1ba"
+  ]
+}

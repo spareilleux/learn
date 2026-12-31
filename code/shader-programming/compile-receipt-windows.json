@@ -1,0 +1,624 @@
+{
+  "scope": "offline compile and limited structural reflection; no native GPU execution",
+  "slang_version": "2026.24.2",
+  "cases": [
+    {
+      "file": "solid.slang",
+      "source_sha256": "3f7fbeb22ef21ec6fe11ebcebf67f2bd293ab900f0dbd57005fee463ff0ad576",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "03b25714e2e61d502d3cbf1a2a2fc1e5859caa881cf175f1759a8f19f04d8845",
+      "size": 372,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "solid.frag",
+      "source_sha256": "1b9956d7130f38896a6363eed5948d3869cac16c133c8c18ecc672a7ccbe1285",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc GLSL input",
+      "sha256": "e3624487ac3f7e0a2ac02e5508b5e8a6a2a091bd44ace44da0592280aace74f3",
+      "size": 376,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "triangle.slang",
+      "source_sha256": "11da70dc69a0399fad48038c02393099bcdfefa2bac40e53f78c24c2eb255de4",
+      "dependencies": {},
+      "entry": "vertexMain",
+      "stage": "vertex",
+      "compiler": "slangc",
+      "sha256": "81ecfcb15c2218105ef48d9473544d02892e845e9c232cd853280b13eae39d17",
+      "size": 1180,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "triangle.slang",
+      "source_sha256": "11da70dc69a0399fad48038c02393099bcdfefa2bac40e53f78c24c2eb255de4",
+      "dependencies": {},
+      "entry": "fragmentMain",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "b6bc11a3e4921b1bcdc347c50e21bb358fe5c19ee42b9cb93df9ee387e0e8a2b",
+      "size": 436,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "triangle.vert",
+      "source_sha256": "28c5b6b457813c6e723572f09bdfa4940f905ec148952b7ed51c6d027fb37587",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "vertex",
+      "compiler": "slangc GLSL input",
+      "sha256": "e8ad78723d486b804daa80e1091d9fb47d002c054e5e1e301236e1dddb4dd606",
+      "size": 1008,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "triangle.frag",
+      "source_sha256": "c0f4b2e6901ee0acc4776e6202fe04e1ddfe35e51595e79d9c3678d6cae4504f",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc GLSL input",
+      "sha256": "deba3adef33440daa6b058ba2e380cdb467308f16eea9e506dbdfa527f5b7c42",
+      "size": 420,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "transform.slang",
+      "source_sha256": "810f99ee30cfa90f4cf1bb22854bf85d197c619558f5d4d7b391f7aabcc370eb",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "vertex",
+      "compiler": "slangc",
+      "sha256": "528439b7839efc88e74eb07bf2c61db2f8b27fea9558ea9ad37c893e91bd31f7",
+      "size": 704,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [
+          [
+            0,
+            0
+          ]
+        ],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "transform.vert",
+      "source_sha256": "ad2e547dea78716981f570dca2816033b5dd42b3d221c225a415f98f189217de",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "vertex",
+      "compiler": "slangc GLSL input",
+      "sha256": "87c2b68bad6585d1f398f7a27e47dbc8f0a8e5bdea30c0d3cc6940a5d3a6ead8",
+      "size": 720,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [
+          [
+            0,
+            0
+          ]
+        ],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "uv.slang",
+      "source_sha256": "bd5ad99a8416abaf6a2842aa7d0aec0bc094a200a626180c122569d24addcdd4",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "vertex",
+      "compiler": "slangc",
+      "sha256": "3df05804788ff1317efed31d70f221120ed1774db74887fac499c53ef1a6285c",
+      "size": 1036,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "uv.vert",
+      "source_sha256": "4e35f90fe7eaa8b7fac0b6878abd616d26e207b35fbebacf7e703275ec5f7bd0",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "vertex",
+      "compiler": "slangc GLSL input",
+      "sha256": "37b6f181a9ad1ff6cf119663ef2881eb60378791b9fd386bffccc1770fedbf3e",
+      "size": 872,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "normal.slang",
+      "source_sha256": "32c480b1075fd459e67d40b99510b2fbc18056b79c1057147cf1fd40b7fa07b8",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "vertex",
+      "compiler": "slangc",
+      "sha256": "21064f01b15fc29cdda44794a677606c97bf91d77088cc61ef7f0a86f43511e9",
+      "size": 556,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "normal.vert",
+      "source_sha256": "7ca32bd1f3771dcc78f7d8dfcbd4c7a7d8a2b8bceae0a56cf002fc32727a89f0",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "vertex",
+      "compiler": "slangc GLSL input",
+      "sha256": "02cd7946b09a102d0e3ebef4532fde85a2447e1b8cab456d471816b1c3a99b98",
+      "size": 552,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          0
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "texture.slang",
+      "source_sha256": "8951c653fc2e3c2e6b60fd9351c0ae5b59561a8b9475103e670d468d5ae0e11e",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "3b1d1a635a13dbd744e5e7cf122bad11e2dea206622453f15ccef0393da1fc46",
+      "size": 712,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "images": [
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "texture.frag",
+      "source_sha256": "6232a70513f2defa7dd546bb463d1d5357f447507d472b421cdac6cca4be398d",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc GLSL input",
+      "sha256": "cde19c34abaf4e50e4239b89e854e209b5544bbe787e3bb9b35442741294777d",
+      "size": 572,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [
+          [
+            1,
+            0
+          ]
+        ],
+        "images": [
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "lambert.slang",
+      "source_sha256": "1b9677d456a452cdafe3ee59752e5abf27f27de747152353982513f114eabba8",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "59488fb29dc588de5296c7d0639a6982d631b80af6a2f81a721cdb02a423ee2c",
+      "size": 748,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "lambert.frag",
+      "source_sha256": "912c07d08d89be00526b1ccada38b01ad5b0ed0ad12f3341cbe19029eca87f31",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc GLSL input",
+      "sha256": "e2120fa5fad751264727f42a80e2490b305706ca820943a4e32aff9948c9bb5e",
+      "size": 696,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "double.slang",
+      "source_sha256": "00f665ffa1abb24187a134219adc328454b9e0d6ddd1a449db75e058033d7dc1",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "compute",
+      "compiler": "slangc",
+      "sha256": "53d056155886b5e74f1867c7b34c48d2836f3842fcb4daf97fbc7c42586f0441",
+      "size": 1300,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          5
+        ],
+        "bindings": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "images": [],
+        "local_size": [
+          [
+            64,
+            1,
+            1
+          ]
+        ]
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "double.comp",
+      "source_sha256": "e696074d10d9bd19616c68ad9dfda4fae66a03cf93fe8ccd3aa2af0383483ad8",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "compute",
+      "compiler": "slangc GLSL input",
+      "sha256": "25afef76b9f81324f7bae827faf05ec32cef9179aa74fac9e9e39cbec87ef292",
+      "size": 1364,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          5
+        ],
+        "bindings": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "images": [],
+        "local_size": [
+          [
+            64,
+            1,
+            1
+          ]
+        ]
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "strata.slang",
+      "source_sha256": "7dd4411b64b067f64ba342306e50c7221f7bc4ac54f50ee60918c541e90fcee6",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "a768c9f678ee6d230287d9bf740fa32bd4381298a902b789804737ff5fbc9ad2",
+      "size": 728,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "strata.frag",
+      "source_sha256": "72809b65da37e659232818e1b8a0e5bb9e8d8e281a6b761372c61ed1bd5812b4",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc GLSL input",
+      "sha256": "25c83ad1cf777878854c5b1482771bbc506aead2cd76d89fe2bd8e73c3a5b77c",
+      "size": 724,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "terrain.slang",
+      "source_sha256": "9240a2296f3309f76fd3824e801da1bcbe17469e7440d5ba9566e4b54582b892",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "055bf6499f4a2d7fa6e9e86e40f5548761fbe73cc490a1ea77685d594cd72450",
+      "size": 1028,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "terrain.frag",
+      "source_sha256": "6b9158ee55bf704983687eb4958c7666b6616a588b6dfd42db7b2958ffab44f4",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc GLSL input",
+      "sha256": "74581f307fdb96544727d6374ad34a6a58f9e44e10acbfe22d6c5a7093248774",
+      "size": 1040,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "array-texture.slang",
+      "source_sha256": "4f0a548a3b6ba5210882aa24a1250fb775aa8e2b04505d52d77642a831f73468",
+      "dependencies": {},
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "341edbe101bc1fd4a3644b37f4230d632f8bfb449da7eab16efb207b62bf1ef0",
+      "size": 768,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "images": [
+          [
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    },
+    {
+      "file": "module-example.slang",
+      "source_sha256": "2a1132e729d165443ca5a847ca18c4a278ee84a8a09dd9bd3ae063f45198c69f",
+      "dependencies": {
+        "palette.slang": "5c60dbdcf8178aeb9a4408b88fe4b067470609319bf3d9ddbe37054e37b9862a"
+      },
+      "entry": "main",
+      "stage": "fragment",
+      "compiler": "slangc",
+      "sha256": "0e3e36b65f7b13da2584a458920f32dd2f7c5de370f604078de893f9d94ef6ae",
+      "size": 728,
+      "compiler_output": "",
+      "reflection": {
+        "spirv_version": "0x10500",
+        "stages": [
+          4
+        ],
+        "bindings": [],
+        "images": [],
+        "local_size": []
+      },
+      "validator": "NOT_RUN"
+    }
+  ],
+  "negative": {
+    "source_sha256": "c693cfd30c98957adb9e8bc2e4604747fbda86e22d8f261ddd04483e4e7d0054",
+    "returncode": 2,
+    "message": "error[E30015]: undefined identifier\n --> examples/reject-undefined.slang:3:12\n  |\n3 | return noSuchValue;\n  |        ^^^^^^^^^^^ undefined identifier 'noSuchValue'.\n--'"
+  },
+  "native": "NOT_RUN",
+  "validator": "NOT_RUN: independent spirv-val absent",
+  "standalone_glslang": "NOT_RUN: separate sampler source preserved for optional check",
+  "date": "2026-12-30",
+  "platform": "Windows",
+  "diagnostic_normalization": "Absolute path replaced by relative example path; all wording and line/column preserved.",
+  "migration_notes": {
+    "separate_sampler_glsl_frontend": "initial compile rejected sampler spelling; standalone glslang not independently checked",
+    "matrix_listing": {
+      "slang": "Offset 0, RowMajor, MatrixStride 16; OpVectorTimesMatrix",
+      "glsl_frontend": "Offset 0, RowMajor, MatrixStride 16; OpMatrixTimesVector",
+      "scope": "actual disassembly only; host semantic result not run"
+    }
+  },
+  "independent_rerun": "Same 24 positive compiler outputs and binary hashes, negative rejection reproduced with final source hash recording."
+}
