@@ -245,6 +245,12 @@ export default defineConfig({
 									items: [{ autogenerate: { directory: 'duet-dots' } }],
 								},
 								{
+									label: 'AI evolution',
+									translations: { fr: "Évolution de l'IA", es: 'Evolución de la IA' },
+									collapsed: true,
+									items: [{ autogenerate: { directory: 'ai-evolution' } }],
+								},
+								{
 									label: 'Engineering with AI: eight-session roadmap',
 									translations: { fr: "Ingénierie avec l'IA : parcours en huit séances", es: 'Ingeniería con IA: itinerario de ocho sesiones' },
 									collapsed: true,
