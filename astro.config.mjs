@@ -319,6 +319,24 @@ export default defineConfig({
 					translations: { fr: '3D et graphisme', es: '3D y gráficos' },
 					items: [
 						{
+							label: 'Blender for Planetary',
+							translations: { fr: 'Blender dans Planetary', es: 'Blender en Planetary' },
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'blender-planetary' } }],
+						},
+						{
+							label: 'GLSL shader programming',
+							translations: { fr: 'Programmation de shaders GLSL', es: 'Programación de shaders GLSL' },
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'glsl-programming' } }],
+						},
+						{
+							label: 'BRUTAL for graphics developers',
+							translations: { fr: 'BRUTAL pour les développeurs graphiques', es: 'BRUTAL para desarrolladores gráficos' },
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'brutal-graphics' } }],
+						},
+						{
 							label: 'Playable observatory',
 							translations: { fr: 'Observatoire interactif', es: 'Observatorio interactivo' },
 							slug: 'observatory',

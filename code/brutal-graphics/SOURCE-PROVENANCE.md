@@ -1,0 +1,10 @@
+# Source provenance — 2026-12-30
+
+Primary public README blobs inspected (Git blob identities, no copied code):
+- BRUTAL README `1caaef89d3663df2e3d30ac7214a8d7b39e80707`, [upstream](https://github.com/ahwootech/BRUTAL/blob/main/README.md); NOTICE blob `b4f408724d3178e58606d3bf8bb471bdd166ee59`, [NOTICE](https://github.com/ahwootech/BRUTAL/blob/main/NOTICE.txt). BRUTAL game development framework is Copyright (c) 2024 Ahwoo Limited. BRUTAL License v1.0 is MIT-based with attribution requirements; see upstream exact LICENSE.txt. No logo, native packages or source copied or binary distributed here.
+- Planetary README `3be6402a2838a8cebf8137d3c2bb2bfffd6a92b9`, [source](https://github.com/GuitarAlchemist/planetary-expeditions); public scaffold, terrain importer, no bundled imagery/terrain/rover. Read third-party rights before using assets.
+- Earth Expeditions README `e320ca6880bb573e6d9b97f02bd2af04636420be`, [source](https://github.com/GuitarAlchemist/earth-expeditions); historical experiment, current software-rendered scope and no licence for its own code. No code/assets copied.
+- GA BRUTAL source-evaluation README `31dd078cb138b1bc5e58a4dc05198739dcad4e59`, [source](https://github.com/GuitarAlchemist/ga-brutal). Description only; no fresh native, audio or RTX proof, no private assets. BRUTAL/third-party attribution and distribution boundaries documented there.
+- Khronos glTF specification; Vulkan Documentation Project swapchain / timestamp queries; NVIDIA nvpro-samples Vulkan Gaussian Splatting hybrid rendering and lighting/shadows documentation linked per lesson. Concepts paraphrased, no implementation copied.
+
+The course diagrams and C# snippets are newly authored educational examples, not a report of execution. No research dataset, external models, maps, photographs, music, or binary included. GPU, AI, hybrid and performance experiments remain NOT_RUN. Source visibility is not permission to reuse data, logos or models. A future product must review exact upstream license obligations separately.

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-31",
+  "scope": "original pedagogical sources and CPU analytical/static checks; no native GPU or real measured terrain",
+  "sources": [
+    {
+      "file": "abi.comp",
+      "sha256": "585E54A9314F0911CCD684E9AF25FD3E4279766593B8C978BDEBC97200E0B563",
+      "bytes": 431
+    },
+    {
+      "file": "debug.frag",
+      "sha256": "E126A6EE1CC598E5366A9D66E757CA9C0E22380EA62F82559A668A40C0FB3A65",
+      "bytes": 485
+    },
+    {
+      "file": "footprint.frag",
+      "sha256": "044F18A4D6C54DECA7707E36C4A605904F84119A7ECBE18F4C2E89C62E83C5BD",
+      "bytes": 631
+    },
+    {
+      "file": "material.frag",
+      "sha256": "072A08D1FF70CBFC2C6B8BB437A936904CB3AFDE42560DAD658B85494A2017F3",
+      "bytes": 970
+    },
+    {
+      "file": "shadow.frag",
+      "sha256": "0E635677463B0E298FC4F0BAE03141EDC04F2C5E14834387FB9A4AE15A9D845C",
+      "bytes": 1016
+    },
+    {
+      "file": "square.comp",
+      "sha256": "95A3890E2B4A904817CC7084CD632ED119AE86505FA0EC7B822DDDB245BC2A25",
+      "bytes": 395
+    },
+    {
+      "file": "surface.vert",
+      "sha256": "736BE22E927F9F04385C74A639B5BADA6D6398348B345C9527E35B45447F8D5E",
+      "bytes": 532
+    },
+    {
+      "file": "terrain.frag",
+      "sha256": "52C9467A6EE21BA32EB6B3E5B5932CACA09BDDD6136A250A4B72116D191359EB",
+      "bytes": 809
+    },
+    {
+      "file": "triangle.frag",
+      "sha256": "6C3A46CA5EFEAB9DAC1E90A7DF3837DA97C6868D12D8ED85E931D04ED530970E",
+      "bytes": 125
+    },
+    {
+      "file": "triangle.vert",
+      "sha256": "BCEC5761248205DBC43631C3B2ECE8798F7CFD61F3FD72C06E3C74757672A18B",
+      "bytes": 301
+    }
+  ],
+  "static": {
+    "locales": {
+      "es": 12,
+      "fr": 12,
+      "en": 12
+    },
+    "lessons": 10,
+    "exercisesPerLocale": 20,
+    "corrected": 60,
+    "listingOccurrences": 39,
+    "shaderStages": 10,
+    "publicDiagrams": 18,
+    "rawImgReferences": 33,
+    "visualLabs": 3,
+    "links": 297,
+    "static": "PASS",
+    "browser": "NOT_RUN",
+    "compiler": "NOT_RUN",
+    "native": "NOT_RUN"
+  },
+  "analyticCpu": "24/24",
+  "svgXml": "18/18",
+  "compiler": "NOT_RUN: no standalone GLSL compiler/spirv-val found on PATH",
+  "compileScript": "syntax parsed only",
+  "browser": "NOT_RUN",
+  "native": "NOT_RUN",
+  "hostPipeline": "NOT_RUN"
+}
