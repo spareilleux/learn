@@ -1,0 +1,12 @@
+#version 450
+layout(local_size_x=1) in;
+layout(std140,set=0,binding=0) uniform Params {
+    mat4 transform;       // offset 0, 64 bytes
+    vec4 tint;            // offset 64
+    float exposure;       // offset 80
+    float weights[3];     // offset 96, stride 16
+} p;
+layout(std430,set=0,binding=1) writeonly buffer Result { vec4 value; } r;
+void main(){
+    r.value=(p.transform*vec4(1,0,0,1))*p.tint*p.exposure*p.weights[2];
+}
