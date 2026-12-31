@@ -12,8 +12,9 @@ sidebar:
 - [x] Evidencia y privacidad.
 - [x] Laboratorio determinista, 18 pruebas Windows.
 - [x] Método experimental.
-- [ ] Demostración real dos cuentas, medir tiempo humano.
-- [ ] Build completo y publicación.
+- [x] Build completo y publicación del sitio (GitHub Pages).
+- [x] Comprobaciones de laboratorio y navegación en CI Windows, Linux y macOS.
+- [ ] Piloto real de dos cuentas y medición del ahorro de tiempo humano (NOT_RUN).
 
 ## Experimentos
 
@@ -31,13 +32,17 @@ Comando Node de [lección 5](../05-factory/) en Windows: 18 pasaron, sin modelo/
 
 Revisión independiente: tres pruebas de mutación inicialmente fallidas (identidades no textuales, fecha imposible, ID objeto) pasan al validar tipos y UTC. Cinco controles de navegación también pasan.
 
+## 2026-12-29 - Publicación del curso y build del sitio
+
+[PR #226](https://github.com/spareilleux/learn/pull/226) se fusionó en [d5a2ac6](https://github.com/spareilleux/learn/commit/d5a2ac6323c679d55d504b4a582e0faba0651135). Las [comprobaciones del curso](https://github.com/spareilleux/learn/actions/runs/52453214125) tras la fusión pasaron en Windows, Ubuntu y macOS para laboratorio y navegación. El [flujo de enlaces internos](https://github.com/spareilleux/learn/actions/runs/52453214167) completó el build del sitio y comprobó enlaces; el [despliegue Pages](https://github.com/spareilleux/learn/actions/runs/52453214283) tuvo éxito. Son resultados de publicación del curso y CI, no de colaboración real de dos cuentas ni de ahorro de tiempo humano, que siguen sin medirse.
+
 ## Síntesis útil
 
 [Resultado](../02-outcomes/) duradero; [traspaso](../03-handoffs/) una entrega/ACK/escritor; [evidencia](../04-evidence/) alcance/fecha/derechos; [arnés](../05-factory/) estados observables; [experimento](../06-learning/) comparar antes de quitar reglas.
 
 ## Por verificar
 
-- Linux/macOS y build completo antes de publicar.
+- Volver a verificar laboratorio y rutas en futuras revisiones pertinentes; el build y CI publicados de los tres sistemas ya pasaron.
 - Accesos reales, conector y traspaso asíncrono con permiso.
 - Vídeo: enlace/repères conservados, contenido audiovisual completo no verificado directamente.
 - Tiempo humano e interrupciones en piloto autorizado.

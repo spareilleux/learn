@@ -12,8 +12,9 @@ sidebar:
 - [x] Preuves, confidentialité et permissions.
 - [x] Laboratoire déterministe, 18 tests Windows.
 - [x] Méthode expérimentale et lectures critiques.
-- [ ] Démonstration sur deux comptes réels avec permissions explicites.
-- [ ] Évaluer un véritable gain de temps et valider la publication du site.
+- [x] Build complet et publication du site (GitHub Pages).
+- [x] Contrôles du laboratoire et de navigation sous Windows, Linux et macOS en CI.
+- [ ] Pilote sur deux comptes réels avec permissions explicites et mesure du temps humain gagné (NOT_RUN).
 
 ## Expériences
 
@@ -31,6 +32,10 @@ Commande Node.js de la [leçon 5](../05-factory/) exécutée sous Windows. Dix-h
 
 Relecture indépendante : trois tests de mutation initialement en échec (identités non textuelles, date impossible, identifiant de reçu objet) passent après validation stricte des types et de l'heure UTC. Cinq contrôles de navigation passent aussi.
 
+## 2026-12-29 - Publication du cours et build du site
+
+[PR #226](https://github.com/spareilleux/learn/pull/226) fusionnée au commit [d5a2ac6](https://github.com/spareilleux/learn/commit/d5a2ac6323c679d55d504b4a582e0faba0651135). Les [contrôles du cours](https://github.com/spareilleux/learn/actions/runs/52453214125) après fusion ont réussi sous Windows, Ubuntu et macOS pour le laboratoire et la navigation. Le [contrôle des liens internes](https://github.com/spareilleux/learn/actions/runs/52453214167) a exécuté le build complet et vérifié les liens ; le [déploiement Pages](https://github.com/spareilleux/learn/actions/runs/52453214283) a réussi. Ce sont uniquement des résultats de publication du cours et de CI. La coopération réelle sur deux comptes et le gain de temps humain restent non mesurés.
+
 ## Synthèse utile
 
 1. [Outcome](../02-outcomes/) : garder un résultat stable, pas une file infinie.
@@ -41,7 +46,7 @@ Relecture indépendante : trois tests de mutation initialement en échec (identi
 
 ## A vérifier
 
-- Parité des exercices sur Linux et macOS, build complet du site avant publication.
+- Revérifier le laboratoire et les routes aux futures révisions concernées ; le build du site et la CI des trois OS ont déjà réussi.
 - Disponibilité et permissions réelles des produits selon compte; pas de démonstration de connecteur ni de transfert en arrière-plan dans ce cours.
 - Vidéo : lien et repères de discussion conservés; pas de vérification directe du contenu audiovisuel complet.
 - Mesure du temps humain gagné et des interruptions dans un petit pilote avec accord explicite.
