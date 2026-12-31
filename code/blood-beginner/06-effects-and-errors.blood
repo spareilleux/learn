@@ -1,0 +1,25 @@
+namespace blood_beginner
+
+@derive(Copy, Show)
+pub struct OutsideLimit { n: i64 }
+
+pub fn checked_sample(n: i64) -> i64 fails { OutsideLimit } {
+    if n < -1000 || n > 1000 {
+        fail OutsideLimit { n }
+    }
+    n
+}
+
+test "typed rejection" {
+    assert checked_sample(1000)? == 1000
+    assert (try {
+        let _ = checked_sample(1001)?
+        false
+    } catch { OutsideLimit { n } => n == 1001 })
+}
+
+test "fixed clock without host time" {
+    provide { std.sys.Clock.Fixed } {
+        assert std.sys.Clock.now() == 0
+    }
+}

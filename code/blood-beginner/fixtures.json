@@ -1,0 +1,135 @@
+[
+  {
+    "id": "mixed-mm",
+    "values": [
+      120,
+      -40,
+      70
+    ],
+    "expected": {
+      "count": 3,
+      "total_mm": 150,
+      "min_mm": -40,
+      "max_mm": 120
+    }
+  },
+  {
+    "id": "symmetric",
+    "values": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "expected": {
+      "count": 4,
+      "total_mm": 0,
+      "min_mm": -5,
+      "max_mm": 5
+    }
+  },
+  {
+    "id": "zero",
+    "values": [
+      0
+    ],
+    "expected": {
+      "count": 1,
+      "total_mm": 0,
+      "min_mm": 0,
+      "max_mm": 0
+    }
+  },
+  {
+    "id": "extrema",
+    "values": [
+      -1000000,
+      1000000
+    ],
+    "expected": {
+      "count": 2,
+      "total_mm": 0,
+      "min_mm": -1000000,
+      "max_mm": 1000000
+    }
+  },
+  {
+    "id": "max-positive",
+    "repeat": {
+      "value": 1000000,
+      "count": 1024
+    },
+    "expected": {
+      "count": 1024,
+      "total_mm": 1024000000,
+      "min_mm": 1000000,
+      "max_mm": 1000000
+    }
+  },
+  {
+    "id": "max-negative",
+    "repeat": {
+      "value": -1000000,
+      "count": 1024
+    },
+    "expected": {
+      "count": 1024,
+      "total_mm": -1024000000,
+      "min_mm": -1000000,
+      "max_mm": -1000000
+    }
+  },
+  {
+    "id": "empty",
+    "values": [],
+    "expected": {
+      "error": "InvalidCount"
+    }
+  },
+  {
+    "id": "count-excess",
+    "repeat": {
+      "value": 0,
+      "count": 1025
+    },
+    "expected": {
+      "error": "InvalidCount"
+    }
+  },
+  {
+    "id": "positive-excess",
+    "values": [
+      1000001
+    ],
+    "expected": {
+      "error": "InvalidSample"
+    }
+  },
+  {
+    "id": "negative-excess",
+    "values": [
+      -1000001
+    ],
+    "expected": {
+      "error": "InvalidSample"
+    }
+  },
+  {
+    "id": "bool-not-int",
+    "values": [
+      true
+    ],
+    "expected": {
+      "error": "InvalidType"
+    }
+  },
+  {
+    "id": "decimal-not-int",
+    "values": [
+      0.5
+    ],
+    "expected": {
+      "error": "InvalidType"
+    }
+  }
+]

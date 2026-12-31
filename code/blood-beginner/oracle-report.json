@@ -1,0 +1,163 @@
+{
+  "passed": 12,
+  "results": [
+    {
+      "actual": {
+        "count": 3,
+        "max_mm": 120,
+        "min_mm": -40,
+        "total_mm": 150
+      },
+      "expected": {
+        "count": 3,
+        "max_mm": 120,
+        "min_mm": -40,
+        "total_mm": 150
+      },
+      "id": "mixed-mm",
+      "pass": true
+    },
+    {
+      "actual": {
+        "count": 4,
+        "max_mm": 5,
+        "min_mm": -5,
+        "total_mm": 0
+      },
+      "expected": {
+        "count": 4,
+        "max_mm": 5,
+        "min_mm": -5,
+        "total_mm": 0
+      },
+      "id": "symmetric",
+      "pass": true
+    },
+    {
+      "actual": {
+        "count": 1,
+        "max_mm": 0,
+        "min_mm": 0,
+        "total_mm": 0
+      },
+      "expected": {
+        "count": 1,
+        "max_mm": 0,
+        "min_mm": 0,
+        "total_mm": 0
+      },
+      "id": "zero",
+      "pass": true
+    },
+    {
+      "actual": {
+        "count": 2,
+        "max_mm": 1000000,
+        "min_mm": -1000000,
+        "total_mm": 0
+      },
+      "expected": {
+        "count": 2,
+        "max_mm": 1000000,
+        "min_mm": -1000000,
+        "total_mm": 0
+      },
+      "id": "extrema",
+      "pass": true
+    },
+    {
+      "actual": {
+        "count": 1024,
+        "max_mm": 1000000,
+        "min_mm": 1000000,
+        "total_mm": 1024000000
+      },
+      "expected": {
+        "count": 1024,
+        "max_mm": 1000000,
+        "min_mm": 1000000,
+        "total_mm": 1024000000
+      },
+      "id": "max-positive",
+      "pass": true
+    },
+    {
+      "actual": {
+        "count": 1024,
+        "max_mm": -1000000,
+        "min_mm": -1000000,
+        "total_mm": -1024000000
+      },
+      "expected": {
+        "count": 1024,
+        "max_mm": -1000000,
+        "min_mm": -1000000,
+        "total_mm": -1024000000
+      },
+      "id": "max-negative",
+      "pass": true
+    },
+    {
+      "actual": {
+        "error": "InvalidCount"
+      },
+      "expected": {
+        "error": "InvalidCount"
+      },
+      "id": "empty",
+      "pass": true
+    },
+    {
+      "actual": {
+        "error": "InvalidCount"
+      },
+      "expected": {
+        "error": "InvalidCount"
+      },
+      "id": "count-excess",
+      "pass": true
+    },
+    {
+      "actual": {
+        "error": "InvalidSample"
+      },
+      "expected": {
+        "error": "InvalidSample"
+      },
+      "id": "positive-excess",
+      "pass": true
+    },
+    {
+      "actual": {
+        "error": "InvalidSample"
+      },
+      "expected": {
+        "error": "InvalidSample"
+      },
+      "id": "negative-excess",
+      "pass": true
+    },
+    {
+      "actual": {
+        "error": "InvalidType"
+      },
+      "expected": {
+        "error": "InvalidType"
+      },
+      "id": "bool-not-int",
+      "pass": true
+    },
+    {
+      "actual": {
+        "error": "InvalidType"
+      },
+      "expected": {
+        "error": "InvalidType"
+      },
+      "id": "decimal-not-int",
+      "pass": true
+    }
+  ],
+  "scope": "Python arithmetic reference only; Blood NOT_RUN",
+  "total": 12
+}

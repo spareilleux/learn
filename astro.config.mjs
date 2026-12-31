@@ -44,6 +44,18 @@ export default defineConfig({
 							translations: { fr: 'Langages et frameworks', es: 'Lenguajes y frameworks' },
 							items: [
 								{
+									label: 'Blood for beginners',
+									translations: { fr: 'Blood pour débutants', es: 'Blood para principiantes' },
+									collapsed: true,
+									items: [{ autogenerate: { directory: 'blood-beginner' } }],
+								},
+								{
+									label: 'Rattle for beginners',
+									translations: { fr: 'Rattle pour débutants', es: 'Rattle para principiantes' },
+									collapsed: true,
+									items: [{ autogenerate: { directory: 'rattle-beginner' } }],
+								},
+								{
 									label: 'C# for beginners',
 									translations: { fr: 'C# pour débutants', es: 'C# para principiantes' },
 									collapsed: true,

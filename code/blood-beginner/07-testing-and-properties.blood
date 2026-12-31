@@ -1,0 +1,17 @@
+namespace blood_beginner
+
+pub fn pages(rows: u64) -> u64 {
+    let full = rows / 25
+    if rows % 25 == 0 { full } else { full + 1 }
+}
+
+test "pagination boundaries" {
+    assert pages(0) == 0
+    assert pages(25) == 1
+    assert pages(26) == 2
+}
+
+test "all bounded rows fit" (seed: u64, mut random: std.Tape) {
+    let rows = random.pick(1000)
+    assert pages(rows) * 25 >= rows
+}

@@ -1,0 +1,5 @@
+from std.Nat use ℕ
+from std.Path use ◌≡◌, refl
+
+pub unchanged : (n : ℕ) → n ≡ n
+unchanged n = refl

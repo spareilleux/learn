@@ -1,0 +1,12 @@
+namespace blood_beginner
+
+pub fn whole_average(total: u64, count: u64) -> u64 {
+    if count == 0 { 0 } else { total / count }
+}
+
+test "integer average and empty input" {
+    let total: u64 = 9
+    total += 1
+    assert whole_average(total, 3) == 3
+    assert whole_average(total, 0) == 0
+}
