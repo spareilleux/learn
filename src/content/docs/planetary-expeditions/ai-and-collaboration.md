@@ -31,3 +31,5 @@ Claude 3D Build-style assistance can sketch or iterate models and scenes; a scie
 Study [agentic development](../../agentic-coding/) and [journal](../../agentic-coding/journal/), [Claude Duet and ChatGPT Dots](../../duet-dots/) and [journal](../../duet-dots/journal/), [Autoharness](../../autoharness/) and [journal](../../autoharness/journal/), and [Streeling cognitive science](../../streeling/cognitive-science/), [IX research](../../streeling/ix-research/) and [cybernetics](../../streeling/cybernetics/).
 
 Study the language experiments: [Blood](../../blood-beginner/) and [journal](../../blood-beginner/journal/); [Rattle](../../rattle-beginner/) and [journal](../../rattle-beginner/journal/). The courses are source-reviewed; actual language toolchain execution remains unverified.
+
+**Malinois field note.** In the Malinois case, independent visual critique rejected a generic industrial quadruped silhouette before gait and materials were assessed. The [dated field note](../journal/) explains this documented design exchange and the exporter exercise.
