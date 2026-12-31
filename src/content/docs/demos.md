@@ -54,6 +54,17 @@ NASA/JPL-Caltech/University of Arizona (HiRISE); USGS Astrogeology; NASA/GSFC an
 
 **[Full terrain, imagery and engine credits](../demos/planetary/CREDITS.md)** · **[Public source repository](https://github.com/GuitarAlchemist/planetary-expeditions)**.
 
+#### Pathfinder — Ares Vallis
+
+<figure>
+<video controls playsinline preload="none" aria-label="Nine-second silent historical RTX camera-only terrain study at Pathfinder, toward the Twin Peaks." width="1920" height="1080" style="width: 100%; height: auto;"><source src="../demos/planetary/pathfinder/planetary-historical-rtx-pathfinder-9s.mp4" type="video/mp4" /></video>
+<figcaption>9 s, 1920 × 1080, silent. Ares Vallis with illustrative stones and terrain surfaces, looking toward the Twin Peaks.</figcaption>
+</figure>
+
+This historical reconstruction uses measured orbital terrain at source resolution; small stones, colors, grain, lighting and sky are illustrative. Not footage from Mars, live gameplay, a real-time benchmark, physical validation or evidence of the current build.
+
+**[Complete terrain, imagery and engine credits](../demos/planetary/pathfinder/CREDITS.md)** · **[Public source repository](https://github.com/GuitarAlchemist/planetary-expeditions)**.
+
 ### Earth Expeditions — Gavarnie
 
 <figure>
