@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
+  <!-- net10.0 on purpose: .NET 11's shared framework contains this package, so NuGet would prune it and nothing would conflict -->
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>

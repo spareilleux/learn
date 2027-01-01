@@ -132,7 +132,7 @@ C: 2
 
 ### Ne compte pas sur l'ordre d'un dictionnaire
 
-Les notes sont sorties dans l'ordre de leur première apparition : E, F, G, D, C. La documentation de `Dictionary` ne le promet pas : « The order in which the items are returned is undefined. » (l'ordre dans lequel les éléments sont renvoyés n'est pas défini). Voici ce que fait .NET 10 quand on retire une clé, puis qu'on en ajoute une autre :
+Les notes sont sorties dans l'ordre de leur première apparition : E, F, G, D, C. La documentation de `Dictionary` ne le promet pas : « The order in which the items are returned is undefined. » (l'ordre dans lequel les éléments sont renvoyés n'est pas défini). Voici ce que fait .NET 11 quand on retire une clé, puis qu'on en ajoute une autre :
 
 ```csharp
 // L'ordre d'un foreach sur un dictionnaire : retirer une clé, en ajouter une autre

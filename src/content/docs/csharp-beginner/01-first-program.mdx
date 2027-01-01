@@ -1,6 +1,6 @@
 ---
 title: 1. Install .NET and run your first program
-description: Install the .NET 10 SDK on Windows, Linux/WSL or macOS, run a C# file with dotnet run, create a project, and read the errors of the compiler.
+description: Install the .NET 11 SDK on Windows, Linux/WSL or macOS, run a C# file with dotnet run, create a project, and read the errors of the compiler.
 sidebar:
   order: 1
 ---
@@ -26,7 +26,7 @@ flowchart LR
 
 You install both at once with the **.NET SDK** (Software Development Kit). It also contains the `dotnet` command, which you'll use for everything: create, build, run and test programs. The [.NET overview](https://learn.microsoft.com/dotnet/core/introduction) describes the pieces in more detail.
 
-This course uses [.NET 10](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-10/overview), a long-term support version, and [C# 14](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14), the version of the language that comes with it.
+This course uses [.NET 11](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-11/overview), a standard-term support version, and [C# 15](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-15), the version of the language that comes with it.
 
 ## Open a terminal
 
@@ -58,18 +58,18 @@ Press <kbd>Cmd</kbd>+<kbd>Space</kbd>, type `Terminal`, and open **Terminal**.
 Windows includes the package manager [WinGet](https://learn.microsoft.com/windows/package-manager/winget/). In the terminal:
 
 ```powershell
-winget install Microsoft.DotNet.SDK.10
+winget install Microsoft.DotNet.SDK.11
 ```
 
-Close the terminal and open a new one, so that it finds the `dotnet` command. You can also download the installer from the [.NET download page](https://dotnet.microsoft.com/download/dotnet/10.0). The [Windows installation guide](https://learn.microsoft.com/dotnet/core/install/windows) lists the other ways.
+Close the terminal and open a new one, so that it finds the `dotnet` command. You can also download the installer from the [.NET download page](https://dotnet.microsoft.com/download/dotnet/11.0). The [Windows installation guide](https://learn.microsoft.com/dotnet/core/install/windows) lists the other ways.
 
 </TabItem>
 <TabItem label="Linux / WSL">
 
-On Ubuntu 24.04 and later, .NET 10 is in Ubuntu's own packages:
+On Ubuntu 26.10, .NET 11 is in Ubuntu's own packages. On 22.04, 24.04 and 26.04, first add Canonical's [backports repository](https://learn.microsoft.com/dotnet/core/install/linux-ubuntu-install), which has it, with `sudo add-apt-repository ppa:dotnet/backports`. Then:
 
 ```bash
-sudo apt-get update && sudo apt-get install -y dotnet-sdk-10.0
+sudo apt-get update && sudo apt-get install -y dotnet-sdk-11.0
 ```
 
 `sudo` asks for your password. Other distributions have their own page in the [Linux installation guide](https://learn.microsoft.com/dotnet/core/install/linux) (*to verify*: I ran this course on Windows, and on Ubuntu only in CI).
@@ -79,7 +79,7 @@ sudo apt-get update && sudo apt-get install -y dotnet-sdk-10.0
 </TabItem>
 <TabItem label="macOS">
 
-Download the **Installer** for macOS from the [.NET 10 download page](https://dotnet.microsoft.com/download/dotnet/10.0): **Arm64** for an Apple processor (M1 and later), **x64** for an Intel processor. Open the `.pkg` file and follow the steps, then open a new terminal. The [macOS installation guide](https://learn.microsoft.com/dotnet/core/install/macos) has the details (*to verify*: I ran this course on macOS only in CI).
+Download the **Installer** for macOS from the [.NET 11 download page](https://dotnet.microsoft.com/download/dotnet/11.0): **Arm64** for an Apple processor (M1 and later), **x64** for an Intel processor. Open the `.pkg` file and follow the steps, then open a new terminal. The [macOS installation guide](https://learn.microsoft.com/dotnet/core/install/macos) has the details (*to verify*: I ran this course on macOS only in CI).
 
 </TabItem>
 </Tabs>
@@ -88,13 +88,13 @@ Then check that the SDK answers:
 
 ```text
 > dotnet --version
-10.0.112
+11.0.101
 ```
 
-Any version starting with `10.0` is fine. If the terminal says that `dotnet` isn't recognized, or `command not found`, open a new terminal; if it still fails, follow the installation guide of your OS again.
+Any version starting with `11.0` is fine. If the terminal says that `dotnet` isn't recognized, or `command not found`, open a new terminal; if it still fails, follow the installation guide of your OS again.
 
 :::note[Several SDKs on one computer]
-`dotnet --list-sdks` shows every installed SDK. My computer has two:
+`dotnet --list-sdks` shows every installed SDK. When I wrote this lesson, my computer had two:
 
 ```text
 > dotnet --list-sdks
@@ -102,7 +102,7 @@ Any version starting with `10.0` is fine. If the terminal says that `dotnet` isn
 11.0.100-preview.3.26207.106 [C:\Program Files\dotnet\sdk]
 ```
 
-By default, `dotnet` uses the newest one. The course folder contains a [`global.json`](https://learn.microsoft.com/dotnet/core/tools/global-json) file that asks for a version 10 SDK, so in that folder `dotnet --version` says `10.0.112`, and in my home folder it says `11.0.100-preview.3.26207.106`.
+By default, `dotnet` uses the newest one. The course folder contains a [`global.json`](https://learn.microsoft.com/dotnet/core/tools/global-json) file that asks for a version 11 SDK, so in that folder `dotnet` stays on version 11, even on a computer that also has a newer one.
 :::
 
 ## Your first program
@@ -288,7 +288,7 @@ HelloApp/
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
@@ -297,7 +297,7 @@ HelloApp/
 ```
 
 - `OutputType` `Exe`: the project builds a program you can run, not a library for other programs.
-- `TargetFramework` `net10.0`: the program runs on .NET 10.
+- `TargetFramework` `net11.0`: the program runs on .NET 11.
 - `ImplicitUsings` and `Nullable` turn on two conveniences that [lesson 4](../04-methods-arrays-lists/#null-no-value-at-all) comes back to. File-based apps turn them on too.
 
 `Program.cs` holds the same kind of code as `hello.cs`:
@@ -315,7 +315,7 @@ Inside the project folder, `dotnet run` needs no file name: it finds the `.cspro
 Hello, World!
 ```
 
-[`dotnet build`](https://learn.microsoft.com/dotnet/core/tools/dotnet-build) only compiles, and writes the program to `bin/Debug/net10.0/`: `HelloApp.dll`, and on Windows a `HelloApp.exe` that starts it.
+[`dotnet build`](https://learn.microsoft.com/dotnet/core/tools/dotnet-build) only compiles, and writes the program to `bin/Debug/net11.0/`: `HelloApp.dll`, and on Windows a `HelloApp.exe` that starts it.
 
 When a file-based app grows, [`dotnet project convert hello.cs`](https://learn.microsoft.com/dotnet/core/sdk/file-based-apps#convert-to-project) turns it into a project: it creates a folder with a `.csproj` file and a copy of the code.
 
@@ -416,7 +416,7 @@ That makes 6 strings
 <details>
 <summary>Solution</summary>
 
-`dotnet run` prints the same four lines as `dotnet run l01_statements.cs`. `dotnet build` writes `bin/Debug/net10.0/Tuning.dll`: the program is named after the project, not after `Program.cs`. `dotnet bin/Debug/net10.0/Tuning.dll` runs it without compiling again.
+`dotnet run` prints the same four lines as `dotnet run l01_statements.cs`. `dotnet build` writes `bin/Debug/net11.0/Tuning.dll`: the program is named after the project, not after `Program.cs`. `dotnet bin/Debug/net11.0/Tuning.dll` runs it without compiling again.
 
 </details>
 
@@ -426,4 +426,4 @@ That makes 6 strings
 - [File-based apps](https://learn.microsoft.com/dotnet/core/sdk/file-based-apps), [`dotnet run`](https://learn.microsoft.com/dotnet/core/tools/dotnet-run), [`dotnet new`](https://learn.microsoft.com/dotnet/core/tools/dotnet-new)
 - [Top-level statements](https://learn.microsoft.com/dotnet/csharp/fundamentals/program-structure/top-level-statements), [General structure of a C# program](https://learn.microsoft.com/dotnet/csharp/fundamentals/program-structure/)
 - [C# compiler messages](https://learn.microsoft.com/dotnet/csharp/language-reference/compiler-messages/)
-- [What's new in C# 14](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14)
+- [What's new in C# 15](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-15)

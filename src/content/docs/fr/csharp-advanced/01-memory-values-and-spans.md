@@ -12,7 +12,7 @@ Les liens vers GA pointent vers le commit [`a826864`](https://github.com/GuitarA
 
 ## Exécuter le programme de la leçon
 
-Le code se trouve dans [`code/csharp-advanced`](https://github.com/spareilleux/learn/tree/main/code/csharp-advanced). [`check.sh`](https://github.com/spareilleux/learn/blob/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/check.sh) clone GA à ce commit (seulement les trois projets que le programme référence), compile, exécute chaque leçon et compare la sortie avec [`expected/`](https://github.com/spareilleux/learn/tree/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/expected). Il vous faut le [SDK .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) et Git ; sous Windows, lancez-le depuis Git Bash.
+Le code se trouve dans [`code/csharp-advanced`](https://github.com/spareilleux/learn/tree/main/code/csharp-advanced). [`check.sh`](https://github.com/spareilleux/learn/blob/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/check.sh) clone GA à ce commit (seulement les trois projets que le programme référence), compile, exécute chaque leçon et compare la sortie avec [`expected/`](https://github.com/spareilleux/learn/tree/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/expected). Il vous faut le [SDK .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0) et Git ; sous Windows, lancez-le depuis Git Bash.
 
 ```bash
 bash code/csharp-advanced/check.sh                                   # chaque leçon, l'IL et les erreurs du compilateur

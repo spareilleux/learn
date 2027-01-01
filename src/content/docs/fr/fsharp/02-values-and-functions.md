@@ -288,7 +288,7 @@ let g = transpose(7, 0)
 ```text
 l02_tuple_call.fsx(4,19): error FS0001: This expression was expected to have type
     'int'
-but here has type
+but is a tuple of type
     'int * int'
 ```
 
@@ -301,7 +301,7 @@ printfn "%d" (transpose - 1 0)
 ```
 
 ```text
-l02_minus_spaced.fsx(4,27): error FS0003: This value is not a function and cannot be applied.
+l02_minus_spaced.fsx(4,27): error FS0003: This value is not a function and cannot be applied. It has type 'int', which does not accept arguments.
 ```
 
 F# lit `transpose - (1 0)`, et `1` n'est pas une fonction que l'on pourrait appliquer à `0`.

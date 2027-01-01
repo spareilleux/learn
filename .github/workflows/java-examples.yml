@@ -29,7 +29,10 @@ jobs:
           cache: maven
       - uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '10.0.x'
+          # Lesson 10's NuGet example stays on net10.0: .NET 11 has its package in the shared framework, so there is no conflict left to show
+          dotnet-version: |
+            11.0.x
+            10.0.x
       - name: Toolchain
         run: java --version && mvn --version && dotnet --version
       # Lesson 1 runs these commands on each OS

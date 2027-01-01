@@ -67,7 +67,7 @@ jobs:
           cargo doc --no-deps
       - uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: '11.0.x'
       - name: Lesson 15 FFI (Rust library called from C#)
         working-directory: code/rust-for-csharp-java/l15-ffi
         run: |

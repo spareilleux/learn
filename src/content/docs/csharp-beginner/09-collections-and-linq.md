@@ -132,7 +132,7 @@ C: 2
 
 ### Don't count on the order of a dictionary
 
-The notes came out in the order of their first appearance: E, F, G, D, C. The documentation of `Dictionary` doesn't promise it: "The order in which the items are returned is undefined." Here is what .NET 10 does when a key is removed, then another added:
+The notes came out in the order of their first appearance: E, F, G, D, C. The documentation of `Dictionary` doesn't promise it: "The order in which the items are returned is undefined." Here is what .NET 11 does when a key is removed, then another added:
 
 ```csharp
 // The order of a foreach over a dictionary: remove a key, add another

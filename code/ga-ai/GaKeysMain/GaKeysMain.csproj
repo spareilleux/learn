@@ -4,7 +4,7 @@
        GA.Domain.Core, whose Key.Items and Key.Notes are unchanged on main. The file is fetched
        by ../fetch-ga.sh; lesson 11 reaches this assembly through the extern alias keysmain -->
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <GaRoot>$(MSBuildThisFileDirectory)../.ga/</GaRoot>

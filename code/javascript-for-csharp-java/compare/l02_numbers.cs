@@ -1,4 +1,4 @@
-// Lesson 2, the C# side: dotnet run l02_numbers.cs (.NET 10)
+// Lesson 2, the C# side: dotnet run l02_numbers.cs (.NET 11)
 using System.Globalization;
 using System.Numerics;
 

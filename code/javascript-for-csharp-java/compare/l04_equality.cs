@@ -1,4 +1,4 @@
-// Lesson 4, the C# side: dotnet run l04_equality.cs (.NET 10)
+// Lesson 4, the C# side: dotnet run l04_equality.cs (.NET 11)
 var a = new Point(1, 2);
 var b = new Point(1, 2);
 Console.WriteLine($"a == b (record):        {a == b}");

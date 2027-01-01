@@ -1,13 +1,13 @@
 ---
 title: F# for C#/Java developers — Mission
-description: F# 10 on .NET 10 from the first script to expert level, for C# and Java developers with no functional programming background — every script, compiler message and exercise run in CI, with real code from TARS and Guitar Alchemist.
+description: F# 11 on .NET 11 from the first script to expert level, for C# and Java developers with no functional programming background — every script, compiler message and exercise run in CI, with real code from TARS and Guitar Alchemist.
 sidebar:
   label: Mission
   order: 0
 ---
 
 :::note[How this course is tested]
-Every script, F# Interactive session, exercise solution and compiler message in the lessons comes from [`code/fsharp`](https://github.com/spareilleux/learn/tree/main/code/fsharp). [`check.sh`](https://github.com/spareilleux/learn/blob/main/code/fsharp/check.sh) runs them with the .NET 10 SDK and compares their output with the expected files; the workflow `.github/workflows/fsharp-examples.yml` does the same on Linux, Windows and macOS (see the [journal](journal/) for its state). The outputs were captured in September 2026 with the .NET SDK 10.0.112, which contains F# 10.
+Every script, F# Interactive session, exercise solution and compiler message in the lessons comes from [`code/fsharp`](https://github.com/spareilleux/learn/tree/main/code/fsharp). [`check.sh`](https://github.com/spareilleux/learn/blob/main/code/fsharp/check.sh) runs them with the .NET 11 SDK and compares their output with the expected files; the workflow `.github/workflows/fsharp-examples.yml` does the same on Linux, Windows and macOS (see the [journal](journal/) for its state). The outputs were captured in September 2026 with the .NET SDK 10.0.112, then again in December 2026 with the SDK 11.0.101, which contains F# 11.
 :::
 
 ## Why this course
@@ -16,7 +16,7 @@ You write C# or Java. You have used lambdas, LINQ or streams, records, maybe `sw
 
 F# runs on .NET, calls every .NET library, and compiles to the same intermediate language as C#. You don't have to leave your ecosystem to learn it, and what you learn changes how you write C#.
 
-This course uses the current versions: [F# 10](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-10), which ships with [.NET 10](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-10/overview), released in November 2025.
+This course uses the current versions: [F# 11](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-11), which ships with [.NET 11](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-11/overview), released in November 2026.
 
 ## Real code: TARS and Guitar Alchemist
 
@@ -80,7 +80,7 @@ Lessons 9–13 and 15–20 are planned and not written yet.
 ## Prerequisites
 
 - You program in C# or Java. No functional programming experience is needed.
-- The [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0), on Windows, Linux (or WSL) or macOS. Lesson 1 checks the installation; the [C# for beginners](../csharp-beginner/01-first-program/#install-the-net-sdk) course details it for each OS.
+- The [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0), on Windows, Linux (or WSL) or macOS. Lesson 1 checks the installation; the [C# for beginners](../csharp-beginner/01-first-program/#install-the-net-sdk) course details it for each OS.
 - An editor with F# support: [Visual Studio Code](https://code.visualstudio.com/) with the [Ionide](https://ionide.io/) extension, [JetBrains Rider](https://www.jetbrains.com/rider/), or [Visual Studio](https://visualstudio.microsoft.com/) on Windows.
 
 ## Related courses
@@ -91,7 +91,7 @@ Lessons 9–13 and 15–20 are planned and not written yet.
 ## Resources
 
 - [F# documentation](https://learn.microsoft.com/dotnet/fsharp/), with its [tour of F#](https://learn.microsoft.com/dotnet/fsharp/tour) and [language reference](https://learn.microsoft.com/dotnet/fsharp/language-reference/).
-- [What's new in F# 10](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-10).
+- [What's new in F# 11](https://learn.microsoft.com/dotnet/fsharp/whats-new/fsharp-11).
 - [FSharp.Core API reference](https://fsharp.github.io/fsharp-core-docs/): the `List`, `Option`, `Result` modules and the rest of the core library.
 - [The F# language specification](https://fsharp.org/specs/language-spec/) and the design RFCs in [fsharp/fslang-design](https://github.com/fsharp/fslang-design).
 - [dotnet/fsharp](https://github.com/dotnet/fsharp): the compiler, FSharp.Core and F# Interactive.

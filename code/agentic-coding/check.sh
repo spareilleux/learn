@@ -32,13 +32,13 @@ compare hooks/expected.txt out/hooks.txt hooks
 # Lesson 4: the MCP server, started over stdio by the SDK's client
 dotnet build mcp/LearnMcp -c Release -m:4 --nologo -v q > out/build.txt 2>&1 || { cat out/build.txt; status=1; }
 dotnet build mcp/LearnMcp.Check -c Release -m:4 --nologo -v q >> out/build.txt 2>&1 || { cat out/build.txt; status=1; }
-dotnet mcp/LearnMcp.Check/bin/Release/net10.0/LearnMcp.Check.dll \
-  mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll ../../src/content/docs > out/mcp.txt 2>&1
+dotnet mcp/LearnMcp.Check/bin/Release/net11.0/LearnMcp.Check.dll \
+  mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll ../../src/content/docs > out/mcp.txt 2>&1
 compare mcp/expected.txt out/mcp.txt mcp
 # The same server, spoken to by hand: the legacy handshake, then the stateless revision of the protocol
 for session in legacy stateless; do
-  dotnet mcp/LearnMcp.Check/bin/Release/net10.0/LearnMcp.Check.dll raw \
-    mcp/LearnMcp/bin/Release/net10.0/LearnMcp.dll ../../src/content/docs "mcp/$session.jsonl" > "out/$session.txt" 2>&1
+  dotnet mcp/LearnMcp.Check/bin/Release/net11.0/LearnMcp.Check.dll raw \
+    mcp/LearnMcp/bin/Release/net11.0/LearnMcp.dll ../../src/content/docs "mcp/$session.jsonl" > "out/$session.txt" 2>&1
   compare "mcp/expected-$session.txt" "out/$session.txt" "mcp $session"
 done
 

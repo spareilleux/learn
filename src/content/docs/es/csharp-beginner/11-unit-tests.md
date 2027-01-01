@@ -108,14 +108,14 @@ public static class Guitar
 }
 ```
 
-Un segundo archivo, `Project.cs`, contiene el record `Project` de la lección 10 con un método `Parse` para una línea de `data/ga-projects.csv`. El archivo del proyecto de pruebas, `Fretboard.Tests.csproj`, lista lo que eligió la plantilla con el SDK 10.0.112:
+Un segundo archivo, `Project.cs`, contiene el record `Project` de la lección 10 con un método `Parse` para una línea de `data/ga-projects.csv`. El archivo del proyecto de pruebas, `Fretboard.Tests.csproj`, lista lo que eligió la plantilla con el SDK 11.0.101:
 
 ```xml
 <ItemGroup>
   <PackageReference Include="coverlet.collector" Version="6.0.4" />
   <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
   <PackageReference Include="xunit" Version="2.9.3" />
-  <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" />
 </ItemGroup>
 
 <ItemGroup>
@@ -164,7 +164,7 @@ dotnet test l11-tests/Fretboard.Tests
 Muestra las líneas de la restauración y de la compilación, y después una línea por proyecto de pruebas. `check.sh` conserva esa última línea, sin su duración, que cambia en cada ejecución:
 
 ```text
-Passed!  - Failed:     0, Passed:    26, Skipped:     0, Total:    26 - Fretboard.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:    26, Skipped:     0, Total:    26 - Fretboard.Tests.dll (net11.0)
 ```
 
 Las 26 pruebas son las de esta lección y las soluciones de sus ejercicios. El comando termina con el código de salida 0, y con 1 en cuanto falla una prueba: un script o un trabajo de CI ve el fallo sin leer el texto.
@@ -274,7 +274,7 @@ Actual value was 25.
 Expected: ["F#"]
 Actual:   ["F"]
            ↑ (pos 0)
-Failed!  - Failed:     4, Passed:     2, Skipped:     0, Total:     6 - Pitfalls.Tests.dll (net10.0)
+Failed!  - Failed:     4, Passed:     2, Skipped:     0, Total:     6 - Pitfalls.Tests.dll (net11.0)
 ```
 
 Las 2 pruebas que pasan son las dos primeras filas de la teoría. Lee cada mensaje desde arriba:

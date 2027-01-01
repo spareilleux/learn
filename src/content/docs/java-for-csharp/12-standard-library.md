@@ -201,7 +201,7 @@ HashSet size: 2
 TreeSet size: 1
 ```
 
-- **`new BigDecimal(0.1)` is exact, and exactly wrong.** It keeps every digit of the `double` nearest to 0.1. C#'s `(decimal)0.1` prints `0.1`, because the conversion rounds. Build from strings, or with `BigDecimal.valueOf`, which goes through `Double.toString`.
+- **`new BigDecimal(0.1)` is exact, and exactly wrong.** It keeps every digit of the `double` nearest to 0.1. Since .NET 11, C#'s `(decimal)0.1` does nearly the same and prints `0.1000000000000000055511151231`, the 28 digits a `decimal` can hold; up to .NET 10 the conversion [rounded to 15 digits](https://learn.microsoft.com/dotnet/core/compatibility/core-libraries/11/decimal-biginteger-floating-point-conversions) and printed `0.1`. Write `0.1m`. Build from strings, or with `BigDecimal.valueOf`, which goes through `Double.toString`.
 - **`equals` compares the scale.** In C#, `2.0m == 2.00m` and `2.0m.Equals(2.00m)` are both `True`, and a `HashSet<decimal>` keeps one of them. In Java, `equals` says `false`, so a `HashSet` keeps two elements while a `TreeSet`, which uses `compareTo`, keeps one. Compare amounts with `compareTo`, or normalise the scale before using them as keys.
 
 Division and rounding have no defaults:

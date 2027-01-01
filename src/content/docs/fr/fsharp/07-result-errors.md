@@ -42,7 +42,7 @@ let parseFret text =
     text |> parseInt |> Result.bind Fret.create
 ```
 
-`Result.bind` n’appelle la fonction suivante que pour `Ok` ; une `Error` traverse inchangée. L’annotation `string` compte avec .NET 10 : `Int32.TryParse` possède des surcharges pour chaîne, span de caractères et span d’octets UTF-8. Sans annotation, F# émet FS0041.
+`Result.bind` n’appelle la fonction suivante que pour `Ok` ; une `Error` traverse inchangée. L’annotation `string` compte avec .NET 11 : `Int32.TryParse` possède des surcharges pour chaîne, span de caractères et span d’octets UTF-8. Sans annotation, F# émet FS0041.
 
 Sortie mesurée :
 

@@ -47,7 +47,7 @@ jobs:
           curl -sSL "$base/CHECKSUMS" | grep " ${{ matrix.asset }}$" > asset.sha256
           # Git Bash on Windows has no shasum, and macOS's sha256sum is BSD's, with other options: one tool per OS
           if [ "$RUNNER_OS" = macOS ]; then shasum -a 256 -c asset.sha256; else sha256sum -c asset.sha256; fi
-          case "${{ matrix.asset }}" in *.zip) unzip -q "${{ matrix.asset }}" ;; *) tar -xzf "${{ matrix.asset }}" ;; esac
+          case "${{ matrix.asset }}" in *.zip) 7z x -y "${{ matrix.asset }}" ;; *) tar -xzf "${{ matrix.asset }}" ;; esac
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
       - name: Validate
         run: bash validate.sh

@@ -108,14 +108,14 @@ public static class Guitar
 }
 ```
 
-A second file, `Project.cs`, holds lesson 10's `Project` record with a `Parse` method for one line of `data/ga-projects.csv`. The test project's file, `Fretboard.Tests.csproj`, lists what the template chose with SDK 10.0.112:
+A second file, `Project.cs`, holds lesson 10's `Project` record with a `Parse` method for one line of `data/ga-projects.csv`. The test project's file, `Fretboard.Tests.csproj`, lists what the template chose with SDK 11.0.101:
 
 ```xml
 <ItemGroup>
   <PackageReference Include="coverlet.collector" Version="6.0.4" />
   <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
   <PackageReference Include="xunit" Version="2.9.3" />
-  <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" />
 </ItemGroup>
 
 <ItemGroup>
@@ -164,7 +164,7 @@ dotnet test l11-tests/Fretboard.Tests
 It prints the restore and build lines, then one line per test project. `check.sh` keeps that last line, without its duration, which changes on every run:
 
 ```text
-Passed!  - Failed:     0, Passed:    26, Skipped:     0, Total:    26 - Fretboard.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:    26, Skipped:     0, Total:    26 - Fretboard.Tests.dll (net11.0)
 ```
 
 The 26 tests are those of this lesson and the solutions of its exercises. The command ends with exit code 0, and with 1 as soon as one test fails: a script or a CI job sees the failure without reading the text.
@@ -274,7 +274,7 @@ Actual value was 25.
 Expected: ["F#"]
 Actual:   ["F"]
            ↑ (pos 0)
-Failed!  - Failed:     4, Passed:     2, Skipped:     0, Total:     6 - Pitfalls.Tests.dll (net10.0)
+Failed!  - Failed:     4, Passed:     2, Skipped:     0, Total:     6 - Pitfalls.Tests.dll (net11.0)
 ```
 
 The 2 tests that pass are the first two rows of the theory. Read each message from the top:

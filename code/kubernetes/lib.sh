@@ -10,6 +10,7 @@ mkdir -p "$K8S_DIR/out" "$K8S_DIR/expected"
 status=${status:-0}
 
 # Fields that change on every run become placeholders; runs of spaces become one, since column widths follow them.
+# curl's connection time is written as 0 ms, the usual value.
 # The kubelet appends the node's own search domains to a pod's resolv.conf (on a CI runner, an internal.cloudapp.net
 # domain): they are dropped after cluster.local.
 normalize() {
@@ -25,6 +26,7 @@ normalize() {
     -e 's/(^| )[0-9]+(s|m|h|d)([0-9]+(s|m|h))?( |$)/\1<age>\5/g' \
     -e 's/(^| )[0-9]+(s|m|h|d)([0-9]+(s|m|h))?( |$)/\1<age>\5/g' \
     -e 's/\(<age> ago\)|\([0-9]+(s|m|h|d)([0-9]+(s|m))? ago\)/(<age> ago)/g' \
+    -e 's/ after [0-9]+ ms: / after 0 ms: /' \
     -e 's/ +/ /g' \
     -e 's/ $//'
 }

@@ -30,9 +30,9 @@ Este apéndice construye un host así con cuatro módulos pequeños y ejecuta si
 bash code/csharp-advanced/check.sh       # todas las lecciones y apéndices, comparados con expected/
 cd code/csharp-advanced
 dotnet build Plugins/Plugins.slnx -c Release
-dotnet Plugins/Host/bin/Release/net10.0/Host.dll \
-  Plugins/ModuleA/bin/Release/net10.0/ModuleA.dll Plugins/ModuleB/bin/Release/net10.0/ModuleB.dll \
-  Plugins/ModuleC/bin/Release/net10.0/ModuleC.dll Plugins/ModuleD/bin/Release/net10.0/ModuleD.dll
+dotnet Plugins/Host/bin/Release/net11.0/Host.dll \
+  Plugins/ModuleA/bin/Release/net11.0/ModuleA.dll Plugins/ModuleB/bin/Release/net11.0/ModuleB.dll \
+  Plugins/ModuleC/bin/Release/net11.0/ModuleC.dll Plugins/ModuleD/bin/Release/net11.0/ModuleD.dll
 ```
 
 El host no referencia ningún módulo: recibe sus ensamblados principales en la línea de comandos, como se los daría un archivo de configuración. El código está en [`code/csharp-advanced/Plugins`](https://github.com/spareilleux/learn/tree/main/code/csharp-advanced/Plugins):
@@ -83,7 +83,7 @@ El archivo de proyecto de un módulo decide qué va a su carpeta:
 </Project>
 ```
 
-Después de compilar, `ModuleA/bin/Release/net10.0` contiene `ModuleA.dll`, `ModuleA.deps.json`, `ModuleA.runtimeconfig.json`, `ModuleA.pdb` y `Newtonsoft.Json.dll`, y ningún `Contracts.dll`. Estos tres ajustes vienen del [tutorial de Microsoft sobre plugins](https://learn.microsoft.com/dotnet/core/tutorials/creating-app-with-plugin-support).
+Después de compilar, `ModuleA/bin/Release/net11.0` contiene `ModuleA.dll`, `ModuleA.deps.json`, `ModuleA.runtimeconfig.json`, `ModuleA.pdb` y `Newtonsoft.Json.dll`, y ningún `Contracts.dll`. Estos tres ajustes vienen del [tutorial de Microsoft sobre plugins](https://learn.microsoft.com/dotnet/core/tutorials/creating-app-with-plugin-support).
 
 El host da a cada módulo un contexto propio:
 

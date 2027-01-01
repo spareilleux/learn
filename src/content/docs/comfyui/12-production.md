@@ -84,7 +84,7 @@ In [`comfy/cli_args.py`](https://github.com/Comfy-Org/ComfyUI/blob/ee71d5c4993f2
 
 ## The worker
 
-The C# worker and the Java worker have the same classes, the same command line and the same log lines, so the transcripts below are compared with the same expected files. The C# code targets .NET 10, the Java code Java 25 with Jackson 3, as in lesson 4.
+The C# worker and the Java worker have the same classes, the same command line and the same log lines, so the transcripts below are compared with the same expected files. The C# code targets .NET 11, the Java code Java 25 with Jackson 3, as in lesson 4.
 
 | Part | C# | Java |
 |---|---|---|
@@ -313,7 +313,7 @@ The worker publishes the dead letter itself rather than using RabbitMQ's [dead l
 
 ```bash
 java -jar java/target/comfy-worker.jar enqueue --rabbitmq amqp://guest:guest@localhost --queue renders --jobs jobs/happy.jsonl
-dotnet csharp/ComfyWorker/bin/Release/net10.0/comfy-worker.dll run --rabbitmq amqp://guest:guest@localhost --queue renders \
+dotnet csharp/ComfyWorker/bin/Release/net11.0/comfy-worker.dll run --rabbitmq amqp://guest:guest@localhost --queue renders \
   --gpu gpu0=http://127.0.0.1:8188 --store out/store-rabbit
 ```
 
@@ -371,7 +371,7 @@ xUnit v3 test projects are programs: `check.sh` runs the test assembly with `dot
 `check.sh transcripts` runs both workers against fake servers and compares their output with `expected/`. The jobs of [`jobs/failures.jsonl`](https://github.com/spareilleux/learn/blob/1bb94b047841da315a41c7773157c929d8a91cf1/code/comfyui/worker/jobs/failures.jsonl) meet the script `500,ok,drop,invalid,oom,ok,error,hang,hang`, with 2 attempts, a 1 s timeout and a 100 ms base delay without jitter:
 
 ```bash
-dotnet csharp/ComfyWorker/bin/Release/net10.0/comfy-worker.dll run --gpu gpu0=http://127.0.0.1:52100/ \
+dotnet csharp/ComfyWorker/bin/Release/net11.0/comfy-worker.dll run --gpu gpu0=http://127.0.0.1:52100/ \
   --store out/store-failures-cs --jobs jobs/failures.jsonl \
   --name worker-1 --no-jitter --base-delay-ms 100 --poll-ms 200 --attempts 2 --timeout-s 1
 ```
@@ -452,7 +452,7 @@ job 00000023 attempt 1 on gpu0: already in /history, downloading its outputs
 
 The workflow has two jobs:
 
-- **`fake`**, on Ubuntu, Windows and macOS: .NET 10, Java 25, then `bash code/comfyui/worker/check.sh`, which builds, runs both test suites, and compares the transcripts. No GPU, no model, no ComfyUI.
+- **`fake`**, on Ubuntu, Windows and macOS: .NET 11, Java 25, then `bash code/comfyui/worker/check.sh`, which builds, runs both test suites, and compares the transcripts. No GPU, no model, no ComfyUI.
 - **`real`**, on Ubuntu: clones ComfyUI at `v0.36.0`, checks that the tag is commit `ee71d5c`, installs PyTorch 2.13.0 for the CPU and ComfyUI's requirements, then `check.sh build` and `check.sh integration`.
 
 The first CI run found a bug that Windows hid. `check.sh` stops the fake servers with `kill`, and on the Linux runner they stayed alive, so the script waited for them until the job was cancelled; Git Bash's `kill` on Windows had ended them. The fake now waits for SIGTERM or SIGINT with `PosixSignalRegistration`, and each job has a `timeout-minutes`. Run [35178934958](https://github.com/spareilleux/learn/actions/runs/35178934958) then passed on all four jobs.

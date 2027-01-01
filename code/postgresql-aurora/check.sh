@@ -91,7 +91,7 @@ step() {
   compare "$name"
 }
 
-cs() { dotnet csharp/bin/Release/net10.0/pg.dll "$@"; }
+cs() { dotnet csharp/bin/Release/net11.0/pg.dll "$@"; }
 # The JDBC driver sends the JVM's time zone to the server: fixed here so that the output is the same on every machine
 java_client() { java -Duser.timezone=America/Toronto -jar java/target/pg.jar "$@"; }
 
@@ -145,7 +145,7 @@ run_programs() {
 # Lesson 13: SQL Server in its own container, then the same database migrated to PostgreSQL twice, by pgloader and by
 # the C# program. pgloader's own output has timings (not compared); what it created is.
 PGLOADER=ghcr.io/dimitri/pgloader@sha256:a1d4a78e78a64e46cd3fc7dfc57d24eb91ffb1a5520f2b1f55631815e3658d6e
-migrate() { dotnet csharp-mssql/bin/Release/net10.0/migrate.dll "$@"; }
+migrate() { dotnet csharp-mssql/bin/Release/net11.0/migrate.dll "$@"; }
 
 run_mssql() {
   bash mssql.sh copy || exit 1

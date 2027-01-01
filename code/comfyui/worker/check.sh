@@ -14,8 +14,8 @@ PYTHON=${PYTHON:-$(command -v python3 || command -v python)}
 what=${1:-all}
 status=0
 mkdir -p out expected
-FAKE=csharp/FakeComfy/bin/Release/net10.0/fake-comfy.dll
-WORKER_CS=csharp/ComfyWorker/bin/Release/net10.0/comfy-worker.dll
+FAKE=csharp/FakeComfy/bin/Release/net11.0/fake-comfy.dll
+WORKER_CS=csharp/ComfyWorker/bin/Release/net11.0/comfy-worker.dll
 WORKER_JAVA=java/target/comfy-worker.jar
 
 compare() {
@@ -37,7 +37,7 @@ build() {
 }
 
 test_all() {
-  dotnet "csharp/ComfyWorker.Tests/bin/Release/net10.0/ComfyWorker.Tests.dll" -parallel none > out/test-csharp.txt 2>&1
+  dotnet "csharp/ComfyWorker.Tests/bin/Release/net11.0/ComfyWorker.Tests.dll" -parallel none > out/test-csharp.txt 2>&1
   local cs=$?
   grep -E "^\s+ComfyWorker.Tests\s+Total:" out/test-csharp.txt
   if [ $cs -ne 0 ]; then cat out/test-csharp.txt; status=1; fi

@@ -55,7 +55,7 @@ run l5 l5
 # without the tier and the code size, which depend on the machine. The app is started directly, not through
 # dotnet run, so that the SDK's own process doesn't write to the same file
 rm -f out/l5-jit-summary.raw.txt
-DOTNET_JitStdOutFile=out/l5-jit-summary.raw.txt DOTNET_JitDisasmSummary=1   dotnet Advanced/bin/Release/net10.0/Advanced.dll l5-jit < /dev/null > out/l5-jit.raw.txt 2>&1
+DOTNET_JitStdOutFile=out/l5-jit-summary.raw.txt DOTNET_JitDisasmSummary=1   dotnet Advanced/bin/Release/net11.0/Advanced.dll l5-jit < /dev/null > out/l5-jit.raw.txt 2>&1
 grep '^# ' out/l5-jit.raw.txt
 { grep -v '^# ' out/l5-jit.raw.txt; echo "JIT summary:"; grep -o 'Lesson5+Shared`1\[[^]]*\]:Describe([^)]*)' out/l5-jit-summary.raw.txt | LC_ALL=C sort -u; } > out/l5-jit.txt
 compare l5-jit
@@ -85,8 +85,8 @@ a2
 # Appendix 4: the host gets the modules' main assemblies, as a configuration file would give them
 a4() {
   local modules=()
-  for m in A B C D; do modules+=("Plugins/Module$m/bin/Release/net10.0/Module$m.dll"); done
-  dotnet Plugins/Host/bin/Release/net10.0/Host.dll "${modules[@]}" < /dev/null > out/a4.raw.txt 2>&1
+  for m in A B C D; do modules+=("Plugins/Module$m/bin/Release/net11.0/Module$m.dll"); done
+  dotnet Plugins/Host/bin/Release/net11.0/Host.dll "${modules[@]}" < /dev/null > out/a4.raw.txt 2>&1
   local code=$?
   grep '^# ' out/a4.raw.txt
   { grep -v '^# ' out/a4.raw.txt; echo "exit $code"; } > out/a4.txt
@@ -99,8 +99,8 @@ ilspy() {
 }
 
 # Lessons 1 and 3: the IL of the whole Snippets assembly (-il ignores -t), without the RVA comments that move when it grows
-release=Snippets/bin/Release/net10.0/Snippets.dll
-debug=Snippets/bin/Debug/net10.0/Snippets.dll
+release=Snippets/bin/Release/net11.0/Snippets.dll
+debug=Snippets/bin/Debug/net11.0/Snippets.dll
 ilspy -il "$release" | grep -v '// Method begins at RVA' > out/snippets-il.txt
 compare snippets-il
 

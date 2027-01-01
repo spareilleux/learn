@@ -12,7 +12,7 @@ GA links point to commit [`a826864`](https://github.com/GuitarAlchemist/ga/tree/
 
 ## Running the lesson's program
 
-The code is in [`code/csharp-advanced`](https://github.com/spareilleux/learn/tree/main/code/csharp-advanced). [`check.sh`](https://github.com/spareilleux/learn/blob/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/check.sh) clones GA at that commit (only the three projects the program references), builds, runs every lesson and compares the output with [`expected/`](https://github.com/spareilleux/learn/tree/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/expected). You need the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and Git; on Windows, run it from Git Bash.
+The code is in [`code/csharp-advanced`](https://github.com/spareilleux/learn/tree/main/code/csharp-advanced). [`check.sh`](https://github.com/spareilleux/learn/blob/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/check.sh) clones GA at that commit (only the three projects the program references), builds, runs every lesson and compares the output with [`expected/`](https://github.com/spareilleux/learn/tree/8ba378e7ea22a64a57b3e45b45afa4c85afa85a3/code/csharp-advanced/expected). You need the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) and Git; on Windows, run it from Git Bash.
 
 ```bash
 bash code/csharp-advanced/check.sh                                   # every lesson, IL and compiler error

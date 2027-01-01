@@ -1,20 +1,20 @@
 ---
 title: C# pour débutants — Mission
-description: Apprendre à programmer en C# 14 sur .NET 10 en partant de zéro — variables, conditions, boucles, méthodes et collections, chaque notion expliquée avec de courts programmes réellement exécutés, et des exercices corrigés.
+description: Apprendre à programmer en C# 15 sur .NET 11 en partant de zéro — variables, conditions, boucles, méthodes et collections, chaque notion expliquée avec de courts programmes réellement exécutés, et des exercices corrigés.
 sidebar:
   label: Mission
   order: 0
 ---
 
 :::note[Comment ce cours est testé]
-Chaque programme des leçons, chaque solution d'exercice et chaque erreur du compilateur vient de [`code/csharp-beginner`](https://github.com/spareilleux/learn/tree/main/code/csharp-beginner). [`check.sh`](https://github.com/spareilleux/learn/blob/main/code/csharp-beginner/check.sh) les exécute avec le SDK .NET 10 et compare leur sortie aux fichiers attendus ; [`.github/workflows/csharp-beginner-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/csharp-beginner-examples.yml) fait de même sous Linux, Windows et macOS. Les sorties ont été capturées en septembre 2026 avec le SDK .NET 10.0.112.
+Chaque programme des leçons, chaque solution d'exercice et chaque erreur du compilateur vient de [`code/csharp-beginner`](https://github.com/spareilleux/learn/tree/main/code/csharp-beginner). [`check.sh`](https://github.com/spareilleux/learn/blob/main/code/csharp-beginner/check.sh) les exécute avec le SDK .NET 11 et compare leur sortie aux fichiers attendus ; [`.github/workflows/csharp-beginner-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/csharp-beginner-examples.yml) fait de même sous Linux, Windows et macOS. Les sorties ont été capturées en septembre 2026 avec le SDK .NET 10.0.112, puis comparées de nouveau en décembre 2026 avec le SDK 11.0.101.
 :::
 
 ## Pourquoi ce cours
 
 Les autres cours de langages de ce site supposent que tu écris déjà du C# ou du Java. Celui-ci, non. Il s'adresse à quelqu'un qui n'a jamais programmé, ou qui a écrit un peu de Python, de JavaScript ou des formules de tableur, et qui veut apprendre C# correctement.
 
-C# est un bon premier langage : le compilateur vérifie ton programme avant qu'il ne s'exécute et explique ce qui ne va pas, les outils sont gratuits sous Windows, Linux et macOS, et le même langage sert à écrire des outils en ligne de commande, des sites web, des jeux et des applications de bureau. Le cours utilise les versions actuelles : [C# 14](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14) et [.NET 10](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-10/overview), sortis en novembre 2025.
+C# est un bon premier langage : le compilateur vérifie ton programme avant qu'il ne s'exécute et explique ce qui ne va pas, les outils sont gratuits sous Windows, Linux et macOS, et le même langage sert à écrire des outils en ligne de commande, des sites web, des jeux et des applications de bureau. Le cours utilise les versions actuelles : [C# 15](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-15) et [.NET 11](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-11/overview), sortis en novembre 2026.
 
 ## Comment fonctionnent les leçons
 

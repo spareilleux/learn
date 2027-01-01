@@ -7,7 +7,7 @@ sidebar:
 ---
 
 :::note[Comment ce cours est testé]
-Chaque tableau de sortie des leçons vient de [`code/ga-ai`](https://github.com/spareilleux/learn/tree/main/code/ga-ai), un programme console .NET 10 qui référence directement trois projets de Guitar Alchemist : `GA.Business.ML`, l'outil en ligne de commande qui écrit l'index de voicings, et l'hôte du chatbot `GaChatbot.Api`. GA est cloné au commit [`a826864`](https://github.com/GuitarAlchemist/ga/tree/a826864f3a012cad88e415954bf57eca0ce12aa6). Le programme n'a besoin ni de clé d'API, ni de GPU, ni de serveur de modèles : il construit lui-même un petit index, et démarre le chatbot dans son propre processus, avec une adresse de modèle qui pointe vers un port fermé. [`.github/workflows/ga-ai-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/ga-ai-examples.yml) l'exécute sous Linux, Windows et macOS et compare la sortie de chaque leçon avec les fichiers de `expected/`. Les sorties ont été capturées en septembre 2026.
+Chaque tableau de sortie des leçons vient de [`code/ga-ai`](https://github.com/spareilleux/learn/tree/main/code/ga-ai), un programme console .NET 11 qui référence directement trois projets de Guitar Alchemist : `GA.Business.ML`, l'outil en ligne de commande qui écrit l'index de voicings, et l'hôte du chatbot `GaChatbot.Api`. GA est cloné au commit [`a826864`](https://github.com/GuitarAlchemist/ga/tree/a826864f3a012cad88e415954bf57eca0ce12aa6). Le programme n'a besoin ni de clé d'API, ni de GPU, ni de serveur de modèles : il construit lui-même un petit index, et démarre le chatbot dans son propre processus, avec une adresse de modèle qui pointe vers un port fermé. [`.github/workflows/ga-ai-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/ga-ai-examples.yml) l'exécute sous Linux, Windows et macOS et compare la sortie de chaque leçon avec les fichiers de `expected/`. Les sorties ont été capturées en septembre 2026.
 :::
 
 ## Pourquoi j'apprends ça
@@ -79,7 +79,7 @@ Trois autres cours de ce site couvrent les bases, et celui-ci renvoie vers eux a
 
 ## Prérequis
 
-- Le [SDK .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) et [Git](https://git-scm.com/downloads). Sous Windows, lance les scripts du cours depuis Git Bash.
+- Le [SDK .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0) et [Git](https://git-scm.com/downloads). Sous Windows, lance les scripts du cours depuis Git Bash.
 - Environ 20 Mo de disque pour le clone partiel de GA, et environ 1,1 Go une fois les projets de GA et le programme du cours compilés.
 - Une connexion réseau pour la première exécution seulement, pour cloner GA et restaurer les paquets NuGet. Ensuite, tout s'exécute hors ligne.
 - Pas besoin de guitare, mais les formes d'accords de la leçon 2 sont les premières qu'apprend un guitariste.

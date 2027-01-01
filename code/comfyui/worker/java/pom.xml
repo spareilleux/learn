@@ -14,7 +14,7 @@
     <maven.compiler.release>25</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <!-- The fake ComfyUI server the tests start: built by dotnet (check.sh build) -->
-    <fake.comfy>${project.basedir}/../csharp/FakeComfy/bin/Release/net10.0/fake-comfy.dll</fake.comfy>
+    <fake.comfy>${project.basedir}/../csharp/FakeComfy/bin/Release/net11.0/fake-comfy.dll</fake.comfy>
   </properties>
 
   <dependencyManagement>

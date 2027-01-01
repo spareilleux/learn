@@ -201,7 +201,7 @@ HashSet size: 2
 TreeSet size: 1
 ```
 
-- **`new BigDecimal(0.1)` est exact, et exactement faux.** Il garde tous les chiffres du `double` le plus proche de 0,1. Le `(decimal)0.1` de C# affiche `0.1`, parce que la conversion arrondit. Construisez à partir de chaînes, ou avec `BigDecimal.valueOf`, qui passe par `Double.toString`.
+- **`new BigDecimal(0.1)` est exact, et exactement faux.** Il garde tous les chiffres du `double` le plus proche de 0,1. Depuis .NET 11, le `(decimal)0.1` de C# fait presque pareil et affiche `0.1000000000000000055511151231`, les 28 chiffres qu'un `decimal` peut contenir ; jusqu'à .NET 10, la conversion [arrondissait à 15 chiffres](https://learn.microsoft.com/dotnet/core/compatibility/core-libraries/11/decimal-biginteger-floating-point-conversions) et affichait `0.1`. Écrivez `0.1m`. Construisez à partir de chaînes, ou avec `BigDecimal.valueOf`, qui passe par `Double.toString`.
 - **`equals` compare l'échelle.** En C#, `2.0m == 2.00m` et `2.0m.Equals(2.00m)` valent tous deux `True`, et un `HashSet<decimal>` n'en garde qu'un. En Java, `equals` répond `false` : un `HashSet` garde donc deux éléments, alors qu'un `TreeSet`, qui utilise `compareTo`, n'en garde qu'un. Comparez les montants avec `compareTo`, ou normalisez l'échelle avant de les utiliser comme clés.
 
 La division et l'arrondi n'ont pas de valeur par défaut :

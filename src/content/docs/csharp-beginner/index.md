@@ -1,20 +1,20 @@
 ---
 title: C# for beginners — Mission
-description: Learn to program in C# 14 on .NET 10 from zero — variables, conditions, loops, methods and collections, each notion explained with short programs that were run, and exercises with solutions.
+description: Learn to program in C# 15 on .NET 11 from zero — variables, conditions, loops, methods and collections, each notion explained with short programs that were run, and exercises with solutions.
 sidebar:
   label: Mission
   order: 0
 ---
 
 :::note[How this course is tested]
-Every program in the lessons, every exercise solution and every compiler error comes from [`code/csharp-beginner`](https://github.com/spareilleux/learn/tree/main/code/csharp-beginner). [`check.sh`](https://github.com/spareilleux/learn/blob/main/code/csharp-beginner/check.sh) runs them with the .NET 10 SDK and compares their output with the expected files; [`.github/workflows/csharp-beginner-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/csharp-beginner-examples.yml) does the same on Linux, Windows and macOS. The outputs were captured in September 2026 with the .NET SDK 10.0.112.
+Every program in the lessons, every exercise solution and every compiler error comes from [`code/csharp-beginner`](https://github.com/spareilleux/learn/tree/main/code/csharp-beginner). [`check.sh`](https://github.com/spareilleux/learn/blob/main/code/csharp-beginner/check.sh) runs them with the .NET 11 SDK and compares their output with the expected files; [`.github/workflows/csharp-beginner-examples.yml`](https://github.com/spareilleux/learn/blob/main/.github/workflows/csharp-beginner-examples.yml) does the same on Linux, Windows and macOS. The outputs were captured in September 2026 with the .NET SDK 10.0.112, and compared again in December 2026 with the SDK 11.0.101.
 :::
 
 ## Why this course
 
 The other language courses on this site assume you already write C# or Java. This one doesn't. It is for someone who has never programmed, or who has written a little Python, JavaScript or spreadsheet formulas, and wants to learn C# properly.
 
-C# is a good first language: the compiler checks your program before it runs and explains what is wrong, the tools are free on Windows, Linux and macOS, and the same language builds command-line tools, web sites, games and desktop applications. The course uses the current versions: [C# 14](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14) and [.NET 10](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-10/overview), released in November 2025.
+C# is a good first language: the compiler checks your program before it runs and explains what is wrong, the tools are free on Windows, Linux and macOS, and the same language builds command-line tools, web sites, games and desktop applications. The course uses the current versions: [C# 15](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-15) and [.NET 11](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-11/overview), released in November 2026.
 
 ## How the lessons work
 
